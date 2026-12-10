@@ -163,6 +163,10 @@ function renderResults() {
 
 function render() {
   const session = state.session;
+  const mapCard = $('.map-card');
+  if (session) $('.board').prepend(mapCard);
+  else $('#setup-section').prepend(mapCard);
+  $('.board').hidden = !session;
   $('#setup-section').hidden = Boolean(session);
   $('#quiz-section').hidden = !session;
   $('#question-list-section').hidden = !session;

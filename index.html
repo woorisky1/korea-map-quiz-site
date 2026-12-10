@@ -19,7 +19,13 @@
   <main id="main">
     <div id="notice" class="notice" role="status" hidden></div>
     <section id="setup-section" class="setup-section">
-      <div class="intro"><p class="eyebrow">관광통역안내사 · 강원편 베타</p><h1>위치를 기억하면,<br>지역이 보입니다.</h1><p>강원특별자치도 18개 시군부터 차근차근.<br>지도 속 빈칸을 채우고 한 번에 정답을 확인하세요.</p><div class="intro-meta"><span>큰 글씨</span><span>일괄 채점</span><span>오답 재도전</span></div></div>
+      <div class="card map-card">
+        <div class="map-toolbar"><div><button id="zoom-in" aria-label="지도 확대">＋</button><button id="zoom-out" aria-label="지도 축소">−</button><button id="reset-view">지도 맞춤</button></div><label><input id="show-names" type="checkbox" checked> 지명 표시</label></div>
+        <p class="map-help muted small" id="map-help">작은 지명은 확대해서 확인하세요. 지도를 드래그하면 이동합니다.</p>
+        <div id="game-map" class="map-container" aria-label="강원특별자치도 학습 지도" aria-busy="true"></div>
+        <div id="map-legend" class="legend" hidden><span><i class="correct-swatch"></i> 정답</span><span><i class="wrong-swatch"></i> 오답·미입력</span><label><input id="show-correct" type="checkbox"> 지도에 실제 정답 표시</label></div>
+        <p class="map-source">국가데이터처 SGIS · 경계 2025.06.30 · 명칭·코드 대조 2026.11.11<br>최신 경계선 검증 전 학습용 지도입니다. 표시점은 지명 배치용입니다.</p>
+      </div>
       <form id="settings-form" class="card settings-card">
         <h2>오늘의 학습 설정</h2>
         <div class="form-grid">
@@ -43,13 +49,6 @@
     </section>
 
     <section class="board" aria-label="지도 학습 화면">
-      <div class="card map-card">
-        <div class="map-toolbar"><div><button id="zoom-in" aria-label="지도 확대">＋</button><button id="zoom-out" aria-label="지도 축소">−</button><button id="reset-view">지도 맞춤</button></div><label><input id="show-names" type="checkbox" checked> 지명 표시</label></div>
-        <p class="map-help muted small" id="map-help">작은 지명은 확대해서 확인하세요. 지도를 드래그하면 이동합니다.</p>
-        <div id="game-map" class="map-container" aria-label="강원특별자치도 학습 지도" aria-busy="true"></div>
-        <div id="map-legend" class="legend" hidden><span><i class="correct-swatch"></i> 정답</span><span><i class="wrong-swatch"></i> 오답·미입력</span><label><input id="show-correct" type="checkbox"> 지도에 실제 정답 표시</label></div>
-        <p class="map-source">국가데이터처 SGIS · 경계 2025.06.30 · 명칭·코드 대조 2026.11.11<br>최신 경계선 검증 전 학습용 지도입니다. 표시점은 지명 배치용입니다.</p>
-      </div>
       <aside id="answer-card" class="card answer-card">
         <div id="study-message"><p class="eyebrow">먼저 살펴보기</p><h2 id="study-name">강원 18개 시군</h2><p>지도를 눌러 지역을 살펴보세요. 준비가 되면 위에서 학습을 시작하세요.</p><p class="muted small">문제를 푸는 동안에는 지명을 숨기며 제출 후에만 정답을 표시합니다.</p></div>
         <div id="question-panel" hidden>
