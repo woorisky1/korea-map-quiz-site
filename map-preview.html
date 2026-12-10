@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>강원 지도 미리보기 · Korea Map Quiz</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="map-preview.css">
+  <script type="module" src="map-preview.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">KOREA MAP QUIZ · 지도 검증 초안</p>
+      <h1>강원특별자치도 지도</h1>
+      <p>18개 시군의 위치를 살펴보세요. 지역을 누르면 이름을 확인할 수 있습니다.</p>
+    </header>
+    <section class="workspace" aria-label="지도 학습 미리보기">
+      <div class="map-panel">
+        <div class="toolbar" aria-label="지도 보기 설정">
+          <button id="zoom-in" type="button" aria-label="지도 확대">＋ 확대</button>
+          <button id="zoom-out" type="button" aria-label="지도 축소">− 축소</button>
+          <button id="reset-view" type="button">위치 초기화</button>
+          <label><input id="show-labels" type="checkbox" checked> 지명 표시</label>
+        </div>
+        <p class="help">확대 후 지도를 드래그해 이동 · 키보드 Tab으로 지역 이동, Enter로 선택</p>
+        <div id="map-container" aria-label="강원 지도" aria-busy="true"></div>
+      </div>
+      <aside>
+        <p class="eyebrow">선택한 지역</p>
+        <h2 id="selected-name" aria-live="polite">지역을 선택하세요</h2>
+        <p id="selected-detail">지도 또는 아래 목록에서 선택할 수 있습니다.</p>
+        <label for="region-picker">지역 목록</label>
+        <select id="region-picker"><option value="">지역 선택</option></select>
+        <div class="source">
+          <strong>경계 기준일 2025.06.30</strong>
+          <p>출처: 국가데이터처 SGIS<br>명칭·코드 대조: 행정안전부 2026.11.11</p>
+          <p>2026년 최신 경계선 검증 전 초안입니다. 표시 위치는 지명 배치용이며 도심 위치를 뜻하지 않습니다.</p>
+        </div>
+      </aside>
+    </section>
+    <footer>현재는 지도 미리보기입니다. 문제 출제·채점은 다음 개발 단계에서 추가합니다.</footer>
+  </main>
+</body>
+</html>
