@@ -1,6 +1,6 @@
 export const DEFAULT_SETTINGS = Object.freeze({
-  region: 'all', field: 'administration', count: '10', difficulty: 'beginner',
-  order: 'random', shuffleOptions: true, hints: true, timed: false,
+  region: 'all', field: 'administration', count: 'all', difficulty: 'beginner',
+  order: 'random', shuffleOptions: true, hints: true, timed: false, excludeCenters: true,
 });
 export const SECONDS_PER_QUESTION = { beginner: 60, intermediate: 45, advanced: 30 };
 export const FIELD_IDS = ['administration','attractions','mountains','waters','temples','heritage','caves','mixed'];
@@ -14,6 +14,9 @@ export function normalizeSettings(input = {}, regions = []) {
   if (!['beginner', 'intermediate', 'advanced'].includes(settings.difficulty)) settings.difficulty = 'beginner';
   if (!['sequential', 'random', 'wrong'].includes(settings.order)) settings.order = 'random';
   for (const key of ['shuffleOptions', 'hints', 'timed']) settings[key] = settings[key] === true;
+  settings.excludeCenters = settings.excludeCenters !== false;
+  settings.centerIds = [...new Set((Array.isArray(input.centerIds) ? input.centerIds : regions.filter(r => r.isCenter).map(r => r.id))
+    .filter(id => regions.some(r => r.id === id && (r.field || 'administration') === 'administration')))];
   if (!FIELD_IDS.includes(settings.field)) settings.field = 'administration';
   return settings;
 }
@@ -34,7 +37,8 @@ export function regionPool(regions, setting) {
 
 export function learningPool(regions, settings) {
   return regionPool(regions, settings.region).filter(r => settings.field === 'mixed'
-    || (r.categories || [r.field || 'administration']).includes(settings.field));
+    || (r.categories || [r.field || 'administration']).includes(settings.field))
+    .filter(r => !(settings.excludeCenters !== false && (settings.centerIds || regions.filter(r => r.isCenter).map(r => r.id)).includes(r.id)));
 }
 
 export function optionPool(regions, settings) {

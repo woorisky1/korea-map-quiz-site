@@ -19,6 +19,8 @@ export class MapView {
     this.svg.querySelector('#map-labels').remove();
     this.svg.querySelectorAll('path title').forEach(title => title.remove());
     this.layer = element('g', { id: 'question-markers' });
+    this.references = element('g', { id: 'map-reference-labels' });
+    this.svg.append(this.references);
     this.svg.append(this.layer);
     container.replaceChildren(this.svg);
     this.view = { x: 0, y: 0, size: 1000 };
@@ -77,29 +79,38 @@ export class MapView {
   render(session, selectedId, showNames = true, showCorrect = false) {
     this.session = session;
     const graded = session?.status === 'graded';
-    const questions = session?.questions || [...this.regions.values()].slice(0, [...this.regions.values()].some(r => r.field === 'attractions') ? 40 : Infinity).map(r => ({ id: r.id }));
+    const visible = [...this.regions.values()];
+    const questions = session?.questions || visible.filter(r => r.field !== 'attractions').concat(visible.filter(r => r.field === 'attractions').slice(0,40)).map(r => ({ id: r.id }));
     const questionIds = new Set(questions.map(q => q.id));
+    const contextual = session ? visible.filter(r => r.field === 'administration' && !questionIds.has(r.id)).map(r => ({id:r.id})) : [];
     for (const path of this.svg.querySelectorAll('path')) {
       const id = path.dataset.regionId;
       path.setAttribute('tabindex', '-1');
       path.setAttribute('role', 'presentation');
       path.removeAttribute('aria-label');
       path.removeAttribute('aria-pressed');
+      if ((!session || questionIds.has(id)) && this.regions.has(id)) {
+        path.setAttribute('role','button'); path.setAttribute('tabindex','0');
+        path.setAttribute('aria-label', session ? '문제 지역 선택' : '지역 선택');
+      }
       path.style.fill = graded && questionIds.has(id) ? (session.answers[id] === id ? '#8FD19E' : '#F28B82')
         : id === selectedId ? '#FFE08A' : '#fff';
     }
     this.layer.replaceChildren();
+    this.references.replaceChildren();
     const occupied = [];
-    for (const [index, question] of questions.entries()) {
+    for (const [index, question] of [...questions, ...contextual].entries()) {
       const region = this.regions.get(question.id), [x, y] = region.anchor.svg;
+      const reference = !questionIds.has(question.id) || (!session && this.referenceIds?.has(question.id));
       let label;
       const shorten = name => name && name.length > 9 ? name.slice(0, 8) + '…' : name;
-      if (!session) label = showNames ? shorten(region.baseName || region.name) : '＋';
-      else label = `${index + 1}. ${shorten(graded && showCorrect ? region.name : this.answerNames.get(session.answers[question.id])) || '?'}`;
-      const estimatedWidth = [...label].reduce((sum, char) => sum + (/[가-힣]/.test(char) ? 17 : 9), 18);
-      const width = !session && !showNames ? 32 : Math.max(84, Math.min(190, estimatedWidth)), height = 32;
+      if (reference) label = shorten(region.baseName || region.name);
+      else if (!session) label = showNames ? shorten(region.baseName || region.name) : '?';
+      else label = shorten(graded && showCorrect ? region.baseName || region.name : this.answerNames.get(session.answers[question.id])) || '?';
+      const estimatedWidth = [...label].reduce((sum, char) => sum + (/[가-힣]/.test(char) ? 17 : 9), 8);
+      const width = label === '?' ? 24 : Math.min(170,estimatedWidth), height = label === '?' ? 24 : 26;
       let mx = x, my = y;
-      const offsets = [[0, 0], [0, -38], [0, 38], [-65, 0], [65, 0], [0, -76], [0, 76]];
+      const offsets = [[0, 0], [0, -28], [0, 28], [-40, 0], [40, 0], [0, -56], [0, 56]];
       for (const [dx, dy] of offsets) {
         const candidate = { x: x + dx, y: y + dy };
         if (!occupied.some(b => Math.abs(candidate.x - b.x) < (width + b.width) / 2 + 3
@@ -109,18 +120,18 @@ export class MapView {
       const correct = session?.answers[question.id] === question.id;
       const fill = graded ? (correct ? '#8FD19E' : '#F28B82') : selectedId === question.id ? '#FFE08A' : '#fff';
       const chosen = session?.answers[question.id];
-      const group = element('g', { 'data-region-id': question.id, class: 'question-marker', role: 'button', tabindex: '0',
+      const group = element('g', { 'data-region-id': question.id, class: reference ? 'reference-marker' : 'question-marker', role: reference ? 'img' : 'button', tabindex: reference ? '-1' : '0',
         'aria-label': session ? `문제 ${index + 1}${chosen ? ', 선택한 답 ' + this.answerNames.get(chosen) : ', 미입력'}` : showNames ? region.name : '지역 선택',
         'aria-pressed': String(selectedId === question.id) });
       if (mx !== x || my !== y) {
         group.append(element('line', { x1: x, y1: y, x2: mx, y2: my, stroke: '#444', 'stroke-width': 1.2 }),
           element('circle', { cx: x, cy: y, r: 3, fill: '#444' }));
       }
-      group.append(element('rect', { x: mx - width / 2, y: my - height / 2, width, height, rx: 5,
-        fill, stroke: '#444', 'stroke-width': selectedId === question.id ? 2 : 1 }),
+      group.append(element('rect', { x: mx - Math.max(width,32) / 2, y: my - 16, width:Math.max(width,32), height:32, rx: 6,
+        fill: graded && !reference ? fill : selectedId === question.id ? '#FFE08A' : 'transparent', stroke:'none', 'pointer-events':reference ? 'none' : 'all' }),
       element('text', { x: mx, y: my, 'text-anchor': 'middle', 'dominant-baseline': 'central',
-        style: 'font:600 17px system-ui,sans-serif;stroke:none;fill:#000;pointer-events:none' }, label));
-      this.layer.append(group);
+        style: `font:600 ${label === '?' ? 23 : 17}px system-ui,sans-serif;stroke:#fff;stroke-width:3px;paint-order:stroke;fill:${reference ? '#555' : '#000'};pointer-events:none` }, label));
+      (reference ? this.references : this.layer).append(group);
     }
   }
 }

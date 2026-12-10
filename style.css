@@ -6,3 +6,6 @@
 
 /* Settings and map share the exact top edge; no vertical centering or sticky offset. */
 .setup-section{align-items:start}.setup-section>.settings-card{align-self:start;margin:0;position:static;top:auto;transform:none}.resource-field .options button{white-space:normal;overflow-wrap:anywhere;line-height:1.4;min-height:76px;font-size:17px}
+/* Compact map labels keep boundaries visible; hit targets remain larger than the glyph. */
+.map-toolbar{flex-wrap:nowrap}.map-toolbar>label{margin-right:auto;white-space:nowrap}.map-toolbar>div{margin-left:auto;flex-shrink:0}.center-choices{display:flex;flex-wrap:wrap;gap:8px 14px;margin:12px 0}.center-choices label{display:flex;gap:7px;align-items:center;font-size:15px}#center-settings{margin:12px 0 18px}#center-settings summary{cursor:pointer;font-size:15px}.question-marker:focus rect{stroke:#333;stroke-width:2}.options button{white-space:normal;overflow-wrap:anywhere;word-break:keep-all;font-size:clamp(14px,1.2vw,18px)}
+@media(max-width:520px){.map-toolbar{padding:8px;gap:6px}.map-toolbar button{padding:6px 8px;min-width:40px}.map-toolbar label{font-size:12px;gap:5px}.options button{font-size:17px}.map-toolbar input{width:18px;height:18px}}

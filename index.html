@@ -7,9 +7,9 @@
   <meta name="description" content="관광통역안내사를 위한 시·도별 지명과 관광자원 지도 학습 게임">
   <link rel="icon" href="data:,">
   <title>지도 게임 · Korea Map Quiz</title>
-  <link rel="stylesheet" href="style.css?v=f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11">
-  <script type="module" src="src/app.js?v=f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11"></script>
-<meta name="app-build" content="f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11">
+  <link rel="stylesheet" href="style.css?v=e3692c7ab1f4e3ab382caceb0ba6782390df7b2d">
+  <script type="module" src="src/app.js?v=e3692c7ab1f4e3ab382caceb0ba6782390df7b2d"></script>
+<meta name="app-build" content="e3692c7ab1f4e3ab382caceb0ba6782390df7b2d">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
@@ -21,7 +21,7 @@
     <div id="notice" class="notice" role="status" hidden></div>
     <section id="setup-section" class="setup-section">
       <div class="card map-card">
-        <div class="map-toolbar"><div><button id="zoom-in" aria-label="지도 확대">＋</button><button id="zoom-out" aria-label="지도 축소">−</button><button id="reset-view">지도 맞춤</button></div><label><input id="show-names" type="checkbox" checked> 지명 표시</label></div>
+        <div class="map-toolbar"><label><input id="show-names" type="checkbox" checked> 지명 표시</label><div><button id="zoom-out" aria-label="지도 축소">−</button><button id="zoom-in" aria-label="지도 확대">＋</button><button id="reset-view">지도 맞춤</button></div></div>
         <p class="map-help muted small" id="map-help">작은 지명은 확대해서 확인하세요. 지도를 드래그하면 이동합니다.</p>
         <div id="game-map" class="map-container" aria-label="강원특별자치도 학습 지도" aria-busy="true"></div>
         <div id="map-legend" class="legend" hidden><span><i class="correct-swatch"></i> 정답</span><span><i class="wrong-swatch"></i> 오답·미입력</span><label><input id="show-correct" type="checkbox"> 지도에 실제 정답 표시</label></div>
@@ -36,7 +36,10 @@
           <label>난이도<select name="difficulty"><option value="beginner">초급 · 다양한 선택지</option><option value="intermediate">중급 · 비슷한 유형 우선</option><option value="advanced">고급 · 가까운 지역 우선</option></select></label>
           <label class="wide">출제 순서<select name="order"><option value="random">무작위</option><option value="sequential">순서대로</option><option value="wrong">누적 오답이 많은 순서</option></select></label>
         </div>
-        <div class="toggles"><label><input type="checkbox" name="shuffleOptions" checked> 선택지 섞기</label><label><input type="checkbox" name="hints" checked> 힌트 사용</label><label><input type="checkbox" name="timed"> 시간제한</label></div>
+        <div class="toggles"><label><input type="checkbox" name="shuffleOptions" checked> 선택지 섞기</label><label><input type="checkbox" name="hints" checked> 힌트 사용</label><label><input type="checkbox" name="timed"> 시간제한</label><label><input type="checkbox" name="excludeCenters" checked> 중심 도시 제외</label></div>
+        <p id="center-note" class="muted small"></p>
+        <details id="center-settings"><summary>중심 도시 제외 목록 변경</summary><p class="muted small">익숙한 도시를 직접 선택하세요. 기본 목록은 학습 편의를 위한 추천입니다.</p><div id="center-choices" class="center-choices"></div></details>
+        <p id="gunwi-note" class="muted small" hidden>군위군은 2023년 7월 1일 대구광역시로 편입됐습니다. 대구 지도를 선택하면 군위군을 학습할 수 있습니다. <a href="https://council.daegu.go.kr/attach/bbs/policy/ab1d67791a2dee7056a026263d27ccf9.pdf" target="_blank" rel="noopener">소속 확인 자료</a></p>
         <p id="field-note" class="muted small"></p>
         <p id="scope-note" class="muted small"></p>
         <p id="time-note" class="muted small" hidden>제한시간이 지나면 미입력 문항도 오답으로 자동 채점합니다.</p>
