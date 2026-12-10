@@ -1,4 +1,4 @@
-# 지도 게임 · 강원편 베타
+# 지도 게임 · 시도별 학습 베타
 
 관광통역안내사를 위한 지명 학습 게임.
 웹사이트: https://woorisky1.github.io/korea-map-quiz-site/

@@ -1,11 +1,40 @@
-import { normalizeSettings, regionPool, createSession, chooseAnswer, answeredCount, gradeSession,
-  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js';
-import { loadState, saveState, resetStorage, emptyState } from './storage.js';
-import { MapView } from './map-view.js';
+import { normalizeSettings, regionPool, learningPool, createSession, chooseAnswer, answeredCount, gradeSession,
+  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=0421202ff298983cd48caaabea65b8bd253b1860';
+import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=0421202ff298983cd48caaabea65b8bd253b1860';
+import { MapView } from './map-view.js?v=0421202ff298983cd48caaabea65b8bd253b1860';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#settings-form');
 let regions = [], byId, state, map, selectedId = null, storage, savingFailed = false;
+let catalog, mapRequest = 0;
+const svgCache = new Map();
+const assetUrl = path => { const version = document.querySelector('meta[name="app-build"]')?.content; return path + (version ? '?v=' + encodeURIComponent(version) : ''); };
+const provinceFor = settings => catalog.provinces.find(p => p.id === settings.region);
+const migrateProvince = value => catalog.provinces.some(p => p.id === value) ? value : byId.get(value)?.provinceId || catalog.defaultProvinceId;
+
+async function refreshMap(settings) {
+  const token = ++mapRequest, province = provinceFor(settings);
+  $('#start-game').disabled = true; $('#game-map').setAttribute('aria-busy', 'true');
+  try {
+    if (!svgCache.has(province.id)) {
+      const response = await fetch(assetUrl(province.svg));
+      if (!response.ok) throw new Error('선택한 시·도 지도를 불러올 수 없습니다.');
+      svgCache.set(province.id, await response.text());
+    }
+    if (token !== mapRequest) return;
+    map?.destroy();
+    const visible = learningPool(regions, settings);
+    map = new MapView($('#game-map'), svgCache.get(province.id), visible, id => select(id, Boolean(state.session)), regions);
+    $('#game-map').setAttribute('aria-label', province.name + ' 학습 지도');
+    $('#map-source').textContent = catalog.sourceNote + '. 경계선은 2025년 기준이며 최신 경계선 검증 전입니다.'
+      + (province.omittedRegions ? ` 최신 명칭 연계 미확인 ${province.omittedRegions}개 구역은 출제하지 않습니다.` : '')
+      + (settings.field !== 'administration' ? ' ' + catalog.poiNote : '');
+    $('#map-help').textContent = settings.field === 'administration' ? '작은 지명은 확대하거나 문제 목록으로 선택하세요. 드래그하면 이동합니다.' : '시작 전 지도에는 최대 40개 대표 지점을 표시합니다. 실제 출제는 등록된 전체 자료에서 선택합니다.';
+    $('#start-game').disabled = visible.length === 0;
+    $('#game-map').setAttribute('aria-busy', 'false');
+    render();
+  } catch (error) { if (token === mapRequest) { notice(error.message); $('#game-map').setAttribute('aria-busy','false'); } }
+}
 
 function notice(message) {
   $('#notice').textContent = message;
@@ -36,9 +65,11 @@ function setForm(settings) {
 }
 
 function updateScopeNote() {
-  const settings = readSettings(), count = regionPool(regions, settings.region).length;
+  const settings = readSettings(), count = learningPool(regions, settings).length;
   const actual = settings.count === 'all' ? count : Math.min(Number(settings.count), count);
-  $('#scope-note').textContent = `이 범위 ${count}개 지역 중 ${actual}문제 · 선택지는 강원 전체에서 15개를 제시합니다.`;
+  $('#scope-note').textContent = `등록된 ${count}개 중 ${actual}문제 · 선택지는 같은 분야를 우선하고 부족하면 전국 자료로 보충합니다.`;
+  if (!state?.session && map) $('#start-game').disabled = count === 0;
+  $('#field-note').textContent = count ? (settings.field === 'administration' ? '시·도 단위로 선택하며 그 안의 검증된 행정구역을 출제합니다.' : catalog?.poiNote || '') : '이 시·도에는 선택한 분야의 검증 자료가 아직 없습니다. 다른 분야나 시·도를 선택하세요.';
   $('#time-note').hidden = !settings.timed;
   if (settings.timed) $('#time-note').textContent = `제한시간 ${actual * SECONDS_PER_QUESTION[settings.difficulty] / 60}분. 시간이 지나면 미입력도 오답으로 자동 채점합니다.`;
 }
@@ -60,7 +91,7 @@ function start(input = readSettings(), previousIds = []) {
 function select(id, moveFocus = false) {
   selectedId = id;
   renderMap(); renderQuestion(); renderQuestionList();
-  if (!state.session) $('#study-name').textContent = byId.get(id)?.name || '강원 18개 시군';
+  if (!state.session) $('#study-name').textContent = byId.get(id)?.name || provinceFor(state.settings)?.name || '지도 학습';
   if (moveFocus && state.session) {
     $('#answer-card').scrollIntoView({ block: 'nearest' });
     $('#answer-title').setAttribute('tabindex', '-1'); $('#answer-title').focus({ preventScroll: true });
@@ -110,7 +141,7 @@ function renderQuestion() {
   $('#comparison').hidden = !graded;
   if (graded) {
     const chosen = byId.get(session.answers[question.id])?.name || '미입력';
-    $('#comparison').textContent = `선택한 답: ${chosen} / 실제 정답: ${name}`;
+    $('#comparison').textContent = `선택한 답: ${chosen} / 실제 정답: ${name}` + (byId.get(question.id).explanation ? ' · ' + byId.get(question.id).explanation : '');
   }
   $('#submit-game').disabled = answeredCount(session) !== session.questions.length;
   $('#submit-note').textContent = answeredCount(session) === session.questions.length ? '모든 답을 입력했습니다. 제출하면 한 번에 채점합니다.' : '모든 문제에 답을 입력하면 제출할 수 있습니다.';
@@ -163,6 +194,7 @@ function renderResults() {
 
 function render() {
   const session = state.session;
+  document.body.classList.toggle('resource-field', (session?.settings || state.settings).field !== 'administration');
   const mapCard = $('.map-card');
   if (session) $('.board').prepend(mapCard);
   else $('#setup-section').prepend(mapCard);
@@ -213,7 +245,7 @@ function retry(wrongOnly) {
 function settingsScreen() {
   if (state.session?.status === 'playing' && !confirm('진행 중인 답안을 종료하고 설정으로 돌아갈까요? 학습 결과 기록은 유지됩니다.')) return;
   state.session = null; selectedId = null; $('#show-names').checked = true;
-  map.reset(); setForm(state.settings); persist(); render(); $('#settings-form').scrollIntoView({ block: 'start' });
+  map.reset(); setForm(state.settings); persist(); refreshMap(state.settings); $('#settings-form').scrollIntoView({ block: 'start' });
 }
 
 function history() {
@@ -239,17 +271,20 @@ function history() {
 
 try {
   try { storage = window.localStorage; } catch { storage = { getItem() { throw new Error('storage denied'); }, setItem() { throw new Error('storage denied'); }, removeItem() { throw new Error('storage denied'); } }; }
-  const responses = await Promise.all([fetch('data/gangwon-regions.json'), fetch('maps/gangwon.svg')]);
-  if (responses.some(r => !r.ok)) throw new Error('학습 자료를 불러오지 못했습니다. 페이지를 새로고침해 주세요.');
-  const [data, markup] = await Promise.all([responses[0].json(), responses[1].text()]);
-  regions = data.regions; byId = new Map(regions.map(r => [r.id, r]));
-  for (const region of regions) $('#setting-region').add(new Option(`개별 · ${region.name}`, region.id));
-  const loaded = loadState(storage, regions); state = loaded.state; notice(loaded.notice);
+  const response = await fetch(assetUrl('data/catalog.json'));
+  if (!response.ok) throw new Error('학습 자료를 불러오지 못했습니다. 새로고침해 주세요.');
+  catalog = await response.json();
+  regions = catalog.regions; byId = new Map(regions.map(r => [r.id, r]));
+  $('#setting-region').replaceChildren(...catalog.provinces.map(p => new Option(p.name, p.id)));
+  form.elements.field.replaceChildren(...catalog.fields.map(f => new Option(f.name, f.id)));
+  const loaded = loadState(storage, regions); state = loaded.state;
+  state.settings.region = migrateProvince(state.settings.region);
+  if (state.session) state.session.settings.region = migrateProvince(state.session.settings.region);
+  notice(loaded.notice);
   setForm(state.settings);
-  map = new MapView($('#game-map'), markup, regions, id => select(id, Boolean(state.session)));
-  $('#game-map').setAttribute('aria-busy', 'false'); $('#start-game').disabled = false;
+  await refreshMap(state.session?.settings || state.settings);
   if (state.session?.status === 'graded') state = recordResult(state, state.session);
-  form.addEventListener('change', () => { state.settings = readSettings(); updateScopeNote(); persist(); });
+  form.addEventListener('change', async event => { state.settings = readSettings(); selectedId = null; updateScopeNote(); persist(); if (['region','field'].includes(event.target.name)) await refreshMap(state.settings); });
   form.addEventListener('submit', event => { event.preventDefault(); start(); });
   $('#submit-game').addEventListener('click', () => submit());
   $('#retry-wrong').addEventListener('click', () => retry(true));
@@ -278,8 +313,8 @@ try {
   $('#reset-all').addEventListener('click', () => {
     if (!confirm('이 브라우저의 지도 게임 진행·결과·누적 오답을 모두 지울까요? 다른 사이트의 기록은 지우지 않습니다.')) return;
     const removed = resetStorage(storage); state = emptyState(); selectedId = null; savingFailed = false;
-    setForm(state.settings); map.reset(); $('#show-names').checked = true;
-    render(); notice(removed ? '지도 게임의 모든 기록을 초기화했습니다.' : '현재 학습은 초기화했지만 브라우저 기록 삭제가 제한되어 있습니다.');
+    state.settings.region = catalog.defaultProvinceId; setForm(state.settings); map.reset(); $('#show-names').checked = true;
+    refreshMap(state.settings); notice(removed ? '지도 게임의 모든 기록을 초기화했습니다.' : '현재 학습은 초기화했지만 브라우저 기록 삭제가 제한되어 있습니다.');
   });
   render(); setInterval(tick, 1000);
 } catch (error) {

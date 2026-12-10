@@ -1,10 +1,10 @@
-import { DEFAULT_SETTINGS, normalizeSettings, gradeSession } from './quiz.js';
+import { DEFAULT_SETTINGS, normalizeSettings, gradeSession } from './quiz.js?v=0421202ff298983cd48caaabea65b8bd253b1860';
 
 export const STORAGE_KEY = 'korea-map-quiz:v1';
 export const emptyState = () => ({ version: 1, settings: { ...DEFAULT_SETTINGS }, session: null, history: [], stats: {} });
 
 export function validateSession(session, regions) {
-  if (!session || session.dataVersion !== 'gangwon-20250630-v1' || typeof session.id !== 'string') return null;
+  if (!session || !['gangwon-20250630-v1','korea-20250630-v2'].includes(session.dataVersion) || typeof session.id !== 'string') return null;
   const ids = new Set(regions.map(r => r.id));
   if (!Array.isArray(session.questions) || !session.questions.length || session.questions.length > regions.length) return null;
   const questionIds = new Set(session.questions.map(q => q.id));

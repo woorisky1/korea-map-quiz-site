@@ -8,9 +8,11 @@ function element(name, attributes = {}, text) {
 }
 
 export class MapView {
-  constructor(container, markup, regions, onSelect) {
+  constructor(container, markup, regions, onSelect, allRegions = regions) {
+    this.listeners = [];
     this.container = container;
     this.regions = new Map(regions.map(r => [r.id, r]));
+    this.answerNames = new Map(allRegions.map(r => [r.id, r.name]));
     const doc = new DOMParser().parseFromString(markup, 'image/svg+xml');
     if (doc.querySelector('parsererror')) throw new Error('지도 파일 형식에 오류가 있습니다.');
     this.svg = document.importNode(doc.documentElement, true);
@@ -24,19 +26,19 @@ export class MapView {
     let drag = null, suppressClick = false;
     const select = event => {
       const id = event.target.closest('[data-region-id]')?.dataset.regionId;
-      if (id && (!this.session || this.session.questions.some(q => q.id === id))) onSelect(id);
+      if (id && this.regions.has(id) && (!this.session || this.session.questions.some(q => q.id === id))) onSelect(id);
     };
-    this.svg.addEventListener('click', event => { if (!suppressClick) select(event); });
-    this.svg.addEventListener('keydown', event => {
+    this.listen(this.svg, 'click', event => { if (!suppressClick) select(event); });
+    this.listen(this.svg, 'keydown', event => {
       if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); select(event); }
     });
-    container.addEventListener('pointerdown', event => {
+    this.listen(container, 'pointerdown', event => {
       if (!event.isPrimary || event.button !== 0) return;
       suppressClick = false;
       drag = { id: event.pointerId, x: event.clientX, y: event.clientY, startX: this.view.x,
         startY: this.view.y, size: this.view.size, moved: false };
     });
-    container.addEventListener('pointermove', event => {
+    this.listen(container, 'pointermove', event => {
       if (!drag || event.pointerId !== drag.id) return;
       const dx = event.clientX - drag.x, dy = event.clientY - drag.y;
       if (!drag.moved && Math.hypot(dx, dy) < 6) return;
@@ -47,10 +49,15 @@ export class MapView {
       this.drawView();
     });
     const finish = () => { drag = null; };
-    container.addEventListener('pointerup', finish);
-    container.addEventListener('pointercancel', finish);
+    this.listen(container, 'pointerup', finish);
+    this.listen(container, 'pointercancel', finish);
     this.drawView();
   }
+
+  listen(node, event, listener) {
+    node.addEventListener(event, listener); this.listeners.push(() => node.removeEventListener(event, listener));
+  }
+  destroy() { this.listeners.forEach(remove => remove()); }
 
   drawView() {
     const view = this.view;
@@ -70,7 +77,7 @@ export class MapView {
   render(session, selectedId, showNames = true, showCorrect = false) {
     this.session = session;
     const graded = session?.status === 'graded';
-    const questions = session?.questions || [...this.regions.values()].map(r => ({ id: r.id }));
+    const questions = session?.questions || [...this.regions.values()].slice(0, [...this.regions.values()].some(r => r.field === 'attractions') ? 40 : Infinity).map(r => ({ id: r.id }));
     const questionIds = new Set(questions.map(q => q.id));
     for (const path of this.svg.querySelectorAll('path')) {
       const id = path.dataset.regionId;
@@ -86,9 +93,11 @@ export class MapView {
     for (const [index, question] of questions.entries()) {
       const region = this.regions.get(question.id), [x, y] = region.anchor.svg;
       let label;
-      if (!session) label = showNames ? region.name : '＋';
-      else label = `${index + 1}. ${graded && showCorrect ? region.name : this.regions.get(session.answers[question.id])?.name || '빈칸'}`;
-      const width = session ? 118 : showNames ? 84 : 32, height = 32;
+      const shorten = name => name && name.length > 9 ? name.slice(0, 8) + '…' : name;
+      if (!session) label = showNames ? shorten(region.baseName || region.name) : '＋';
+      else label = `${index + 1}. ${shorten(graded && showCorrect ? region.name : this.answerNames.get(session.answers[question.id])) || '빈칸'}`;
+      const estimatedWidth = [...label].reduce((sum, char) => sum + (/[가-힣]/.test(char) ? 17 : 9), 18);
+      const width = !session && !showNames ? 32 : Math.max(84, Math.min(190, estimatedWidth)), height = 32;
       let mx = x, my = y;
       const offsets = [[0, 0], [0, -38], [0, 38], [-65, 0], [65, 0], [0, -76], [0, 76]];
       for (const [dx, dy] of offsets) {
@@ -101,7 +110,7 @@ export class MapView {
       const fill = graded ? (correct ? '#8FD19E' : '#F28B82') : selectedId === question.id ? '#FFE08A' : '#fff';
       const chosen = session?.answers[question.id];
       const group = element('g', { 'data-region-id': question.id, class: 'question-marker', role: 'button', tabindex: '0',
-        'aria-label': session ? `문제 ${index + 1}${chosen ? ', 선택한 답 ' + this.regions.get(chosen).name : ', 미입력'}` : showNames ? region.name : '지역 선택',
+        'aria-label': session ? `문제 ${index + 1}${chosen ? ', 선택한 답 ' + this.answerNames.get(chosen) : ', 미입력'}` : showNames ? region.name : '지역 선택',
         'aria-pressed': String(selectedId === question.id) });
       if (mx !== x || my !== y) {
         group.append(element('line', { x1: x, y1: y, x2: mx, y2: my, stroke: '#444', 'stroke-width': 1.2 }),

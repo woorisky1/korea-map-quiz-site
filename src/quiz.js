@@ -3,16 +3,18 @@ export const DEFAULT_SETTINGS = Object.freeze({
   order: 'random', shuffleOptions: true, hints: true, timed: false,
 });
 export const SECONDS_PER_QUESTION = { beginner: 60, intermediate: 45, advanced: 30 };
+export const FIELD_IDS = ['administration','attractions','mountains','waters','temples','heritage','caves','mixed'];
 
 export function normalizeSettings(input = {}, regions = []) {
   const settings = { ...DEFAULT_SETTINGS, ...input };
-  if (!['all', 'cities', 'counties', ...regions.map(r => r.id)].includes(settings.region)) settings.region = 'all';
+  const provinces = regions.map(r => r.provinceId ?? r.code?.slice(0, 2)).filter(Boolean);
+  if (!['all', 'cities', 'counties', ...provinces, ...regions.map(r => r.id)].includes(settings.region)) settings.region = regions.some(r => r.provinceId) ? '32' : 'all';
   if (!['5', '10', '15', '30', 'all'].includes(String(settings.count))) settings.count = '10';
   settings.count = String(settings.count);
   if (!['beginner', 'intermediate', 'advanced'].includes(settings.difficulty)) settings.difficulty = 'beginner';
   if (!['sequential', 'random', 'wrong'].includes(settings.order)) settings.order = 'random';
   for (const key of ['shuffleOptions', 'hints', 'timed']) settings[key] = settings[key] === true;
-  settings.field = 'administration';
+  if (!FIELD_IDS.includes(settings.field)) settings.field = 'administration';
   return settings;
 }
 
@@ -27,27 +29,43 @@ export function shuffled(values, random = Math.random) {
 
 export function regionPool(regions, setting) {
   return regions.filter(r => setting === 'all' || (setting === 'cities' && r.name.endsWith('시'))
-    || (setting === 'counties' && r.name.endsWith('군')) || setting === r.id);
+    || (setting === 'counties' && r.name.endsWith('군')) || setting === r.id || setting === r.provinceId || setting === r.code?.slice(0, 2));
+}
+
+export function learningPool(regions, settings) {
+  return regionPool(regions, settings.region).filter(r => settings.field === 'mixed'
+    || (r.categories || [r.field || 'administration']).includes(settings.field));
+}
+
+export function optionPool(regions, settings) {
+  const primary = regions.filter(r => settings.field === 'mixed' || (r.categories || [r.field || 'administration']).includes(settings.field));
+  if (new Set(primary.map(r => r.name)).size >= 15) return primary;
+  return regions.filter(r => settings.field === 'administration' ? (r.field || 'administration') === 'administration' : r.field === 'attractions');
 }
 
 export function createOptions(target, regions, settings, random = Math.random) {
   if (regions.length < 15 || new Set(regions.map(r => r.id)).size !== regions.length) {
     throw new Error('중복 없는 선택지를 만들려면 검증된 지역이 15개 이상 필요합니다.');
   }
-  let distractors = shuffled(regions.filter(r => r.id !== target.id), random);
+  const seen = new Set([target.name]);
+  let distractors = shuffled(regions.filter(r => r.id !== target.id), random).filter(r => {
+    if (seen.has(r.name)) return false; seen.add(r.name); return true;
+  });
+  if (distractors.length < 14) throw new Error('서로 다른 이름의 선택지 15개를 만들 수 없습니다.');
   if (settings.difficulty === 'intermediate') {
     distractors.sort((a, b) => Number(b.name.at(-1) === target.name.at(-1)) - Number(a.name.at(-1) === target.name.at(-1)));
   } else if (settings.difficulty === 'advanced') {
     const distance = r => Math.hypot(r.anchor.lonLat[0] - target.anchor.lonLat[0], r.anchor.lonLat[1] - target.anchor.lonLat[1]);
     distractors.sort((a, b) => distance(a) - distance(b));
   }
+  if (target.provinceId) distractors.sort((a,b) => Number(b.provinceId === target.provinceId) - Number(a.provinceId === target.provinceId));
   const choices = [target, ...distractors.slice(0, 14)];
   return (settings.shuffleOptions ? shuffled(choices, random) : choices.sort((a, b) => a.name.localeCompare(b.name, 'ko'))).map(r => r.id);
 }
 
 export function createSession(regions, input, stats = {}, random = Math.random, now = Date.now(), previousIds = []) {
   const settings = normalizeSettings(input, regions);
-  let pool = regionPool(regions, settings.region);
+  let pool = learningPool(regions, settings);
   if (!pool.length) throw new Error('선택한 범위에 학습할 지역이 없습니다.');
   if (settings.order === 'random') pool = shuffled(pool, random);
   if (settings.order === 'wrong') pool = shuffled(pool, random).sort((a, b) => (stats[b.id]?.wrong || 0) - (stats[a.id]?.wrong || 0));
@@ -58,10 +76,11 @@ export function createSession(regions, input, stats = {}, random = Math.random, 
   }
   if (settings.order === 'random' && count < pool.length && previousIds.length === count
     && pool.slice(0, count).every(r => previousIds.includes(r.id))) [pool[0], pool[count]] = [pool[count], pool[0]];
-  const questions = pool.slice(0, count).map(r => ({ id: r.id, options: createOptions(r, regions, settings, random) }));
+  const candidates = optionPool(regions, settings);
+  const questions = pool.slice(0, count).map(r => ({ id: r.id, options: createOptions(r, candidates, settings, random) }));
   return {
     id: globalThis.crypto?.randomUUID?.() || `${now}-${Math.floor(random() * 1e9)}`,
-    dataVersion: 'gangwon-20250630-v1', settings, questions,
+    dataVersion: regions.some(r => r.provinceId) ? 'korea-20250630-v2' : 'gangwon-20250630-v1', settings, questions,
     activeIds: questions.map(q => q.id), answers: {}, status: 'playing', result: null,
     startedAt: now, deadline: settings.timed ? now + count * SECONDS_PER_QUESTION[settings.difficulty] * 1000 : null,
     retryMode: null,
@@ -115,6 +134,10 @@ export function recordResult(state, session) {
 }
 
 export function hintFor(region, difficulty) {
+  if (region.provinceId) {
+    const [x,y] = region.anchor.svg;
+    return `${region.provinceName} 안에서 ${y < 500 ? '북쪽' : '남쪽'} · ${x < 500 ? '서쪽' : '동쪽'}에 있는 ${region.field === 'attractions' ? '경관 지점' : region.baseName.endsWith('시') ? '시' : region.baseName.endsWith('군') ? '군' : '행정구역'}입니다.`;
+  }
   const [longitude, latitude] = region.anchor.lonLat;
   const location = `${latitude >= 37.8 ? '북부' : '남부'} · ${longitude >= 128.3 ? '동쪽' : '서쪽'}`;
   return difficulty === 'beginner' ? `${location}에 있는 ${region.name.endsWith('시') ? '시' : '군'}입니다.` : `${location}에 있습니다.`;
