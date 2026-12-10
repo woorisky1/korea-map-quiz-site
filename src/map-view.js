@@ -95,7 +95,7 @@ export class MapView {
       let label;
       const shorten = name => name && name.length > 9 ? name.slice(0, 8) + '…' : name;
       if (!session) label = showNames ? shorten(region.baseName || region.name) : '＋';
-      else label = `${index + 1}. ${shorten(graded && showCorrect ? region.name : this.answerNames.get(session.answers[question.id])) || '빈칸'}`;
+      else label = `${index + 1}. ${shorten(graded && showCorrect ? region.name : this.answerNames.get(session.answers[question.id])) || '?'}`;
       const estimatedWidth = [...label].reduce((sum, char) => sum + (/[가-힣]/.test(char) ? 17 : 9), 18);
       const width = !session && !showNames ? 32 : Math.max(84, Math.min(190, estimatedWidth)), height = 32;
       let mx = x, my = y;

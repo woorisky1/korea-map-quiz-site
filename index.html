@@ -7,9 +7,9 @@
   <meta name="description" content="관광통역안내사를 위한 시·도별 지명과 관광자원 지도 학습 게임">
   <link rel="icon" href="data:,">
   <title>지도 게임 · Korea Map Quiz</title>
-  <link rel="stylesheet" href="style.css?v=0421202ff298983cd48caaabea65b8bd253b1860">
-  <script type="module" src="src/app.js?v=0421202ff298983cd48caaabea65b8bd253b1860"></script>
-<meta name="app-build" content="0421202ff298983cd48caaabea65b8bd253b1860">
+  <link rel="stylesheet" href="style.css?v=f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11">
+  <script type="module" src="src/app.js?v=f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11"></script>
+<meta name="app-build" content="f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
@@ -45,7 +45,7 @@
     </section>
 
     <section id="quiz-section" hidden>
-      <div class="section-heading"><div><p class="eyebrow" id="round-label">오늘의 지도 학습</p><h1 id="quiz-heading">빈칸에 알맞은 지명을 골라 주세요</h1></div><button id="back-settings" class="quiet">설정으로</button></div>
+      <div class="section-heading"><div><p class="eyebrow" id="round-label">오늘의 지도 학습</p><h1 id="quiz-heading">물음표에 알맞은 지명을 골라 주세요</h1></div><button id="back-settings" class="quiet">설정으로</button></div>
       <div class="progress-row"><span id="progress-text" role="status"></span><span id="timer" aria-label="남은 시간" hidden></span></div>
       <progress id="answer-progress" value="0" max="10" aria-label="답 입력 진행률"></progress>
     </section>
@@ -54,7 +54,7 @@
       <aside id="answer-card" class="card answer-card">
         <div id="study-message"><p class="eyebrow">먼저 살펴보기</p><h2 id="study-name">강원 18개 시군</h2><p>지도를 눌러 지역을 살펴보세요. 준비가 되면 위에서 학습을 시작하세요.</p><p class="muted small">문제를 푸는 동안에는 지명을 숨기며 제출 후에만 정답을 표시합니다.</p></div>
         <div id="question-panel" hidden>
-          <p id="question-number" class="eyebrow"></p><h2 id="answer-title">빈칸을 선택하세요</h2>
+          <p id="question-number" class="eyebrow"></p><h2 id="answer-title">물음표를 선택하세요</h2>
           <p id="answer-instruction" class="muted small">선택한 답은 제출 전까지 바꿀 수 있습니다.</p>
           <div id="options" class="options" role="group" aria-label="지명 선택지"></div>
           <button id="hint-button" class="quiet full">위치 힌트 보기</button><p id="hint-text" class="hint" hidden></p>
@@ -64,7 +64,7 @@
       </aside>
     </section>
 
-    <section id="question-list-section" class="card question-list-section" hidden><h2>문제 목록</h2><p class="muted small">지도에서 선택하기 어려운 빈칸은 여기서 선택하세요. 초록색 잠금 문항은 이전에 맞힌 답입니다.</p><div id="question-list" class="question-list"></div></section>
+    <section id="question-list-section" class="card question-list-section" hidden><h2>문제 목록</h2><p class="muted small">지도에서 선택하기 어려운 물음표는 여기서 선택하세요. 초록색 잠금 문항은 이전에 맞힌 답입니다.</p><div id="question-list" class="question-list"></div></section>
 
     <section id="results" class="card results" hidden>
       <p class="eyebrow">학습 결과</p><h2 id="result-title" tabindex="-1">오늘의 학습을 마쳤습니다</h2>
@@ -76,6 +76,6 @@
   </main>
 
   <dialog id="history-dialog"><div class="dialog-heading"><h2>나의 학습 기록</h2><button data-close="history-dialog">닫기</button></div><div id="history-content"></div><button id="export-records">기록 JSON 백업</button></dialog>
-  <dialog id="help-dialog"><div class="dialog-heading"><h2>사용 방법</h2><button data-close="help-dialog">닫기</button></div><ol><li>학습 범위·문제 수를 정하고 시작하세요.</li><li>지도 빈칸이나 문제 목록을 누르고 15개 선택지에서 답을 고르세요. 제출 전까지 수정할 수 있습니다.</li><li>모두 입력하면 제출하세요. 결과에서 오답만 다시 풀면 기존 정답은 유지됩니다.</li></ol><p>모바일은 선택지가 3열로 바뀝니다. 작은 빈칸은 지도 확대 또는 문제 목록으로 선택하세요.</p><p>난이도는 오답 선택지 구성과 시간제한 사용 시 문제당 시간(초급 60초·중급 45초·고급 30초)을 바꿉니다. 힌트는 내부 라벨점 기준의 대략적인 방향이며 정확한 도심 위치는 아닙니다.</p><p>시간제한 사용 시 제한시간이 지나면 미입력 문항도 오답으로 자동 채점합니다. 문제 수가 범위 내 데이터보다 많으면 전체 지역 수만큼 출제합니다.</p><p>분야별 등록 자료 수는 시·도마다 다릅니다. 관광자원은 국립공원공단 경관자원 원본의 지점 좌표이며 이름에 따른 분류입니다. 모든 관광자원·국립공원·유산의 완전한 목록은 아닙니다.</p></dialog>
+  <dialog id="help-dialog"><div class="dialog-heading"><h2>사용 방법</h2><button data-close="help-dialog">닫기</button></div><ol><li>학습 범위·문제 수를 정하고 시작하세요.</li><li>지도 물음표나 문제 목록을 누르고 15개 선택지에서 답을 고르세요. 제출 전까지 수정할 수 있습니다.</li><li>모두 입력하면 제출하세요. 결과에서 오답만 다시 풀면 기존 정답은 유지됩니다.</li></ol><p>모바일은 선택지가 3열로 바뀝니다. 작은 물음표는 지도 확대 또는 문제 목록으로 선택하세요.</p><p>난이도는 오답 선택지 구성과 시간제한 사용 시 문제당 시간(초급 60초·중급 45초·고급 30초)을 바꿉니다. 힌트는 내부 라벨점 기준의 대략적인 방향이며 정확한 도심 위치는 아닙니다.</p><p>시간제한 사용 시 제한시간이 지나면 미입력 문항도 오답으로 자동 채점합니다. 문제 수가 범위 내 데이터보다 많으면 전체 지역 수만큼 출제합니다.</p><p>분야별 등록 자료 수는 시·도마다 다릅니다. 관광자원은 국립공원공단 경관자원 원본의 지점 좌표이며 이름에 따른 분류입니다. 모든 관광자원·국립공원·유산의 완전한 목록은 아닙니다.</p></dialog>
 </body>
 </html>

@@ -1,7 +1,7 @@
 import { normalizeSettings, regionPool, learningPool, createSession, chooseAnswer, answeredCount, gradeSession,
-  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=0421202ff298983cd48caaabea65b8bd253b1860';
-import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=0421202ff298983cd48caaabea65b8bd253b1860';
-import { MapView } from './map-view.js?v=0421202ff298983cd48caaabea65b8bd253b1860';
+  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11';
+import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11';
+import { MapView } from './map-view.js?v=f2d4fb7df2c01b02bfb9a7e86340d149a3ba1c11';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#settings-form');
@@ -27,6 +27,7 @@ async function refreshMap(settings) {
     map = new MapView($('#game-map'), svgCache.get(province.id), visible, id => select(id, Boolean(state.session)), regions);
     $('#game-map').setAttribute('aria-label', province.name + ' 학습 지도');
     $('#map-source').textContent = catalog.sourceNote + '. 경계선은 2025년 기준이며 최신 경계선 검증 전입니다.'
+      + ' 작은 해상 섬은 생략했습니다(1㎢ 미만, 학습 지점 지형 유지).'
       + (province.omittedRegions ? ` 최신 명칭 연계 미확인 ${province.omittedRegions}개 구역은 출제하지 않습니다.` : '')
       + (settings.field !== 'administration' ? ' ' + catalog.poiNote : '');
     $('#map-help').textContent = settings.field === 'administration' ? '작은 지명은 확대하거나 문제 목록으로 선택하세요. 드래그하면 이동합니다.' : '시작 전 지도에는 최대 40개 대표 지점을 표시합니다. 실제 출제는 등록된 전체 자료에서 선택합니다.';
@@ -119,7 +120,7 @@ function renderQuestion() {
   const question = session.questions[index], name = byId.get(question.id).name;
   const graded = session.status === 'graded', locked = !session.activeIds.includes(question.id);
   $('#question-number').textContent = `문제 ${index + 1} / ${session.questions.length}${locked && !graded ? ' · 이전 정답 유지' : ''}`;
-  $('#answer-title').textContent = graded ? name : `지도 속 ${index + 1}번 빈칸`;
+  $('#answer-title').textContent = graded ? name : `지도 속 ${index + 1}번 ?`;
   $('#answer-instruction').textContent = graded ? '선택한 답과 실제 정답을 비교하세요.'
     : locked ? '이전에 맞힌 답을 유지했습니다. 오답 문항을 선택해 주세요.' : '15개 중 하나를 고르세요. 제출 전까지 바꿀 수 있습니다.';
   const options = $('#options'); options.replaceChildren(); options.hidden = graded;
@@ -153,7 +154,7 @@ function renderQuestionList() {
   for (const [index, question] of session.questions.entries()) {
     const button = document.createElement('button'), answer = byId.get(session.answers[question.id])?.name;
     button.type = 'button'; button.dataset.questionId = question.id;
-    button.textContent = `${index + 1}. ${answer || '미입력'}`;
+    button.textContent = `${index + 1}. ${answer || '?'}`;
     button.setAttribute('aria-pressed', String(question.id === selectedId));
     if (question.id === selectedId) button.classList.add('selected');
     if (session.status === 'graded') {
@@ -208,7 +209,7 @@ function render() {
     $('#progress-text').textContent = session.status === 'graded' ? `${session.questions.length}문제 채점 완료` : `${count} / ${session.questions.length} 답 입력${session.retryMode === 'wrong' ? ` · ${session.questions.length - session.activeIds.length}개 정답 유지` : ''}`;
     $('#answer-progress').max = session.questions.length; $('#answer-progress').value = count;
     $('#round-label').textContent = session.retryMode === 'wrong' ? '오답만 다시 학습' : '오늘의 지도 학습';
-    $('#quiz-heading').textContent = session.status === 'graded' ? '지도에서 정답과 오답을 확인하세요' : '빈칸에 알맞은 지명을 골라 주세요';
+    $('#quiz-heading').textContent = session.status === 'graded' ? '지도에서 정답과 오답을 확인하세요' : '물음표에 알맞은 지명을 골라 주세요';
   }
   renderMap(); renderQuestion(); renderQuestionList(); renderResults(); tick();
 }
