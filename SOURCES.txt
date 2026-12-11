@@ -14,3 +14,9 @@ https://www.data.go.kr/data/15136451/fileData.do
 해수욕장(2014/2017 조사) https://www.data.go.kr/data/15149390/fileData.do
 UNESCO https://whc.unesco.org/en/statesparties/KR
 명칭·좌표·출처 사실 정보만 추출. 지점별 출처/범위 제약은 sources.html 및 data JSON 참조. 현재 운영·전국 온천 지정 전체 목록이 아님.
+
+국립공원 게임(2026-12-12 확인): 국립공원공단 2026국립공원기본통계(2025-12-31) pp.102-104, 공공누리 제1유형 출처표시.
+https://www.knps.or.kr/front/portal/stats/statsDtl.do?menuNo=8000627&refId=REFM000892
+https://www.data.go.kr/data/15087584/fileData.do
+금정산 공식2026소개 추가, 한라산제외23공원/88소속연결. 대표점은기존공단경관·팔공산기상청예보·금정산공단지질명소. 청사166곳 공식주소/안내좌표.
+지점별출처 data/park-facts.json, data/park-seats.json, data/park-game.json 및 sources.html 참조. 아이콘은프로젝트자체SVG, 원본사진·지도이미지·소개설명문복제없음.

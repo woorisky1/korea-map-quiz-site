@@ -1,0 +1,187 @@
+{
+  "checkedAt": "2026-12-12",
+  "note": "공단 공식 23개 소개페이지의 공원 명칭·유형과 지점 출처만 추출. 소개 설명문·사진·지도는 복제하지 않음.",
+  "parks": [
+    {
+      "id": "120700",
+      "name": "가야산국립공원",
+      "shortName": "가야산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120700&menuNo=7020084"
+    },
+    {
+      "id": "121900",
+      "name": "경주국립공원",
+      "shortName": "경주",
+      "kind": "culture",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121900&menuNo=7020085"
+    },
+    {
+      "id": "120200",
+      "name": "계룡산국립공원",
+      "shortName": "계룡산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120200&menuNo=7020086"
+    },
+    {
+      "id": "122800",
+      "name": "금정산국립공원",
+      "shortName": "금정산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=122800&menuNo=8000789",
+      "point": {
+        "lonLat": [
+          129.0552,
+          35.2689
+        ],
+        "source": "https://www.data.go.kr/data/15137890/fileData.do",
+        "date": "2024-09-23",
+        "label": "부산 국가 지질공원 금정산 지질명소",
+        "kind": "국립공원공단 금정산 지질명소 대표점"
+      }
+    },
+    {
+      "id": "120600",
+      "name": "내장산국립공원",
+      "shortName": "내장산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120600&menuNo=7020087"
+    },
+    {
+      "id": "121200",
+      "name": "다도해해상국립공원",
+      "shortName": "다도해해상",
+      "kind": "sea",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121200&menuNo=7020088"
+    },
+    {
+      "id": "120800",
+      "name": "덕유산국립공원",
+      "shortName": "덕유산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120800&menuNo=7020089"
+    },
+    {
+      "id": "122000",
+      "name": "무등산국립공원",
+      "shortName": "무등산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=122000&menuNo=7020090"
+    },
+    {
+      "id": "121800",
+      "name": "변산반도국립공원",
+      "shortName": "변산반도",
+      "kind": "sea",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121800&menuNo=7020091"
+    },
+    {
+      "id": "121500",
+      "name": "북한산국립공원",
+      "shortName": "북한산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121500&menuNo=7020092"
+    },
+    {
+      "id": "120400",
+      "name": "설악산국립공원",
+      "shortName": "설악산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120400&menuNo=7020093"
+    },
+    {
+      "id": "121600",
+      "name": "소백산국립공원",
+      "shortName": "소백산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121600&menuNo=7020094"
+    },
+    {
+      "id": "120500",
+      "name": "속리산국립공원",
+      "shortName": "속리산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120500&menuNo=7020095"
+    },
+    {
+      "id": "120900",
+      "name": "오대산국립공원",
+      "shortName": "오대산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120900&menuNo=7020096"
+    },
+    {
+      "id": "121400",
+      "name": "월악산국립공원",
+      "shortName": "월악산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121400&menuNo=7020097"
+    },
+    {
+      "id": "121700",
+      "name": "월출산국립공원",
+      "shortName": "월출산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121700&menuNo=7020098"
+    },
+    {
+      "id": "121000",
+      "name": "주왕산국립공원",
+      "shortName": "주왕산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121000&menuNo=7020099"
+    },
+    {
+      "id": "120100",
+      "name": "지리산국립공원",
+      "shortName": "지리산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120100&menuNo=7020100"
+    },
+    {
+      "id": "121300",
+      "name": "치악산국립공원",
+      "shortName": "치악산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121300&menuNo=7020101"
+    },
+    {
+      "id": "122200",
+      "name": "태백산국립공원",
+      "shortName": "태백산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=122200&menuNo=8000275"
+    },
+    {
+      "id": "121100",
+      "name": "태안해안국립공원",
+      "shortName": "태안해안",
+      "kind": "sea",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121100&menuNo=7020102"
+    },
+    {
+      "id": "122400",
+      "name": "팔공산국립공원",
+      "shortName": "팔공산",
+      "kind": "mountain",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=122400&menuNo=8000739",
+      "point": {
+        "lonLat": [
+          128.695,
+          36.016389
+        ],
+        "source": "https://apihub.kma.go.kr/getAttachFile.do?fileName=%28250305%29%EC%82%B0%EC%95%85%EC%98%88%EB%B3%B4+API+%EC%84%9C%EB%B9%84%EC%8A%A4+%ED%99%9C%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C_f.pdf",
+        "date": "2025-03-05",
+        "label": "팔공산 정상 산악예보 지점",
+        "kind": "기상청 산악예보 대표점"
+      }
+    },
+    {
+      "id": "120300",
+      "name": "한려해상국립공원",
+      "shortName": "한려해상",
+      "kind": "sea",
+      "source": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120300&menuNo=7020103"
+    }
+  ]
+}

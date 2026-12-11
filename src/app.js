@@ -1,7 +1,7 @@
 import { normalizeSettings, regionPool, learningPool, createSession, chooseAnswer, answeredCount, gradeSession,
-  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=bdb53b38ce34d73f40e96b18c64c56f502ab7385';
-import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=bdb53b38ce34d73f40e96b18c64c56f502ab7385';
-import { MapView } from './map-view.js?v=bdb53b38ce34d73f40e96b18c64c56f502ab7385';
+  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=597abb27a22092fa359a71ba2a9814b2bde19564';
+import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=597abb27a22092fa359a71ba2a9814b2bde19564';
+import { MapView } from './map-view.js?v=597abb27a22092fa359a71ba2a9814b2bde19564';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#settings-form');

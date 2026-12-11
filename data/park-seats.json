@@ -1,0 +1,2500 @@
+{
+  "note": "확인된 청사/본청 민원실 안내 좌표. 일반 행정라벨점과 구분.",
+  "records": [
+    {
+      "id": "seat-0",
+      "name": "과천시청",
+      "provinceId": "31",
+      "regionId": "sgis-31110",
+      "kind": "city",
+      "address": "경기 과천시 관문로 69 (중앙동, 과천시청)",
+      "lonLat": [
+        126.986797527355,
+        37.4302215701575
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-1",
+      "name": "광명시청",
+      "provinceId": "31",
+      "regionId": "sgis-31060",
+      "kind": "city",
+      "address": "경기 광명시 시청로 20 (철산동, 광명시청)",
+      "lonLat": [
+        126.864847534268,
+        37.4790991215825
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-2",
+      "name": "광주시청",
+      "provinceId": "31",
+      "regionId": "sgis-31250",
+      "kind": "city",
+      "address": "경기 광주시 행정타운로 50 (송정동, 광주시청)",
+      "lonLat": [
+        127.255069212664,
+        37.4292876633623
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-3",
+      "name": "구리시청",
+      "provinceId": "31",
+      "regionId": "sgis-31120",
+      "kind": "city",
+      "address": "경기 구리시 아차산로 439 (교문동, 구리시청, 구리시의회)",
+      "lonLat": [
+        127.129640137928,
+        37.5943497638182
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-4",
+      "name": "군포시청",
+      "provinceId": "31",
+      "regionId": "sgis-31160",
+      "kind": "city",
+      "address": "경기 군포시 청백리길 6 (금정동, 군포시청)",
+      "lonLat": [
+        126.935315837531,
+        37.3610230650576
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-5",
+      "name": "김포시청",
+      "provinceId": "31",
+      "regionId": "sgis-31230",
+      "kind": "city",
+      "address": "경기 김포시 사우중로 1 (사우동, 김포시청)",
+      "lonLat": [
+        126.714307496432,
+        37.616063971697
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-6",
+      "name": "남양주시청",
+      "provinceId": "31",
+      "regionId": "sgis-31130",
+      "kind": "city",
+      "address": "경기 남양주시 경춘로 1037 (금곡동, 남양주시청제1청사)",
+      "lonLat": [
+        127.217995427756,
+        37.636616841679
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-7",
+      "name": "동두천시청",
+      "provinceId": "31",
+      "regionId": "sgis-31080",
+      "kind": "city",
+      "address": "경기 동두천시 방죽로 23 (생연동, 동두천시청,동두천시의회)",
+      "lonLat": [
+        127.060692893288,
+        37.9036977131836
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-8",
+      "name": "부천시청",
+      "provinceId": "31",
+      "regionId": "city-31-4119",
+      "kind": "city",
+      "address": "경기 부천시 원미구 길주로 210 (중동, 부천시청)",
+      "lonLat": [
+        126.765349745352,
+        37.5035709606885
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-9",
+      "name": "성남시청",
+      "provinceId": "31",
+      "regionId": "city-31-4113",
+      "kind": "city",
+      "address": "경기 성남시 중원구 성남대로 997 (여수동, 성남시청)",
+      "lonLat": [
+        127.126279964189,
+        37.4201775351126
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-10",
+      "name": "수원시청",
+      "provinceId": "31",
+      "regionId": "city-31-4111",
+      "kind": "city",
+      "address": "경기 수원시 팔달구 월드컵로 336 (우만동, 경기도여권민원실)",
+      "lonLat": [
+        127.033443281328,
+        37.2881885962678
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-11",
+      "name": "시흥시청",
+      "provinceId": "31",
+      "regionId": "sgis-31150",
+      "kind": "city",
+      "address": "경기 시흥시 시청로 20 (장현동, 시흥시청)",
+      "lonLat": [
+        126.804065215967,
+        37.3804222348831
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-12",
+      "name": "안산시청",
+      "provinceId": "31",
+      "regionId": "city-31-4127",
+      "kind": "city",
+      "address": "경기 안산시 단원구 화랑로 387 (고잔동, 안산시청)",
+      "lonLat": [
+        126.83271351583,
+        37.3225569017972
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-13",
+      "name": "안성시청",
+      "provinceId": "31",
+      "regionId": "sgis-31220",
+      "kind": "city",
+      "address": "경기 안성시 시청길 25 (봉산동, 안성시청)",
+      "lonLat": [
+        127.279209977315,
+        37.0083078624137
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-14",
+      "name": "안양시청",
+      "provinceId": "31",
+      "regionId": "city-31-4117",
+      "kind": "city",
+      "address": "경기 안양시 동안구 시민대로 235 (관양동, 안양시청)",
+      "lonLat": [
+        126.956858356687,
+        37.3942980869639
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-15",
+      "name": "양주시청",
+      "provinceId": "31",
+      "regionId": "sgis-31260",
+      "kind": "city",
+      "address": "경기 양주시 부흥로 1533 (남방동, 양주시보건소,양주시의회,양주시청)",
+      "lonLat": [
+        127.044913116967,
+        37.7853531350697
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-16",
+      "name": "여주시청",
+      "provinceId": "31",
+      "regionId": "sgis-31280",
+      "kind": "city",
+      "address": "경기 여주시 세종로 1 (홍문동, 여주시청)",
+      "lonLat": [
+        127.636624376786,
+        37.2982137906158
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-17",
+      "name": "오산시청",
+      "provinceId": "31",
+      "regionId": "sgis-31140",
+      "kind": "city",
+      "address": "경기 오산시 성호대로 141 (오산동, 오산시청)",
+      "lonLat": [
+        127.077663468393,
+        37.1490366159369
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-18",
+      "name": "용인시청",
+      "provinceId": "31",
+      "regionId": "city-31-4146",
+      "kind": "city",
+      "address": "경기 용인시 처인구 중부대로 1199 (삼가동, 용인시청)",
+      "lonLat": [
+        127.177896258177,
+        37.2410193565378
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-19",
+      "name": "의왕시청",
+      "provinceId": "31",
+      "regionId": "sgis-31170",
+      "kind": "city",
+      "address": "경기 의왕시 시청로 11 (고천동, 의왕시청)",
+      "lonLat": [
+        126.968255549079,
+        37.3455133020759
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-20",
+      "name": "의정부시청",
+      "provinceId": "31",
+      "regionId": "sgis-31030",
+      "kind": "city",
+      "address": "경기 의정부시 시민로 1 (의정부동, 의정부시청)",
+      "lonLat": [
+        127.033835448033,
+        37.7380644997826
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-21",
+      "name": "이천시청",
+      "provinceId": "31",
+      "regionId": "sgis-31210",
+      "kind": "city",
+      "address": "경기 이천시 부악로 40 (중리동, 이천시청)",
+      "lonLat": [
+        127.435036587502,
+        37.2721230777852
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-22",
+      "name": "파주시청",
+      "provinceId": "31",
+      "regionId": "sgis-31200",
+      "kind": "city",
+      "address": "경기 파주시 시청로 50 (아동동, 파주시청)",
+      "lonLat": [
+        126.779875804983,
+        37.7600428240412
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-23",
+      "name": "평택시청",
+      "provinceId": "31",
+      "regionId": "sgis-31070",
+      "kind": "city",
+      "address": "경기 평택시 경기대로 245 (비전동, 평택시청)",
+      "lonLat": [
+        127.112525334603,
+        36.9922987648024
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-24",
+      "name": "포천시청",
+      "provinceId": "31",
+      "regionId": "sgis-31270",
+      "kind": "city",
+      "address": "경기 포천시 중앙로 87 (신읍동, 포천시청)",
+      "lonLat": [
+        127.200338917804,
+        37.8946997465784
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-25",
+      "name": "하남시청",
+      "provinceId": "31",
+      "regionId": "sgis-31180",
+      "kind": "city",
+      "address": "경기 하남시 대청로 10 (신장동, 하남시청)",
+      "lonLat": [
+        127.214776054013,
+        37.5393456277294
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-26",
+      "name": "화성시청",
+      "provinceId": "31",
+      "regionId": "sgis-31240",
+      "kind": "city",
+      "address": "경기 화성시 만세구 남양읍 시청로 159 (남양리, 화성시청)",
+      "lonLat": [
+        126.832623255186,
+        37.1998337419711
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-27",
+      "name": "강릉시청",
+      "provinceId": "32",
+      "regionId": "sgis-32030",
+      "kind": "city",
+      "address": "강원특별자치도 강릉시 강릉대로 33 (홍제동, 강릉시청)",
+      "lonLat": [
+        128.875443586651,
+        37.7532226734235
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-28",
+      "name": "강원특별자치도청",
+      "provinceId": "32",
+      "regionId": null,
+      "kind": "province",
+      "address": "강원특별자치도 춘천시 중앙로 1 (봉의동, 강원특별자치도청)",
+      "lonLat": [
+        127.731031816584,
+        37.8854084153912
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-29",
+      "name": "동해시청",
+      "provinceId": "32",
+      "regionId": "sgis-32040",
+      "kind": "city",
+      "address": "강원 동해시 천곡로 77 (천곡동, 동해시청)",
+      "lonLat": [
+        129.114360617829,
+        37.524730226924
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-30",
+      "name": "삼척시청",
+      "provinceId": "32",
+      "regionId": "sgis-32070",
+      "kind": "city",
+      "address": "강원 삼척시 중앙로 296 (교동, 삼척시청)",
+      "lonLat": [
+        129.165625714846,
+        37.449887097294
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-31",
+      "name": "속초시청",
+      "provinceId": "32",
+      "regionId": "sgis-32060",
+      "kind": "city",
+      "address": "강원 속초시 중앙로 183 (중앙동, 속초시청)",
+      "lonLat": [
+        128.591941722601,
+        38.2076617872379
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-32",
+      "name": "원주시청",
+      "provinceId": "32",
+      "regionId": "sgis-32020",
+      "kind": "city",
+      "address": "강원 원주시 시청로 1 (무실동, 원주시청)",
+      "lonLat": [
+        127.919722776646,
+        37.3419249898787
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-33",
+      "name": "태백시청",
+      "provinceId": "32",
+      "regionId": "sgis-32050",
+      "kind": "city",
+      "address": "강원 태백시 태붐로 21 (황지동, 태백시청)",
+      "lonLat": [
+        128.986553952798,
+        37.1642167715621
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-34",
+      "name": "제천시청",
+      "provinceId": "33",
+      "regionId": "sgis-33030",
+      "kind": "city",
+      "address": "충북 제천시 내토로 295 (천남동, 제천시청)",
+      "lonLat": [
+        128.191498667819,
+        37.1330132858757
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-35",
+      "name": "충북도청",
+      "provinceId": "33",
+      "regionId": null,
+      "kind": "province",
+      "address": "충북 청주시 상당구 상당로 82 (문화동, 충청북도청)",
+      "lonLat": [
+        127.491428436987,
+        36.6353867908159
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-36",
+      "name": "충주시청",
+      "provinceId": "33",
+      "regionId": "sgis-33020",
+      "kind": "city",
+      "address": "충북 충주시 으뜸로 21 (금릉동, 충주시청)",
+      "lonLat": [
+        127.926555045286,
+        36.9907359509905
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-37",
+      "name": "계룡시청",
+      "provinceId": "34",
+      "regionId": "sgis-34070",
+      "kind": "city",
+      "address": "충남 계룡시 장안로 46 (금암동, 계룡시청)",
+      "lonLat": [
+        127.248778386314,
+        36.2744500923755
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-38",
+      "name": "공주시청",
+      "provinceId": "34",
+      "regionId": "sgis-34020",
+      "kind": "city",
+      "address": "충남 공주시 봉황로 1 (봉황동, 공주시청)",
+      "lonLat": [
+        127.119069274839,
+        36.4461617427402
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-39",
+      "name": "논산시청",
+      "provinceId": "34",
+      "regionId": "sgis-34060",
+      "kind": "city",
+      "address": "충남 논산시 시민로210번길 9 (내동, 논산시청)",
+      "lonLat": [
+        127.098257998617,
+        36.1875524993012
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-40",
+      "name": "당진시청",
+      "provinceId": "34",
+      "regionId": "sgis-34080",
+      "kind": "city",
+      "address": "충남 당진시 시청1로 1 (수청동, 당진시청)",
+      "lonLat": [
+        126.645971032203,
+        36.8897414295142
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-41",
+      "name": "보령시청",
+      "provinceId": "34",
+      "regionId": "sgis-34030",
+      "kind": "city",
+      "address": "충남 보령시 성주산로 77 (명천동, 보령시청)",
+      "lonLat": [
+        126.612772190021,
+        36.333575632529
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-42",
+      "name": "서산시청",
+      "provinceId": "34",
+      "regionId": "sgis-34050",
+      "kind": "city",
+      "address": "충남 서산시 관아문길 1 (읍내동, 서산시청)",
+      "lonLat": [
+        126.449503612813,
+        36.7839636029085
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-43",
+      "name": "아산시청",
+      "provinceId": "34",
+      "regionId": "sgis-34040",
+      "kind": "city",
+      "address": "충남 아산시 시민로 456 (온천동, 아산시청)",
+      "lonLat": [
+        127.001910693155,
+        36.7902550560626
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-44",
+      "name": "천안시청",
+      "provinceId": "34",
+      "regionId": "city-34-4413",
+      "kind": "city",
+      "address": "충남 천안시 서북구 번영로 156 (불당동, 천안시청)",
+      "lonLat": [
+        127.113046978689,
+        36.8161298541125
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-45",
+      "name": "충남도청",
+      "provinceId": "34",
+      "regionId": null,
+      "kind": "province",
+      "address": "충남 홍성군 홍북읍 충남대로 21 (신경리, 충청남도청)",
+      "lonLat": [
+        126.672803575984,
+        36.6589926132573
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-46",
+      "name": "경북도청",
+      "provinceId": "37",
+      "regionId": null,
+      "kind": "province",
+      "address": "경북 안동시 풍천면 도청대로 455 (갈전리, 경상북도청)",
+      "lonLat": [
+        128.505722686385,
+        36.5761205474728
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-47",
+      "name": "경산시청",
+      "provinceId": "37",
+      "regionId": "sgis-37100",
+      "kind": "city",
+      "address": "경북 경산시 남매로 159 (중방동, 경산시청, 경산시의회)",
+      "lonLat": [
+        128.741819691839,
+        35.825303450468
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-48",
+      "name": "경주시청",
+      "provinceId": "37",
+      "regionId": "sgis-37020",
+      "kind": "city",
+      "address": "경북 경주시 양정로 260 (동천동, 경주시청)",
+      "lonLat": [
+        129.224763437153,
+        35.856214023562
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-49",
+      "name": "구미시청",
+      "provinceId": "37",
+      "regionId": "sgis-37050",
+      "kind": "city",
+      "address": "경북 구미시 송정대로 55 (송정동, 구미시청)",
+      "lonLat": [
+        128.34382132634,
+        36.1200152839962
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-50",
+      "name": "김천시청",
+      "provinceId": "37",
+      "regionId": "sgis-37030",
+      "kind": "city",
+      "address": "경북 김천시 시청1길 1 (신음동, 김천시청)",
+      "lonLat": [
+        128.11330773026,
+        36.1397151155223
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-51",
+      "name": "문경시청",
+      "provinceId": "37",
+      "regionId": "sgis-37090",
+      "kind": "city",
+      "address": "경북 문경시 당교로 225 (모전동, 문경시청)",
+      "lonLat": [
+        128.187405044754,
+        36.5869233979831
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-52",
+      "name": "상주시청",
+      "provinceId": "37",
+      "regionId": "sgis-37080",
+      "kind": "city",
+      "address": "경북 상주시 상산로 223 (남성동, 상주시청)",
+      "lonLat": [
+        128.158738608852,
+        36.4113827694825
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-53",
+      "name": "안동시청",
+      "provinceId": "37",
+      "regionId": "sgis-37040",
+      "kind": "city",
+      "address": "경북 안동시 퇴계로 115 (명륜동, 안동시청)",
+      "lonLat": [
+        128.730260547553,
+        36.5681878023317
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-54",
+      "name": "영주시청",
+      "provinceId": "37",
+      "regionId": "sgis-37060",
+      "kind": "city",
+      "address": "경북 영주시 시청로 1 (휴천동, 영주시청)",
+      "lonLat": [
+        128.622653447981,
+        36.8062311057323
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-55",
+      "name": "영천시청",
+      "provinceId": "37",
+      "regionId": "sgis-37070",
+      "kind": "city",
+      "address": "경북 영천시 시청로 16 (문외동, 영천시청)",
+      "lonLat": [
+        128.938648577077,
+        35.9732816400091
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-56",
+      "name": "포항시청",
+      "provinceId": "37",
+      "regionId": "city-37-4711",
+      "kind": "city",
+      "address": "경북 포항시 남구 시청로 1 (대잠동, 포항시청)",
+      "lonLat": [
+        129.343888555728,
+        36.0187288156982
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-57",
+      "name": "거제시청",
+      "provinceId": "38",
+      "regionId": "sgis-38090",
+      "kind": "city",
+      "address": "경남 거제시 계룡로 125 (고현동, 거제시청)",
+      "lonLat": [
+        128.620772217206,
+        34.8805422774024
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-58",
+      "name": "경남도청",
+      "provinceId": "38",
+      "regionId": null,
+      "kind": "province",
+      "address": "경남 창원시 의창구 중앙대로 300 (사림동, 경상남도청)",
+      "lonLat": [
+        128.691940442146,
+        35.2378032514675
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-59",
+      "name": "김해시청",
+      "provinceId": "38",
+      "regionId": "sgis-38070",
+      "kind": "city",
+      "address": "경남 김해시 김해대로 2401 (부원동, 김해시청)",
+      "lonLat": [
+        128.889833845303,
+        35.2287869895257
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-60",
+      "name": "밀양시청",
+      "provinceId": "38",
+      "regionId": "sgis-38080",
+      "kind": "city",
+      "address": "경남 밀양시 밀양대로 2047 (교동, 밀양시청)",
+      "lonLat": [
+        128.747419157463,
+        35.5034482908636
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-61",
+      "name": "사천시청",
+      "provinceId": "38",
+      "regionId": "sgis-38060",
+      "kind": "city",
+      "address": "경남 사천시 용현면 시청로 77 (덕곡리, 사천시청)",
+      "lonLat": [
+        128.064746550268,
+        35.0035881294622
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-62",
+      "name": "양산시청",
+      "provinceId": "38",
+      "regionId": "sgis-38100",
+      "kind": "city",
+      "address": "경남 양산시 중앙로 39 (남부동, 양산시청)",
+      "lonLat": [
+        129.038116541965,
+        35.3351565259481
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-63",
+      "name": "진주시청",
+      "provinceId": "38",
+      "regionId": "sgis-38030",
+      "kind": "city",
+      "address": "경남 진주시 동진로 155 (상대동, 진주시청)",
+      "lonLat": [
+        128.108822830868,
+        35.1802432613252
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-64",
+      "name": "통영시청",
+      "provinceId": "38",
+      "regionId": "sgis-38050",
+      "kind": "city",
+      "address": "경남 통영시 통영해안로 515 (무전동, 통영시청)",
+      "lonLat": [
+        128.433177937985,
+        34.8543422776641
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-65",
+      "name": "군산시청",
+      "provinceId": "35",
+      "regionId": "sgis-35020",
+      "kind": "city",
+      "address": "전북 군산시 시청로 17 (조촌동, 군산시청)",
+      "lonLat": [
+        126.73683971636,
+        35.9676321172277
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-66",
+      "name": "김제시청",
+      "provinceId": "35",
+      "regionId": "sgis-35060",
+      "kind": "city",
+      "address": "전북 김제시 중앙로 40 (서암동, 김제시청)",
+      "lonLat": [
+        126.87987270245,
+        35.8031214330454
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-67",
+      "name": "남원시청",
+      "provinceId": "35",
+      "regionId": "sgis-35050",
+      "kind": "city",
+      "address": "전북 남원시 시청로 60 (도통동, 남원시청)",
+      "lonLat": [
+        127.390380138293,
+        35.4164096740013
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-68",
+      "name": "익산시청",
+      "provinceId": "35",
+      "regionId": "sgis-35030",
+      "kind": "city",
+      "address": "전북 익산시 인북로32길 1 (남중동, 익산시청)",
+      "lonLat": [
+        126.957859450656,
+        35.9475877803953
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-69",
+      "name": "전북도청",
+      "provinceId": "35",
+      "regionId": null,
+      "kind": "province",
+      "address": "전북 전주시 완산구 효자로 225 (효자동3가, 전북특별자치도청)",
+      "lonLat": [
+        127.106373795093,
+        35.8194473147472
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-70",
+      "name": "전주시청",
+      "provinceId": "35",
+      "regionId": "city-35-5211",
+      "kind": "city",
+      "address": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동, 전주시청)",
+      "lonLat": [
+        127.148043689418,
+        35.8240945439401
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-71",
+      "name": "정읍시청",
+      "provinceId": "35",
+      "regionId": "sgis-35040",
+      "kind": "city",
+      "address": "전북 정읍시 충정로 234 (수성동, 정읍시청)",
+      "lonLat": [
+        126.856298630457,
+        35.5693272321611
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-72",
+      "name": "광양시청",
+      "provinceId": "12",
+      "regionId": "sgis-36060",
+      "kind": "city",
+      "address": "전남광주통합특별시 광양시 시청로 33 (중동, 광양시청)",
+      "lonLat": [
+        127.69595906034,
+        34.9406251052973
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-73",
+      "name": "나주시청",
+      "provinceId": "12",
+      "regionId": "sgis-36040",
+      "kind": "city",
+      "address": "전남광주통합특별시 나주시 시청길 22 (송월동, 나주시청)",
+      "lonLat": [
+        126.710808682131,
+        35.0159528018333
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-74",
+      "name": "목포시청",
+      "provinceId": "12",
+      "regionId": "sgis-36010",
+      "kind": "city",
+      "address": "전남광주통합특별시 목포시 양을로 203 (용당동, 목포시청)",
+      "lonLat": [
+        126.39129311041,
+        34.8115390462476
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-75",
+      "name": "순천시청",
+      "provinceId": "12",
+      "regionId": "sgis-36030",
+      "kind": "city",
+      "address": "전남광주통합특별시 순천시 장명로 30 (장천동, 순천시청)",
+      "lonLat": [
+        127.487374808692,
+        34.9501801256434
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-76",
+      "name": "여수시청",
+      "provinceId": "12",
+      "regionId": "sgis-36020",
+      "kind": "city",
+      "address": "전남광주통합특별시 여수시 시청로 1 (학동, 여수시청 본청사)",
+      "lonLat": [
+        127.661564690207,
+        34.7601504970898
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-77",
+      "name": "전남광주통합특별시 광주청사",
+      "provinceId": "12",
+      "regionId": null,
+      "kind": "province",
+      "address": "전남광주통합특별시 서구 내방로 111 (치평동, 전남광주통합특별시 광주청사)",
+      "lonLat": [
+        126.851451667498,
+        35.1601270696547
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-78",
+      "name": "전남광주통합특별시 무안청사",
+      "provinceId": "12",
+      "regionId": null,
+      "kind": "province",
+      "address": "전남광주통합특별시 무안군 삼향읍 오룡길 1 (남악리, 전남광주통합특별시청 무안청사)",
+      "lonLat": [
+        126.465415935304,
+        34.8174727676363
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "청사 본청 민원실/공식 여권접수기관 안내점"
+    },
+    {
+      "id": "seat-sgis-36510",
+      "name": "담양군청",
+      "provinceId": "12",
+      "regionId": "sgis-36510",
+      "kind": "county",
+      "address": "전남광주통합특별시 담양군 담양읍 추성로 1371 (객사리)",
+      "lonLat": [
+        126.988540608459,
+        35.3206207008318
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36520",
+      "name": "곡성군청",
+      "provinceId": "12",
+      "regionId": "sgis-36520",
+      "kind": "county",
+      "address": "전남광주통합특별시 곡성군 곡성읍 군청로 50 (읍내리, 곡성군청)",
+      "lonLat": [
+        127.292655369317,
+        35.282156311934
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36530",
+      "name": "구례군청",
+      "provinceId": "12",
+      "regionId": "sgis-36530",
+      "kind": "county",
+      "address": "전남광주통합특별시 구례군 구례읍 봉성로 1 (봉남리)",
+      "lonLat": [
+        127.463899555346,
+        35.20190699438
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36550",
+      "name": "고흥군청",
+      "provinceId": "12",
+      "regionId": "sgis-36550",
+      "kind": "county",
+      "address": "전남광주통합특별시 고흥군 고흥읍 고흥군청로 1 (등암리, 고흥군청)",
+      "lonLat": [
+        127.275476269883,
+        34.6045965234006
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36560",
+      "name": "보성군청",
+      "provinceId": "12",
+      "regionId": "sgis-36560",
+      "kind": "county",
+      "address": "전남광주통합특별시 보성군 보성읍 송재로 165 (보성리, 보성군청)",
+      "lonLat": [
+        127.08002130789,
+        34.7714835388819
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36570",
+      "name": "화순군청",
+      "provinceId": "12",
+      "regionId": "sgis-36570",
+      "kind": "county",
+      "address": "전남광주통합특별시 화순군 화순읍 동헌길 23 (훈리)",
+      "lonLat": [
+        126.986168821546,
+        35.0645900906506
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36580",
+      "name": "장흥군청",
+      "provinceId": "12",
+      "regionId": "sgis-36580",
+      "kind": "county",
+      "address": "전남광주통합특별시 장흥군 장흥읍 장흥로 21 (건산리, 장흥군청,장흥군의회)",
+      "lonLat": [
+        126.907062231085,
+        34.6817270028262
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36590",
+      "name": "강진군청",
+      "provinceId": "12",
+      "regionId": "sgis-36590",
+      "kind": "county",
+      "address": "전남광주통합특별시 강진군 강진읍 탐진로 111 (남성리, 강진군청)",
+      "lonLat": [
+        126.767335612375,
+        34.6417165107512
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36600",
+      "name": "해남군청",
+      "provinceId": "12",
+      "regionId": "sgis-36600",
+      "kind": "county",
+      "address": "전남광주통합특별시 해남군 해남읍 군청길 4 (성내리, 해남군청)",
+      "lonLat": [
+        126.59996102655,
+        34.5732375158447
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36610",
+      "name": "영암군청",
+      "provinceId": "12",
+      "regionId": "sgis-36610",
+      "kind": "county",
+      "address": "전남광주통합특별시 영암군 영암읍 군청로 1 (동무리, 영암군청)",
+      "lonLat": [
+        126.696833737453,
+        34.8002362382536
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36620",
+      "name": "무안군청",
+      "provinceId": "12",
+      "regionId": "sgis-36620",
+      "kind": "county",
+      "address": "전남광주통합특별시 무안군 무안읍 무안로 530 (성동리, 무안군청)",
+      "lonLat": [
+        126.481906658377,
+        34.9910407686846
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36630",
+      "name": "함평군청",
+      "provinceId": "12",
+      "regionId": "sgis-36630",
+      "kind": "county",
+      "address": "전남광주통합특별시 함평군 함평읍 중앙길 200 (함평리, 함평군청)",
+      "lonLat": [
+        126.51621881552,
+        35.0658479872962
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36640",
+      "name": "영광군청",
+      "provinceId": "12",
+      "regionId": "sgis-36640",
+      "kind": "county",
+      "address": "전남광주통합특별시 영광군 영광읍 중앙로 203 (무령리)",
+      "lonLat": [
+        126.51235624528,
+        35.2768855924263
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36650",
+      "name": "장성군청",
+      "provinceId": "12",
+      "regionId": "sgis-36650",
+      "kind": "county",
+      "address": "전남광주통합특별시 장성군 장성읍 영천로 200 (영천리, 장성군청)",
+      "lonLat": [
+        126.78480349636,
+        35.3019577004914
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36660",
+      "name": "완도군청",
+      "provinceId": "12",
+      "regionId": "sgis-36660",
+      "kind": "county",
+      "address": "전남광주통합특별시 완도군 완도읍 청해진남로 51 (군내리, 완도군청)",
+      "lonLat": [
+        126.754991355652,
+        34.3110116261616
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36670",
+      "name": "진도군청",
+      "provinceId": "12",
+      "regionId": "sgis-36670",
+      "kind": "county",
+      "address": "전남광주통합특별시 진도군 진도읍 철마길 25 (성내리, 진도군청)",
+      "lonLat": [
+        126.263540571066,
+        34.4868287384947
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-36680",
+      "name": "신안군청",
+      "provinceId": "12",
+      "regionId": "sgis-36680",
+      "kind": "county",
+      "address": "전남광주통합특별시 신안군 압해읍 천사로 1004 (신장리, 신안군청)",
+      "lonLat": [
+        126.351397116803,
+        34.8336118564323
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-21510",
+      "name": "기장군청",
+      "provinceId": "21",
+      "regionId": "sgis-21510",
+      "kind": "county",
+      "address": "부산 기장군 기장읍 기장대로 560 (신천리, 기장군청)",
+      "lonLat": [
+        129.222956025904,
+        35.2434815827191
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-22510",
+      "name": "달성군청",
+      "provinceId": "22",
+      "regionId": "sgis-22510",
+      "kind": "county",
+      "address": "대구 달성군 논공읍 달성군청로 33",
+      "lonLat": [
+        128.431389741374,
+        35.7746631676172
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-22520",
+      "name": "군위군청",
+      "provinceId": "22",
+      "regionId": "sgis-22520",
+      "kind": "county",
+      "address": "대구 군위군 군위읍 군청로 200 (동부리, 군위군청)",
+      "lonLat": [
+        128.572967526935,
+        36.2430301109681
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-23510",
+      "name": "강화군청",
+      "provinceId": "23",
+      "regionId": "sgis-23510",
+      "kind": "county",
+      "address": "인천 강화군 강화읍 강화대로 394 (관청리, 강화군청)",
+      "lonLat": [
+        126.487735023805,
+        37.7461304676795
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-23520",
+      "name": "옹진군청",
+      "provinceId": "23",
+      "regionId": "sgis-23520",
+      "kind": "county",
+      "address": "인천광역시 미추홀구 매소홀로 120",
+      "lonLat": [
+        126.6367454,
+        37.4465705
+      ],
+      "source": "https://findby.co.kr/details/22193-281773149061-st-652b26318c641f9e389653a4",
+      "checkedAt": "2026-12-11",
+      "pointKind": "인천시 공식 청사주소와 Findby 건물좌표 대조"
+    },
+    {
+      "id": "seat-sgis-26510",
+      "name": "울주군청",
+      "provinceId": "26",
+      "regionId": "sgis-26510",
+      "kind": "county",
+      "address": "울산 울주군 청량읍 군청로 1 (율리, 울주군청)",
+      "lonLat": [
+        129.241335205185,
+        35.5219071012884
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-31550",
+      "name": "연천군청",
+      "provinceId": "31",
+      "regionId": "sgis-31550",
+      "kind": "county",
+      "address": "경기 연천군 연천읍 연천로 220 (차탄리, 연천군청)",
+      "lonLat": [
+        127.075258645133,
+        38.0965132153527
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-31570",
+      "name": "가평군청",
+      "provinceId": "31",
+      "regionId": "sgis-31570",
+      "kind": "county",
+      "address": "경기 가평군 가평읍 석봉로 181 (읍내리, 가평군청)",
+      "lonLat": [
+        127.509705314726,
+        37.8313195480319
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-31580",
+      "name": "양평군청",
+      "provinceId": "31",
+      "regionId": "sgis-31580",
+      "kind": "county",
+      "address": "경기 양평군 양평읍 군청앞길 2 (양근리, 양평군청)",
+      "lonLat": [
+        127.487680375367,
+        37.4917397537238
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-33520",
+      "name": "보은군청",
+      "provinceId": "33",
+      "regionId": "sgis-33520",
+      "kind": "county",
+      "address": "충북 보은군 보은읍 군청길 38 (이평리, 보은군청)",
+      "lonLat": [
+        127.729748179994,
+        36.4897036279608
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-33530",
+      "name": "옥천군청",
+      "provinceId": "33",
+      "regionId": "sgis-33530",
+      "kind": "county",
+      "address": "충북 옥천군 옥천읍 중앙로 99 (삼양리)",
+      "lonLat": [
+        127.571572404035,
+        36.3058564614158
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-33540",
+      "name": "영동군청",
+      "provinceId": "33",
+      "regionId": "sgis-33540",
+      "kind": "county",
+      "address": "충북 영동군 영동읍 동정로 1 (계산리, 영동군청)",
+      "lonLat": [
+        127.7834274239968,
+        36.17498478391821
+      ],
+      "source": "https://www.yd21.go.kr/kr/html/sub04/040502.html",
+      "checkedAt": "2026-12-11",
+      "pointKind": "군청 공식 오시는 길"
+    },
+    {
+      "id": "seat-sgis-33550",
+      "name": "진천군청",
+      "provinceId": "33",
+      "regionId": "sgis-33550",
+      "kind": "county",
+      "address": "충북 진천군 진천읍 상산로 13 (읍내리, 진천군청)",
+      "lonLat": [
+        127.435764204169,
+        36.854892554582
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-33560",
+      "name": "괴산군청",
+      "provinceId": "33",
+      "regionId": "sgis-33560",
+      "kind": "county",
+      "address": "충북 괴산군 괴산읍 임꺽정로 90 (서부리, 괴산군청)",
+      "lonLat": [
+        127.787533023794,
+        36.8157489764656
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-33570",
+      "name": "음성군청",
+      "provinceId": "33",
+      "regionId": "sgis-33570",
+      "kind": "county",
+      "address": "충북 음성군 음성읍 중앙로 173 (읍내리, 음성군청)",
+      "lonLat": [
+        127.690513800537,
+        36.9402813205573
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-33580",
+      "name": "단양군청",
+      "provinceId": "33",
+      "regionId": "sgis-33580",
+      "kind": "county",
+      "address": "충북 단양군 단양읍 중앙1로 10 (별곡리, 단양군청)",
+      "lonLat": [
+        128.36630118703,
+        36.9845559836361
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-33590",
+      "name": "증평군청",
+      "provinceId": "33",
+      "regionId": "sgis-33590",
+      "kind": "county",
+      "address": "충북 증평군 증평읍 광장로 88 (창동리, 증평군청)",
+      "lonLat": [
+        127.581519771652,
+        36.7853791275947
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-34510",
+      "name": "금산군청",
+      "provinceId": "34",
+      "regionId": "sgis-34510",
+      "kind": "county",
+      "address": "충남 금산군 금산읍 군청길 13 (상리, 금산군청)",
+      "lonLat": [
+        127.488005929955,
+        36.1088902220097
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-34530",
+      "name": "부여군청",
+      "provinceId": "34",
+      "regionId": "sgis-34530",
+      "kind": "county",
+      "address": "충남 부여군 부여읍 사비로 33 (동남리, 부여군청)",
+      "lonLat": [
+        126.90977251048,
+        36.2757362300652
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-34540",
+      "name": "서천군청",
+      "provinceId": "34",
+      "regionId": "sgis-34540",
+      "kind": "county",
+      "address": "충남 서천군 서천읍 서림로 19 (군사리, 서천군청)",
+      "lonLat": [
+        126.70288638104,
+        36.0780346726397
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-34550",
+      "name": "청양군청",
+      "provinceId": "34",
+      "regionId": "sgis-34550",
+      "kind": "county",
+      "address": "충남 청양군 청양읍 문화예술로 222 (송방리, 청양군청)",
+      "lonLat": [
+        126.802339454144,
+        36.4582432920003
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-34560",
+      "name": "홍성군청",
+      "provinceId": "34",
+      "regionId": "sgis-34560",
+      "kind": "county",
+      "address": "충남 홍성군 홍성읍 아문길 27 (오관리)",
+      "lonLat": [
+        126.661389171054,
+        36.6017210411625
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-34570",
+      "name": "예산군청",
+      "provinceId": "34",
+      "regionId": "sgis-34570",
+      "kind": "county",
+      "address": "충남 예산군 예산읍 군청로 22 (예산리, 예산군청)",
+      "lonLat": [
+        126.84484993984,
+        36.6808804528171
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-34580",
+      "name": "태안군청",
+      "provinceId": "34",
+      "regionId": "sgis-34580",
+      "kind": "county",
+      "address": "충남 태안군 태안읍 군청로 1 (남문리, 태안군청)",
+      "lonLat": [
+        126.298403540374,
+        36.7459087387309
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37520",
+      "name": "의성군청",
+      "provinceId": "37",
+      "regionId": "sgis-37520",
+      "kind": "county",
+      "address": "경북 의성군 의성읍 군청길 31 (후죽리, 의성군청)",
+      "lonLat": [
+        128.697246417743,
+        36.3529040828968
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37530",
+      "name": "청송군청",
+      "provinceId": "37",
+      "regionId": "sgis-37530",
+      "kind": "county",
+      "address": "경북 청송군 청송읍 군청로 51 (월막리, 청송군청)",
+      "lonLat": [
+        129.05707191398,
+        36.4362517397126
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37540",
+      "name": "영양군청",
+      "provinceId": "37",
+      "regionId": "sgis-37540",
+      "kind": "county",
+      "address": "경북 영양군 영양읍 군청길 37 (서부리, 영양군청)",
+      "lonLat": [
+        129.112684389527,
+        36.6673577350364
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37550",
+      "name": "영덕군청",
+      "provinceId": "37",
+      "regionId": "sgis-37550",
+      "kind": "county",
+      "address": "경북 영덕군 영덕읍 군청길 116 (남석리, 영덕군청)",
+      "lonLat": [
+        129.365401227275,
+        36.4150338804408
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37560",
+      "name": "청도군청",
+      "provinceId": "37",
+      "regionId": "sgis-37560",
+      "kind": "county",
+      "address": "경북 청도군 화양읍 청화로 70 (범곡리, 청도군청)",
+      "lonLat": [
+        128.733999266077,
+        35.647252575783
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37570",
+      "name": "고령군청",
+      "provinceId": "37",
+      "regionId": "sgis-37570",
+      "kind": "county",
+      "address": "경북 고령군 대가야읍 왕릉로 55 (지산리, 고령군청)",
+      "lonLat": [
+        128.261857711834,
+        35.7244719773383
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37580",
+      "name": "성주군청",
+      "provinceId": "37",
+      "regionId": "sgis-37580",
+      "kind": "county",
+      "address": "경북 성주군 성주읍 성주로 3200 (경산리, 성주군청)",
+      "lonLat": [
+        128.283785558564,
+        35.9190428531048
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37590",
+      "name": "칠곡군청",
+      "provinceId": "37",
+      "regionId": "sgis-37590",
+      "kind": "county",
+      "address": "경북 칠곡군 왜관읍 군청1길 80 (왜관리, 칠곡군청) 본관 민원실 > 민원토지과",
+      "lonLat": [
+        128.401639044408,
+        35.9957929851506
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37600",
+      "name": "예천군청",
+      "provinceId": "37",
+      "regionId": "sgis-37600",
+      "kind": "county",
+      "address": "경북 예천군 예천읍 충효로 111 (대심리, 예천군청)",
+      "lonLat": [
+        128.437369329442,
+        36.64691061077
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37610",
+      "name": "봉화군청",
+      "provinceId": "37",
+      "regionId": "sgis-37610",
+      "kind": "county",
+      "address": "경북 봉화군 봉화읍 봉화로 1111 (내성리, 봉화군청)",
+      "lonLat": [
+        128.732254635228,
+        36.893283160966
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-37620",
+      "name": "울진군청",
+      "provinceId": "37",
+      "regionId": "sgis-37620",
+      "kind": "county",
+      "address": "경북 울진군 울진읍 울진중앙로 121 (읍내리, 울진군청)",
+      "lonLat": [
+        129.400516554989,
+        36.9930659818234
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38510",
+      "name": "의령군청",
+      "provinceId": "38",
+      "regionId": "sgis-38510",
+      "kind": "county",
+      "address": "경남 의령군 의령읍 충익로 63 (중동리, 의령군청)",
+      "lonLat": [
+        128.261394895778,
+        35.3223727308623
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38520",
+      "name": "함안군청",
+      "provinceId": "38",
+      "regionId": "sgis-38520",
+      "kind": "county",
+      "address": "경남 함안군 가야읍 말산로 1 (말산리, 함안군청)",
+      "lonLat": [
+        128.406549058891,
+        35.2725109179928
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38530",
+      "name": "창녕군청",
+      "provinceId": "38",
+      "regionId": "sgis-38530",
+      "kind": "county",
+      "address": "경남 창녕군 창녕읍 군청길 1 (교리, 창녕군청)",
+      "lonLat": [
+        128.493023647817,
+        35.5451632609156
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38540",
+      "name": "고성군청",
+      "provinceId": "38",
+      "regionId": "sgis-38540",
+      "kind": "county",
+      "address": "경남 고성군 고성읍 성내로 130 (성내리, 고성군청)",
+      "lonLat": [
+        128.32231329932,
+        34.9727387056627
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38550",
+      "name": "남해군청",
+      "provinceId": "38",
+      "regionId": "sgis-38550",
+      "kind": "county",
+      "address": "경남 남해군 남해읍 망운로9번길 12 (북변리, 남해군청)",
+      "lonLat": [
+        127.892268825474,
+        34.8379921655616
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38560",
+      "name": "하동군청",
+      "provinceId": "38",
+      "regionId": "sgis-38560",
+      "kind": "county",
+      "address": "경남 하동군 하동읍 군청로 23 (읍내리, 하동군청)",
+      "lonLat": [
+        127.751606124384,
+        35.066518224448
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38570",
+      "name": "산청군청",
+      "provinceId": "38",
+      "regionId": "sgis-38570",
+      "kind": "county",
+      "address": "경남 산청군 산청읍 산엔청로 1 (옥산리, 산청군청)",
+      "lonLat": [
+        127.873112676479,
+        35.4151686190511
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38580",
+      "name": "함양군청",
+      "provinceId": "38",
+      "regionId": "sgis-38580",
+      "kind": "county",
+      "address": "경남 함양군 함양읍 고운로 35 (운림리, 함양군청)",
+      "lonLat": [
+        127.724155350769,
+        35.5212241308884
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38590",
+      "name": "거창군청",
+      "provinceId": "38",
+      "regionId": "sgis-38590",
+      "kind": "county",
+      "address": "경남 거창군 거창읍 중앙로 103 (상림리, 거창군청)",
+      "lonLat": [
+        127.909533158105,
+        35.6866758379003
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-38600",
+      "name": "합천군청",
+      "provinceId": "38",
+      "regionId": "sgis-38600",
+      "kind": "county",
+      "address": "경남 합천군 합천읍 동서로 119 (합천리, 합천군청)",
+      "lonLat": [
+        128.165826183454,
+        35.5666515213319
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32510",
+      "name": "홍천군청",
+      "provinceId": "32",
+      "regionId": "sgis-32510",
+      "kind": "county",
+      "address": "강원 홍천군 홍천읍 석화로 93 (희망리)",
+      "lonLat": [
+        127.888814794855,
+        37.6974085063042
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32520",
+      "name": "횡성군청",
+      "provinceId": "32",
+      "regionId": "sgis-32520",
+      "kind": "county",
+      "address": "강원특별자치도 횡성군 횡성읍 태기로 19번길 9",
+      "lonLat": [
+        127.985151310275,
+        37.492067632796
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32530",
+      "name": "영월군청",
+      "provinceId": "32",
+      "regionId": "sgis-32530",
+      "kind": "county",
+      "address": "강원 영월군 영월읍 하송로 64 (하송리, 영월군청사)",
+      "lonLat": [
+        128.461932955783,
+        37.1843541676333
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32540",
+      "name": "평창군청",
+      "provinceId": "32",
+      "regionId": "sgis-32540",
+      "kind": "county",
+      "address": "강원 평창군 평창읍 군청길 77 (하리, 평창군청)",
+      "lonLat": [
+        128.390126790793,
+        37.3712711300885
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32550",
+      "name": "정선군청",
+      "provinceId": "32",
+      "regionId": "sgis-32550",
+      "kind": "county",
+      "address": "강원 정선군 정선읍 봉양3길 21 (봉양리, 정선군청)",
+      "lonLat": [
+        128.660821837287,
+        37.3806405114849
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32560",
+      "name": "철원군청",
+      "provinceId": "32",
+      "regionId": "sgis-32560",
+      "kind": "county",
+      "address": "강원 철원군 갈말읍 삼부연로 51 (신철원리, 철원군청)",
+      "lonLat": [
+        127.313461266797,
+        38.1467563653253
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32570",
+      "name": "화천군청",
+      "provinceId": "32",
+      "regionId": "sgis-32570",
+      "kind": "county",
+      "address": "강원 화천군 화천읍 화천새싹길 45 (아리)",
+      "lonLat": [
+        127.707929370692,
+        38.1056248184183
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32580",
+      "name": "양구군청",
+      "provinceId": "32",
+      "regionId": "sgis-32580",
+      "kind": "county",
+      "address": "강원 양구군 양구읍 관공서로 38 (하리, 양구군청)",
+      "lonLat": [
+        127.989968065945,
+        38.1100006834557
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32590",
+      "name": "인제군청",
+      "provinceId": "32",
+      "regionId": "sgis-32590",
+      "kind": "county",
+      "address": "강원 인제군 인제읍 인제로187번길 8 (상동리, 인제군청)",
+      "lonLat": [
+        128.170365075116,
+        38.0696816796326
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32600",
+      "name": "고성군청",
+      "provinceId": "32",
+      "regionId": "sgis-32600",
+      "kind": "county",
+      "address": "강원 고성군 간성읍 고성중앙길 9 (하리, 고성군청)",
+      "lonLat": [
+        128.468044419919,
+        38.3812968811878
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-32610",
+      "name": "양양군청",
+      "provinceId": "32",
+      "regionId": "sgis-32610",
+      "kind": "county",
+      "address": "강원 양양군 양양읍 군청길 1 (군행리, 양양군청)",
+      "lonLat": [
+        128.618956278153,
+        38.075509272919
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-35510",
+      "name": "완주군청",
+      "provinceId": "35",
+      "regionId": "sgis-35510",
+      "kind": "county",
+      "address": "전북 완주군 용진읍 지암로 61 (운곡리, 완주군청)",
+      "lonLat": [
+        127.160781157709,
+        35.9053550703004
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-35520",
+      "name": "진안군청",
+      "provinceId": "35",
+      "regionId": "sgis-35520",
+      "kind": "county",
+      "address": "전북 진안군 진안읍 중앙로 67 (군하리, 진안군청)",
+      "lonLat": [
+        127.424696490224,
+        35.7912618876957
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-35530",
+      "name": "무주군청",
+      "provinceId": "35",
+      "regionId": "sgis-35530",
+      "kind": "county",
+      "address": "전북 무주군 무주읍 주계로 97 (읍내리, 무주군청)",
+      "lonLat": [
+        127.660323608828,
+        36.0068409943873
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-35540",
+      "name": "장수군청",
+      "provinceId": "35",
+      "regionId": "sgis-35540",
+      "kind": "county",
+      "address": "전북 장수군 장수읍 호비로 10 (장수리, 장수군청)",
+      "lonLat": [
+        127.521581606256,
+        35.6469812345292
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-35550",
+      "name": "임실군청",
+      "provinceId": "35",
+      "regionId": "sgis-35550",
+      "kind": "county",
+      "address": "전북 임실군 임실읍 수정로 30 (이도리, 임실군청)",
+      "lonLat": [
+        127.288939260289,
+        35.6172759668061
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-35560",
+      "name": "순창군청",
+      "provinceId": "35",
+      "regionId": "sgis-35560",
+      "kind": "county",
+      "address": "전북 순창군 순창읍 경천로 33 (순화리, 순창군청)",
+      "lonLat": [
+        127.137369519216,
+        35.3744547820875
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-35570",
+      "name": "고창군청",
+      "provinceId": "35",
+      "regionId": "sgis-35570",
+      "kind": "county",
+      "address": "전북 고창군 고창읍 중앙로 245 (교촌리, 고창군청)",
+      "lonLat": [
+        126.702065510968,
+        35.435790555872
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "seat-sgis-35580",
+      "name": "부안군청",
+      "provinceId": "35",
+      "regionId": "sgis-35580",
+      "kind": "county",
+      "address": "전북특별자치도 부안군 부안읍 당산로 91 (동중리, 부안군청)",
+      "lonLat": [
+        126.733073177305,
+        35.7317042550259
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-11",
+      "pointKind": "외교부 여권접수기관 공식 지도 · 본청 민원실 위치"
+    },
+    {
+      "id": "extra-seat-0",
+      "name": "춘천시청",
+      "provinceId": "32",
+      "regionId": "sgis-32010",
+      "kind": "city",
+      "address": "강원특별자치도 춘천시 시청길 11",
+      "lonLat": [
+        127.7300033,
+        37.8813738
+      ],
+      "source": "https://www.chuncheon.go.kr/cityhall/about-chuncheon/city-hall/location/",
+      "coordinateSource": "https://findby.co.kr/search?q=%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%B6%98%EC%B2%9C%EC%8B%9C%20%EC%8B%9C%EC%B2%AD%EA%B8%B8%2011",
+      "checkedAt": "2026-12-12",
+      "pointKind": "공식청사주소·건물주소좌표 대조"
+    },
+    {
+      "id": "extra-seat-1",
+      "name": "고양시청",
+      "provinceId": "31",
+      "regionId": "city-31-4128",
+      "kind": "city",
+      "address": "경기도 고양시 덕양구 고양시청로 10",
+      "lonLat": [
+        126.831983,
+        37.658398
+      ],
+      "source": "https://www.goyang.go.kr/www/www05/www05_5/www05_5_4.jsp",
+      "coordinateSource": "https://findby.co.kr/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EB%8D%95%EC%96%91%EA%B5%AC%20%EA%B3%A0%EC%96%91%EC%8B%9C%EC%B2%AD%EB%A1%9C%2010",
+      "checkedAt": "2026-12-12",
+      "pointKind": "공식청사주소·건물주소좌표 대조"
+    },
+    {
+      "id": "extra-seat-2",
+      "name": "청주시청 임시청사",
+      "provinceId": "33",
+      "regionId": "city-33-4311",
+      "kind": "city",
+      "address": "충청북도 청주시 상당구 상당로69번길 38",
+      "lonLat": [
+        127.488601,
+        36.634745
+      ],
+      "source": "https://siseon.cheongju.go.kr/homepage/search",
+      "coordinateSource": "https://findby.co.kr/search?q=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EC%83%81%EB%8B%B9%EB%A1%9C69%EB%B2%88%EA%B8%B8%2038",
+      "checkedAt": "2026-12-12",
+      "pointKind": "공식청사주소·건물주소좌표 대조"
+    },
+    {
+      "id": "extra-seat-3",
+      "name": "창원시청",
+      "provinceId": "38",
+      "regionId": "city-38-4812",
+      "kind": "city",
+      "address": "경상남도 창원시 성산구 중앙대로 151",
+      "lonLat": [
+        128.6818746,
+        35.2278771
+      ],
+      "source": "https://bangjae.changwon.go.kr/portal/downfile/j_ss.pdf",
+      "coordinateSource": "https://findby.co.kr/search?q=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%84%B1%EC%82%B0%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C%20151",
+      "checkedAt": "2026-12-12",
+      "pointKind": "공식청사주소·건물주소좌표 대조"
+    },
+    {
+      "id": "extra-seat-4",
+      "name": "경기도청",
+      "provinceId": "31",
+      "regionId": null,
+      "kind": "province",
+      "address": "경기도 수원시 영통구 도청로 30",
+      "lonLat": [
+        127.053822,
+        37.2889398
+      ],
+      "source": "https://www.gg.go.kr/contents/contents.do?ciIdx=1377&menuId=3187",
+      "coordinateSource": "https://findby.co.kr/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%88%98%EC%9B%90%EC%8B%9C%20%EC%98%81%ED%86%B5%EA%B5%AC%20%EB%8F%84%EC%B2%AD%EB%A1%9C%2030",
+      "checkedAt": "2026-12-12",
+      "pointKind": "공식청사주소·건물주소좌표 대조"
+    },
+    {
+      "id": "seat-sejong",
+      "name": "세종특별자치시청",
+      "provinceId": "29",
+      "regionId": "sgis-29010",
+      "kind": "city",
+      "address": "세종특별자치시 한누리대로 2130 (보람동, 세종특별자치시청)",
+      "lonLat": [
+        127.289039408864,
+        36.4800579897497
+      ],
+      "source": "https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A",
+      "checkedAt": "2026-12-12",
+      "pointKind": "본청 공식 여권접수기관 위치"
+    }
+  ]
+}
