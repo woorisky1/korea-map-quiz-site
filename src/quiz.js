@@ -1,9 +1,10 @@
 export const DEFAULT_SETTINGS = Object.freeze({
   region: 'all', field: 'administration', count: 'all', difficulty: 'beginner',
   order: 'random', shuffleOptions: true, hints: true, timed: false, excludeCenters: true,
+  mapScope: 'province', includeIslands: false, audioFeedback: true,
 });
 export const SECONDS_PER_QUESTION = { beginner: 60, intermediate: 45, advanced: 30 };
-export const FIELD_IDS = ['administration','attractions','mountains','waters','temples','heritage','caves','mixed'];
+export const FIELD_IDS = ['administration','attractions','mountains','waters','temples','heritage','caves','hot_springs','beaches','unesco','unesco_cultural','unesco_natural','mixed'];
 
 export function normalizeSettings(input = {}, regions = []) {
   const settings = { ...DEFAULT_SETTINGS, ...input };
@@ -15,6 +16,9 @@ export function normalizeSettings(input = {}, regions = []) {
   if (!['sequential', 'random', 'wrong'].includes(settings.order)) settings.order = 'random';
   for (const key of ['shuffleOptions', 'hints', 'timed']) settings[key] = settings[key] === true;
   settings.excludeCenters = settings.excludeCenters !== false;
+  settings.mapScope = input.mapScope === 'national' ? 'national' : 'province';
+  settings.includeIslands = input.includeIslands === true;
+  settings.audioFeedback = input.audioFeedback !== false;
   settings.centerIds = [...new Set((Array.isArray(input.centerIds) ? input.centerIds : regions.filter(r => r.isCenter).map(r => r.id))
     .filter(id => regions.some(r => r.id === id && (r.field || 'administration') === 'administration')))];
   if (!FIELD_IDS.includes(settings.field)) settings.field = 'administration';
@@ -36,26 +40,23 @@ export function regionPool(regions, setting) {
 }
 
 export function learningPool(regions, settings) {
-  return regionPool(regions, settings.region).filter(r => settings.field === 'mixed'
+  return regionPool(regions, settings.mapScope === 'national' ? 'all' : settings.region).filter(r => settings.includeIslands || !r.isIsland).filter(r => settings.field === 'mixed'
     || (r.categories || [r.field || 'administration']).includes(settings.field))
     .filter(r => !(settings.excludeCenters !== false && (settings.centerIds || regions.filter(r => r.isCenter).map(r => r.id)).includes(r.id)));
 }
 
 export function optionPool(regions, settings) {
-  const primary = regions.filter(r => settings.field === 'mixed' || (r.categories || [r.field || 'administration']).includes(settings.field));
-  if (new Set(primary.map(r => r.name)).size >= 15) return primary;
-  return regions.filter(r => settings.field === 'administration' ? (r.field || 'administration') === 'administration' : r.field === 'attractions');
+  return learningPool(regions, { ...settings, excludeCenters: false });
 }
 
 export function createOptions(target, regions, settings, random = Math.random) {
-  if (regions.length < 15 || new Set(regions.map(r => r.id)).size !== regions.length) {
-    throw new Error('중복 없는 선택지를 만들려면 검증된 지역이 15개 이상 필요합니다.');
+  if (!regions.some(r => r.id === target.id) || new Set(regions.map(r => r.id)).size !== regions.length) {
+    throw new Error('선택지 범위에 정답이 없거나 중복 자료가 있습니다.');
   }
   const seen = new Set([target.name]);
   let distractors = shuffled(regions.filter(r => r.id !== target.id), random).filter(r => {
     if (seen.has(r.name)) return false; seen.add(r.name); return true;
   });
-  if (distractors.length < 14) throw new Error('서로 다른 이름의 선택지 15개를 만들 수 없습니다.');
   if (settings.difficulty === 'intermediate') {
     distractors.sort((a, b) => Number(b.name.at(-1) === target.name.at(-1)) - Number(a.name.at(-1) === target.name.at(-1)));
   } else if (settings.difficulty === 'advanced') {
@@ -84,7 +85,7 @@ export function createSession(regions, input, stats = {}, random = Math.random, 
   const questions = pool.slice(0, count).map(r => ({ id: r.id, options: createOptions(r, candidates, settings, random) }));
   return {
     id: globalThis.crypto?.randomUUID?.() || `${now}-${Math.floor(random() * 1e9)}`,
-    dataVersion: regions.some(r => r.provinceId) ? 'korea-20250630-v2' : 'gangwon-20250630-v1', settings, questions,
+    dataVersion: 'korea-learning-v4', feedbackMode: 'immediate', attempts: {}, mistakes: {}, settings, questions,
     activeIds: questions.map(q => q.id), answers: {}, status: 'playing', result: null,
     startedAt: now, deadline: settings.timed ? now + count * SECONDS_PER_QUESTION[settings.difficulty] * 1000 : null,
     retryMode: null,
@@ -99,12 +100,28 @@ export function chooseAnswer(session, questionId, answerId) {
   if (session.status !== 'playing' || !session.activeIds.includes(questionId)) return session;
   const question = session.questions.find(q => q.id === questionId);
   if (!question?.options.includes(answerId)) throw new Error('선택지에 없는 답입니다.');
+  if (session.feedbackMode === 'immediate') {
+    if (session.answers[questionId] === questionId) return session;
+    const attempts = { ...session.attempts, [questionId]: (session.attempts[questionId] || 0) + 1 };
+    if (answerId !== questionId) return { ...session, attempts,
+      mistakes: { ...session.mistakes, [questionId]: (session.mistakes[questionId] || 0) + 1 } };
+    return { ...session, attempts, answers: { ...session.answers, [questionId]: answerId } };
+  }
   return { ...session, answers: { ...session.answers, [questionId]: answerId } };
 }
 
 export function gradeSession(session, { expired = false, now = Date.now() } = {}) {
   if (session.status !== 'playing') return session;
   if (!expired && answeredCount(session) !== session.questions.length) throw new Error('모든 문제에 답을 입력해 주세요.');
+  if (session.feedbackMode === 'immediate') {
+    const active = session.activeIds;
+    const wrongIds = active.filter(id => session.answers[id] !== id || session.mistakes[id] > 0);
+    const total = active.length, correct = total - wrongIds.length;
+    return { ...session, status: 'graded', result: { metric:'first-attempt', total, correct, wrong:wrongIds.length, wrongIds,
+      completedCorrect: active.filter(id => session.answers[id] === id).length,
+      mistakeCount: active.reduce((sum,id) => sum + (session.mistakes[id] || 0), 0),
+      score:Math.round(correct/total*100), accuracy:Math.round(correct/total*1000)/10, expired, submittedAt:now } };
+  }
   const wrongIds = session.questions.filter(q => session.answers[q.id] !== q.id).map(q => q.id);
   const total = session.questions.length, correct = total - wrongIds.length;
   return { ...session, status: 'graded', result: {
@@ -119,6 +136,8 @@ export function retrySession(session, wrongOnly, now = Date.now()) {
   if (!activeIds.length) throw new Error('다시 풀 오답이 없습니다.');
   const answers = wrongOnly ? Object.fromEntries(Object.entries(session.answers).filter(([id]) => !activeIds.includes(id))) : {};
   return { ...session, id: globalThis.crypto?.randomUUID?.() || `${session.id}-retry-${now}`, activeIds, answers,
+    attempts: Object.fromEntries(Object.entries(session.attempts || {}).filter(([id]) => !activeIds.includes(id))),
+    mistakes: Object.fromEntries(Object.entries(session.mistakes || {}).filter(([id]) => !activeIds.includes(id))),
     status: 'playing', result: null, startedAt: now,
     deadline: session.settings.timed ? now + activeIds.length * SECONDS_PER_QUESTION[session.settings.difficulty] * 1000 : null,
     retryMode: wrongOnly ? 'wrong' : 'all' };
@@ -129,9 +148,9 @@ export function recordResult(state, session) {
   const stats = structuredClone(state.stats);
   for (const id of session.activeIds) {
     const previous = stats[id] || { attempts: 0, correct: 0, wrong: 0 };
-    const correct = session.answers[id] === id;
+    const correct = session.answers[id] === id && (session.feedbackMode !== 'immediate' || !session.mistakes[id]);
     stats[id] = { attempts: previous.attempts + 1, correct: previous.correct + Number(correct),
-      wrong: previous.wrong + Number(!correct), lastStudied: session.result.submittedAt };
+      wrong: previous.wrong + Number(!correct), wrongSelections:(previous.wrongSelections || 0)+(session.mistakes?.[id] || 0), lastStudied: session.result.submittedAt };
   }
   const entry = { id: session.id, ...session.result, region: session.settings.region, practiced: session.activeIds.length };
   return { ...state, stats, history: [...state.history, entry].slice(-100) };

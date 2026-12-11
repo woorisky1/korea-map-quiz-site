@@ -1,0 +1,3113 @@
+{
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "beach-0",
+      "name": "율포솔밭해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.089594,
+        34.670092
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-1",
+      "name": "명교해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.078175,
+        34.665303
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-2",
+      "name": "덕흥해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.459121,
+        34.527417
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-3",
+      "name": "장선해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.250958,
+        34.749617
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-4",
+      "name": "대전해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.27173,
+        34.713349
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-5",
+      "name": "용동해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.180859,
+        34.631109
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-6",
+      "name": "당남해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.172308,
+        34.604633
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-7",
+      "name": "소록도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.131698,
+        34.508088
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-8",
+      "name": "연소해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.116195,
+        34.44758
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-9",
+      "name": "익금해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.145762,
+        34.429519
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-10",
+      "name": "금장해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.16431,
+        34.434634
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-11",
+      "name": "왕산해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.368367,
+        37.455956
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-12",
+      "name": "을왕리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.372506,
+        37.447733
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-13",
+      "name": "용유해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.401692,
+        37.442792
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-14",
+      "name": "실미해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.402481,
+        37.402833
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-15",
+      "name": "하나개해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.408781,
+        37.385436
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-16",
+      "name": "동막해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.459285,
+        37.592097
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-17",
+      "name": "민머루해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.333441,
+        37.651321
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-18",
+      "name": "대빈창해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.228131,
+        37.647014
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-19",
+      "name": "사곶해변",
+      "field": "beaches",
+      "lonLat": [
+        124.721831,
+        37.952187
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-20",
+      "name": "콩돌해변",
+      "field": "beaches",
+      "lonLat": [
+        124.698631,
+        37.926231
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-21",
+      "name": "옥죽동해변",
+      "field": "beaches",
+      "lonLat": [
+        124.710539,
+        37.844186
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-22",
+      "name": "농여해변",
+      "field": "beaches",
+      "lonLat": [
+        124.700219,
+        37.840792
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-23",
+      "name": "사탄동해변",
+      "field": "beaches",
+      "lonLat": [
+        124.677981,
+        37.814251
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-24",
+      "name": "답동해변",
+      "field": "beaches",
+      "lonLat": [
+        124.713886,
+        37.831669
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-25",
+      "name": "구리동해변",
+      "field": "beaches",
+      "lonLat": [
+        125.684933,
+        37.668595
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-26",
+      "name": "의성해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.249522,
+        34.221975
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-27",
+      "name": "진촌해변",
+      "field": "beaches",
+      "lonLat": [
+        126.334158,
+        37.550596
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-28",
+      "name": "한들해변",
+      "field": "beaches",
+      "lonLat": [
+        126.347011,
+        37.528725
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-29",
+      "name": "옹암해변",
+      "field": "beaches",
+      "lonLat": [
+        126.372531,
+        37.529825
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-30",
+      "name": "수기해변",
+      "field": "beaches",
+      "lonLat": [
+        126.431818,
+        37.544709
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-31",
+      "name": "문갑해변",
+      "field": "beaches",
+      "lonLat": [
+        126.107556,
+        37.174119
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-32",
+      "name": "한월리해변",
+      "field": "beaches",
+      "lonLat": [
+        126.107089,
+        37.178733
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-33",
+      "name": "서포리해변",
+      "field": "beaches",
+      "lonLat": [
+        126.113818,
+        37.221456
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-34",
+      "name": "사창해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.412169,
+        36.36545
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-35",
+      "name": "원산도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.442068,
+        36.359661
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-36",
+      "name": "춘장대 해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.524411,
+        36.163236
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-37",
+      "name": "띠섬목 해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.540964,
+        36.147264
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-38",
+      "name": "비인해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.589986,
+        36.129286
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-39",
+      "name": "선유도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.412849,
+        35.823105
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-40",
+      "name": "개야도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.548483,
+        36.044031
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-41",
+      "name": "변산해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.530963,
+        35.680864
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-42",
+      "name": "격포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.469549,
+        35.63003
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-43",
+      "name": "상록해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.479979,
+        35.601505
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-44",
+      "name": "모항해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.507045,
+        35.582421
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-45",
+      "name": "구시포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.435384,
+        35.445759
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-46",
+      "name": "동호해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.483514,
+        35.518349
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-47",
+      "name": "가마미해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.408235,
+        35.398924
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-48",
+      "name": "송이도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.151169,
+        35.273967
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-49",
+      "name": "대광해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.150658,
+        35.273806
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-50",
+      "name": "원평해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.272476,
+        37.32006
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-51",
+      "name": "은동해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.082469,
+        35.055922
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-52",
+      "name": "용난굴해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.103675,
+        35.051769
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-53",
+      "name": "우전해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.134189,
+        34.961558
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-54",
+      "name": "둔장해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.057975,
+        34.915439
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-55",
+      "name": "신돌해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.033414,
+        34.909797
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-56",
+      "name": "내치해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.002428,
+        34.888697
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-57",
+      "name": "분계해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        125.982294,
+        34.870622
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-58",
+      "name": "신성해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        125.999014,
+        34.865614
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-59",
+      "name": "면전해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.032131,
+        34.858611
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-60",
+      "name": "백길해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.0395,
+        34.84945
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-61",
+      "name": "추포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.0655,
+        34.807494
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-62",
+      "name": "명사십리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.809014,
+        34.327394
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-63",
+      "name": "이미해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        125.898656,
+        34.759528
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-64",
+      "name": "하누넘해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        125.894558,
+        34.7514
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-65",
+      "name": "내포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        125.903025,
+        34.7279
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-66",
+      "name": "가는게해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        125.919853,
+        34.689597
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-67",
+      "name": "대야도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.415061,
+        36.464761
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-68",
+      "name": "신도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        125.973478,
+        34.588014
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-69",
+      "name": "안악해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.39054,
+        35.139867
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-70",
+      "name": "검은모래해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.744886,
+        34.777383
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-71",
+      "name": "무슬해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.776247,
+        34.68365
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-72",
+      "name": "모사금해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.756271,
+        34.79627
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-73",
+      "name": "방죽포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.793437,
+        34.630916
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-74",
+      "name": "안도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.81288,
+        34.490762
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-75",
+      "name": "안도몽돌해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.806883,
+        34.483056
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-76",
+      "name": "직포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.741247,
+        34.508744
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-77",
+      "name": "호녘개해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.668525,
+        34.580492
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-78",
+      "name": "양면해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.559528,
+        34.588997
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-79",
+      "name": "장등해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.610875,
+        34.644749
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-80",
+      "name": "손죽해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.360065,
+        34.287797
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-81",
+      "name": "정강해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.237271,
+        34.218519
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-82",
+      "name": "서도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.295364,
+        34.055794
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-83",
+      "name": "거문도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.304017,
+        34.019997
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-84",
+      "name": "배알도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.760603,
+        34.959667
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-85",
+      "name": "협재해변",
+      "field": "beaches",
+      "lonLat": [
+        126.239985,
+        33.394353
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-86",
+      "name": "이호테우해변",
+      "field": "beaches",
+      "lonLat": [
+        126.451607,
+        33.497267
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-87",
+      "name": "곽지과물해변",
+      "field": "beaches",
+      "lonLat": [
+        126.304959,
+        33.45102
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-88",
+      "name": "금능으뜸원해변",
+      "field": "beaches",
+      "lonLat": [
+        126.235241,
+        33.389933
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-89",
+      "name": "함덕서우봉해변",
+      "field": "beaches",
+      "lonLat": [
+        126.669519,
+        33.543197
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-90",
+      "name": "김녕성세기해변",
+      "field": "beaches",
+      "lonLat": [
+        126.759177,
+        33.55777
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-91",
+      "name": "월정리해변",
+      "field": "beaches",
+      "lonLat": [
+        126.796228,
+        33.555983
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-92",
+      "name": "세화해변",
+      "field": "beaches",
+      "lonLat": [
+        126.861108,
+        33.525294
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-93",
+      "name": "표선해비치해변",
+      "field": "beaches",
+      "lonLat": [
+        126.837476,
+        33.327518
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-94",
+      "name": "용머리해안해변",
+      "field": "beaches",
+      "lonLat": [
+        126.837536,
+        33.327872
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-95",
+      "name": "황우치해변",
+      "field": "beaches",
+      "lonLat": [
+        126.319703,
+        33.238525
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-96",
+      "name": "중문색달해변",
+      "field": "beaches",
+      "lonLat": [
+        126.411631,
+        33.245014
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-97",
+      "name": "화순금모래해변",
+      "field": "beaches",
+      "lonLat": [
+        126.334727,
+        33.239451
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-98",
+      "name": "하모해변",
+      "field": "beaches",
+      "lonLat": [
+        126.260619,
+        33.211072
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-99",
+      "name": "벌안해변",
+      "field": "beaches",
+      "lonLat": [
+        126.222683,
+        37.181584
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-100",
+      "name": "작은풀안해변",
+      "field": "beaches",
+      "lonLat": [
+        126.257088,
+        37.170956
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-101",
+      "name": "이일레해변",
+      "field": "beaches",
+      "lonLat": [
+        126.302128,
+        37.164675
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-102",
+      "name": "목기미해변",
+      "field": "beaches",
+      "lonLat": [
+        125.984535,
+        37.193442
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-103",
+      "name": "별난금해변",
+      "field": "beaches",
+      "lonLat": [
+        126.292286,
+        37.256658
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-104",
+      "name": "장골해변",
+      "field": "beaches",
+      "lonLat": [
+        126.315045,
+        37.24901
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-105",
+      "name": "장경리해변",
+      "field": "beaches",
+      "lonLat": [
+        126.448936,
+        37.272109
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-106",
+      "name": "방아머리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.568053,
+        37.283922
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-107",
+      "name": "제부도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.617294,
+        37.165494
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-108",
+      "name": "궁평해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.683942,
+        37.125011
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-109",
+      "name": "난지도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.423428,
+        37.047125
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-110",
+      "name": "벌천포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.336519,
+        36.967542
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-111",
+      "name": "고파도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.338356,
+        36.909103
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-112",
+      "name": "학암포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.213197,
+        36.898807
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-113",
+      "name": "신두리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.189268,
+        36.840256
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-114",
+      "name": "천리포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.150216,
+        36.803147
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-115",
+      "name": "만리포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.140427,
+        36.784749
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-116",
+      "name": "어은돌해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.129341,
+        36.752626
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-117",
+      "name": "통개해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.143308,
+        36.729191
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-118",
+      "name": "갈음이해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.152404,
+        36.696041
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-119",
+      "name": "연포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.210142,
+        36.693933
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-120",
+      "name": "원안해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.235592,
+        36.702989
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-121",
+      "name": "몽산포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.286636,
+        36.669419
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-122",
+      "name": "기지포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.32235,
+        36.562729
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-123",
+      "name": "안면해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.328752,
+        36.549454
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-124",
+      "name": "방포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.332648,
+        36.509376
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-125",
+      "name": "꽃지해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.336017,
+        36.497202
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-126",
+      "name": "운여해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.355144,
+        36.433133
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-127",
+      "name": "장삼포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.360776,
+        36.422659
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-128",
+      "name": "대천해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.513526,
+        36.310228
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-129",
+      "name": "장안해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.538872,
+        36.199897
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-130",
+      "name": "당산해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.266958,
+        36.270519
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-131",
+      "name": "오봉산해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.401093,
+        36.367969
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-132",
+      "name": "장호해변",
+      "field": "beaches",
+      "lonLat": [
+        129.314167,
+        37.285911
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-133",
+      "name": "신남해변",
+      "field": "beaches",
+      "lonLat": [
+        129.326975,
+        37.264669
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-134",
+      "name": "임원해변",
+      "field": "beaches",
+      "lonLat": [
+        129.341327,
+        37.226957
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-135",
+      "name": "고포해변",
+      "field": "beaches",
+      "lonLat": [
+        129.3638,
+        37.14602
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-136",
+      "name": "망상해변",
+      "field": "beaches",
+      "lonLat": [
+        129.090441,
+        37.593511
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-137",
+      "name": "어달해변",
+      "field": "beaches",
+      "lonLat": [
+        129.117302,
+        37.56898
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-138",
+      "name": "돌머리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.441191,
+        35.086805
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-139",
+      "name": "홀통해변",
+      "field": "beaches",
+      "lonLat": [
+        126.336963,
+        35.06225
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-140",
+      "name": "조금나루해변",
+      "field": "beaches",
+      "lonLat": [
+        126.333963,
+        34.994325
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-141",
+      "name": "톱머리해변",
+      "field": "beaches",
+      "lonLat": [
+        126.386711,
+        34.968247
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-142",
+      "name": "외달도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.297548,
+        34.781701
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-143",
+      "name": "금갑해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.2781,
+        34.394888
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-144",
+      "name": "서망해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.136825,
+        34.365572
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-145",
+      "name": "가계해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.35473,
+        34.434953
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-146",
+      "name": "신전해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.074166,
+        34.28463
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-147",
+      "name": "관매도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.050184,
+        34.240456
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-148",
+      "name": "오시아노해변",
+      "field": "beaches",
+      "lonLat": [
+        126.259994,
+        34.670653
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-149",
+      "name": "송평해변",
+      "field": "beaches",
+      "lonLat": [
+        126.471602,
+        34.435532
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-150",
+      "name": "땅끝송호해변",
+      "field": "beaches",
+      "lonLat": [
+        126.518002,
+        34.315775
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-151",
+      "name": "명사십리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.809014,
+        34.327394
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-152",
+      "name": "동고리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.880415,
+        34.329781
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-153",
+      "name": "가사동백숲해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.928508,
+        34.370521
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-154",
+      "name": "금일해당화해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.059292,
+        34.332381
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-155",
+      "name": "넙도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.512369,
+        34.199478
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-156",
+      "name": "중리은모래해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.590558,
+        34.16275
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-157",
+      "name": "통리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.579175,
+        34.158078
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-158",
+      "name": "예송갯돌해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.563236,
+        34.138194
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-159",
+      "name": "공룡알해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.518775,
+        34.125897
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-160",
+      "name": "지리청송해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.862149,
+        34.196044
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-161",
+      "name": "진산갯돌해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.903564,
+        34.202186
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-162",
+      "name": "신흥해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        126.907842,
+        34.183689
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-163",
+      "name": "수문해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.034638,
+        34.635078
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-164",
+      "name": "상주은모래해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.988089,
+        34.720783
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-165",
+      "name": "송정솔바람해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.023895,
+        34.722246
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-166",
+      "name": "물건해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.050608,
+        34.797331
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-167",
+      "name": "남일대해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.096381,
+        34.92663
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-168",
+      "name": "대항해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.212827,
+        34.850947
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-169",
+      "name": "통영공설해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.439401,
+        34.819535
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-170",
+      "name": "통영죽도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.458061,
+        34.812853
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-171",
+      "name": "비진도산호빛해변",
+      "field": "beaches",
+      "lonLat": [
+        128.459919,
+        34.720534
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-172",
+      "name": "도동해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.235289,
+        34.643297
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-173",
+      "name": "유동해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.242989,
+        34.623136
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-174",
+      "name": "노적해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.286414,
+        34.624344
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-175",
+      "name": "구조라해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.692837,
+        34.806953
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-176",
+      "name": "와현모래숲해변",
+      "field": "beaches",
+      "lonLat": [
+        128.708604,
+        34.812745
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-177",
+      "name": "학동흑진주몽돌해변",
+      "field": "beaches",
+      "lonLat": [
+        128.641519,
+        34.774769
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-178",
+      "name": "명사해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.603501,
+        34.726984
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-179",
+      "name": "덕원해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.575555,
+        34.778903
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-180",
+      "name": "여차몽돌해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.625973,
+        34.713906
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-181",
+      "name": "함목해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.652929,
+        34.740005
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-182",
+      "name": "물안해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.652575,
+        35.010761
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-183",
+      "name": "황포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.674252,
+        35.020927
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-184",
+      "name": "농소몽돌해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.701062,
+        35.00462
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-185",
+      "name": "덕포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.710547,
+        34.910847
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-186",
+      "name": "옥계해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.049708,
+        37.627341
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-187",
+      "name": "해운대해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.159944,
+        35.158572
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-188",
+      "name": "광안리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.118522,
+        35.153774
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-189",
+      "name": "송도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.016945,
+        35.075931
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-190",
+      "name": "다대포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        128.965537,
+        35.046874
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-191",
+      "name": "임랑해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.264453,
+        35.319079
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-192",
+      "name": "일광해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.233782,
+        35.260014
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-193",
+      "name": "진하해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.345046,
+        35.381645
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-194",
+      "name": "나사해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.335583,
+        35.355956
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-195",
+      "name": "일산해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.430888,
+        35.495877
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-196",
+      "name": "오류해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.509528,
+        35.822181
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-197",
+      "name": "나아해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.472456,
+        35.7035
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-198",
+      "name": "전촌송림해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.491169,
+        35.786769
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-199",
+      "name": "영일대해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.378165,
+        36.055092
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-200",
+      "name": "화진해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.373893,
+        36.251408
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-201",
+      "name": "월포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.371235,
+        36.201746
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-202",
+      "name": "포항송도해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.3807,
+        36.034764
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-203",
+      "name": "도구해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.442997,
+        35.992251
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-204",
+      "name": "삼정해변",
+      "field": "beaches",
+      "lonLat": [
+        129.5721,
+        36.003939
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-205",
+      "name": "구룡포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.566573,
+        35.997183
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-206",
+      "name": "대진1리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.426703,
+        36.564414
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-207",
+      "name": "후포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        129.44266,
+        36.675078
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-208",
+      "name": "증산해변",
+      "field": "beaches",
+      "lonLat": [
+        129.161747,
+        37.474623
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-209",
+      "name": "삼척해변",
+      "field": "beaches",
+      "lonLat": [
+        129.16985,
+        37.467943
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-210",
+      "name": "작은후진해변",
+      "field": "beaches",
+      "lonLat": [
+        129.175575,
+        37.464252
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-211",
+      "name": "한재밑해변",
+      "field": "beaches",
+      "lonLat": [
+        129.205101,
+        37.408285
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-212",
+      "name": "맹방해변",
+      "field": "beaches",
+      "lonLat": [
+        129.232302,
+        37.39028
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-213",
+      "name": "덕산해변",
+      "field": "beaches",
+      "lonLat": [
+        129.243165,
+        37.38503
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-214",
+      "name": "부남해변",
+      "field": "beaches",
+      "lonLat": [
+        129.251085,
+        37.362214
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-215",
+      "name": "궁촌해변",
+      "field": "beaches",
+      "lonLat": [
+        129.267816,
+        37.324509
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-216",
+      "name": "원평해변",
+      "field": "beaches",
+      "lonLat": [
+        129.272476,
+        37.32006
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-217",
+      "name": "용화해변",
+      "field": "beaches",
+      "lonLat": [
+        129.304328,
+        37.289716
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-218",
+      "name": "오천몽돌해변",
+      "field": "beaches",
+      "lonLat": [
+        127.207214,
+        34.430653
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-219",
+      "name": "발포해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.355906,
+        34.491036
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-220",
+      "name": "남성리해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.406283,
+        34.519433
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-221",
+      "name": "남열해돋이해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.486678,
+        34.579864
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-222",
+      "name": "와온해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.525378,
+        34.8464
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-223",
+      "name": "신덕해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.766816,
+        34.818739
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-224",
+      "name": "모사금해수욕장",
+      "field": "beaches",
+      "lonLat": [
+        127.756271,
+        34.79627
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-225",
+      "name": "노봉해변",
+      "field": "beaches",
+      "lonLat": [
+        129.100184,
+        37.587294
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-226",
+      "name": "대진해변",
+      "field": "beaches",
+      "lonLat": [
+        129.109696,
+        37.581404
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-227",
+      "name": "고불개해변",
+      "field": "beaches",
+      "lonLat": [
+        129.122331,
+        37.527649
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-228",
+      "name": "한섬해변",
+      "field": "beaches",
+      "lonLat": [
+        129.122194,
+        37.520427
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-229",
+      "name": "감추사해변",
+      "field": "beaches",
+      "lonLat": [
+        129.125819,
+        37.514786
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-230",
+      "name": "추암해변",
+      "field": "beaches",
+      "lonLat": [
+        129.159249,
+        37.477228
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-231",
+      "name": "경포대해변",
+      "field": "beaches",
+      "lonLat": [
+        128.907831,
+        37.805486
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-232",
+      "name": "주문진해변",
+      "field": "beaches",
+      "lonLat": [
+        128.818839,
+        37.911274
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-233",
+      "name": "정동진해변",
+      "field": "beaches",
+      "lonLat": [
+        129.035287,
+        37.69155
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-234",
+      "name": "사천진해변",
+      "field": "beaches",
+      "lonLat": [
+        128.873641,
+        37.843032
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-235",
+      "name": "송정해변",
+      "field": "beaches",
+      "lonLat": [
+        128.9403,
+        37.778239
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-236",
+      "name": "옥계해변",
+      "field": "beaches",
+      "lonLat": [
+        129.049708,
+        37.627341
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-237",
+      "name": "등명해변",
+      "field": "beaches",
+      "lonLat": [
+        129.016991,
+        37.704152
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-238",
+      "name": "죽도해변",
+      "field": "beaches",
+      "lonLat": [
+        128.760709,
+        37.973036
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-239",
+      "name": "속초해변",
+      "field": "beaches",
+      "lonLat": [
+        128.602025,
+        38.190571
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-240",
+      "name": "공현진해변",
+      "field": "beaches",
+      "lonLat": [
+        128.509967,
+        38.356603
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-241",
+      "name": "명파해변",
+      "field": "beaches",
+      "lonLat": [
+        128.403498,
+        38.54592
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-242",
+      "name": "초도해변",
+      "field": "beaches",
+      "lonLat": [
+        128.429288,
+        38.492876
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-243",
+      "name": "화진포해변",
+      "field": "beaches",
+      "lonLat": [
+        128.439342,
+        38.478575
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-244",
+      "name": "거진해변",
+      "field": "beaches",
+      "lonLat": [
+        128.455331,
+        38.442822
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-245",
+      "name": "송지호해변",
+      "field": "beaches",
+      "lonLat": [
+        128.5279,
+        38.330714
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-246",
+      "name": "문암해변",
+      "field": "beaches",
+      "lonLat": [
+        129.289739,
+        37.309097
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-247",
+      "name": "아야진해변",
+      "field": "beaches",
+      "lonLat": [
+        128.553351,
+        38.276889
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "beach-248",
+      "name": "청간해변",
+      "field": "beaches",
+      "lonLat": [
+        128.559467,
+        38.265782
+      ],
+      "source": "https://www.data.go.kr/data/15149390/fileData.do",
+      "sourceDate": "2014",
+      "note": "해양수산부 공간정보 조사 지점. 조사연도 기준으로 현재 개장·지정을 보증하지 않음."
+    },
+    {
+      "id": "spring-114",
+      "name": "가조온천",
+      "field": "hot_springs",
+      "lonLat": [
+        128.0231044,
+        35.69875771
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-09-01",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-250",
+      "name": "탑산약수온천",
+      "field": "hot_springs",
+      "lonLat": [
+        128.5892642,
+        36.30396195
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-08-14",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-256",
+      "name": "경산상대온천",
+      "field": "hot_springs",
+      "lonLat": [
+        128.7922287,
+        35.78037855
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-09-17",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-264",
+      "name": "아산온천관광지",
+      "field": "hot_springs",
+      "lonLat": [
+        126.9666069,
+        36.69884759
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-09-01",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-271",
+      "name": "척산온천",
+      "field": "hot_springs",
+      "lonLat": [
+        128.5407019,
+        38.19020313
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-09-17",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-307",
+      "name": "도곡온천",
+      "field": "hot_springs",
+      "lonLat": [
+        126.903529,
+        35.02470562
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-07-30",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-308",
+      "name": "화순온천",
+      "field": "hot_springs",
+      "lonLat": [
+        127.0837781,
+        35.1624699
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-07-30",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-409",
+      "name": "충온온천",
+      "field": "hot_springs",
+      "lonLat": [
+        127.7962316,
+        37.10173095
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-06-30",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-410",
+      "name": "능암온천",
+      "field": "hot_springs",
+      "lonLat": [
+        127.802172,
+        37.09370046
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-06-30",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    },
+    {
+      "id": "spring-448",
+      "name": "부곡온천관광특구",
+      "field": "hot_springs",
+      "lonLat": [
+        128.5916371,
+        35.4361725
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "sourceDate": "2026-05-19",
+      "note": "전국관광지정보표준의 온천 명칭 관광지 표본. 전국 온천 지정 전체 목록이 아님."
+    }
+  ]
+}

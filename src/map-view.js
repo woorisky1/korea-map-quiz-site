@@ -59,13 +59,20 @@ export class MapView {
   listen(node, event, listener) {
     node.addEventListener(event, listener); this.listeners.push(() => node.removeEventListener(event, listener));
   }
-  destroy() { this.listeners.forEach(remove => remove()); }
+  destroy() { this.listeners.forEach(remove => remove()); this.resizeObserver?.disconnect(); }
 
   drawView() {
     const view = this.view;
     view.x = Math.max(-100, Math.min(1100 - view.size, view.x));
     view.y = Math.max(-100, Math.min(1100 - view.size, view.y));
     this.svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.size} ${view.size}`);
+    this.resizeDots();
+  }
+
+  resizeDots() {
+    const width = this.svg.getBoundingClientRect().width;
+    if (!width) return;
+    for (const dot of this.svg.querySelectorAll('.seat-dot,.resource-dot')) dot.setAttribute('r', 3 * this.view.size / width);
   }
 
   zoom(factor) {
@@ -80,7 +87,7 @@ export class MapView {
     this.session = session;
     const graded = session?.status === 'graded';
     const visible = [...this.regions.values()];
-    const questions = session?.questions || visible.filter(r => r.field !== 'attractions').concat(visible.filter(r => r.field === 'attractions').slice(0,40)).map(r => ({ id: r.id }));
+    const questions = session?.questions || visible.filter(r => r.field === 'administration').concat(visible.filter(r => r.field !== 'administration').slice(0,40)).map(r => ({ id: r.id }));
     const questionIds = new Set(questions.map(q => q.id));
     const contextual = session ? visible.filter(r => r.field === 'administration' && !questionIds.has(r.id)).map(r => ({id:r.id})) : [];
     for (const path of this.svg.querySelectorAll('path')) {
@@ -93,7 +100,7 @@ export class MapView {
         path.setAttribute('role','button'); path.setAttribute('tabindex','0');
         path.setAttribute('aria-label', session ? '문제 지역 선택' : '지역 선택');
       }
-      path.style.fill = graded && questionIds.has(id) ? (session.answers[id] === id ? '#8FD19E' : '#F28B82')
+      path.style.fill = graded && questionIds.has(id) ? (session.answers[id] === id && !session.mistakes?.[id] ? '#8FD19E' : '#F28B82')
         : id === selectedId ? '#FFE08A' : '#fff';
     }
     this.layer.replaceChildren();
@@ -103,14 +110,15 @@ export class MapView {
       const region = this.regions.get(question.id), [x, y] = region.anchor.svg;
       const reference = !questionIds.has(question.id) || (!session && this.referenceIds?.has(question.id));
       let label;
-      const shorten = name => name && name.length > 9 ? name.slice(0, 8) + '…' : name;
+      const shorten = name => name && name.length > 12 ? name.slice(0, 8) + '…' + (/\d$/.test(name) ? name.at(-1) : '') : name;
       if (reference) label = shorten(region.baseName || region.name);
-      else if (!session) label = showNames ? shorten(region.baseName || region.name) : '?';
-      else label = shorten(graded && showCorrect ? region.baseName || region.name : this.answerNames.get(session.answers[question.id])) || '?';
+      else if (!session) label = showNames ? shorten(region.baseName || region.name) : '';
+      else label = shorten(graded && showCorrect ? region.baseName || region.name : this.answerNames.get(session.answers[question.id])) || '';
       const estimatedWidth = [...label].reduce((sum, char) => sum + (/[가-힣]/.test(char) ? 17 : 9), 8);
       const width = label === '?' ? 24 : Math.min(170,estimatedWidth), height = label === '?' ? 24 : 26;
       let mx = x, my = y;
-      const offsets = [[0, 0], [0, -28], [0, 28], [-40, 0], [40, 0], [0, -56], [0, 56]];
+      const offsets = [[0, 0]];
+      for (let step=1;step<=8;step++) offsets.push([0,-28*step],[0,28*step],[-45*step,0],[45*step,0],[-45*step,-28*step],[45*step,28*step]);
       for (const [dx, dy] of offsets) {
         const candidate = { x: x + dx, y: y + dy };
         if (!occupied.some(b => Math.abs(candidate.x - b.x) < (width + b.width) / 2 + 3
@@ -123,15 +131,16 @@ export class MapView {
       const group = element('g', { 'data-region-id': question.id, class: reference ? 'reference-marker' : 'question-marker', role: reference ? 'img' : 'button', tabindex: reference ? '-1' : '0',
         'aria-label': session ? `문제 ${index + 1}${chosen ? ', 선택한 답 ' + this.answerNames.get(chosen) : ', 미입력'}` : showNames ? region.name : '지역 선택',
         'aria-pressed': String(selectedId === question.id) });
-      if (mx !== x || my !== y) {
-        group.append(element('line', { x1: x, y1: y, x2: mx, y2: my, stroke: '#444', 'stroke-width': 1.2 }),
-          element('circle', { cx: x, cy: y, r: 3, fill: '#444' }));
+      if (label && region.field !== 'administration' && Math.hypot(mx-x,my-y)>15) group.append(element('line',{x1:x,y1:y,x2:mx,y2:my,stroke:'#999','stroke-width':.7,'pointer-events':'none'}));
+      if (region.seat || region.field !== 'administration') {
+        const point = region.seat?.svg || region.anchor.svg;
+        group.append(element('circle', { cx:point[0], cy:point[1], r:3, fill:'#3498DB', stroke:'none', class:region.seat ? 'seat-dot' : 'resource-dot' }));
       }
-      group.append(element('rect', { x: mx - Math.max(width,32) / 2, y: my - 16, width:Math.max(width,32), height:32, rx: 6,
-        fill: graded && !reference ? fill : selectedId === question.id ? '#FFE08A' : 'transparent', stroke:'none', 'pointer-events':reference ? 'none' : 'all' }),
-      element('text', { x: mx, y: my, 'text-anchor': 'middle', 'dominant-baseline': 'central',
+      if (label) group.append(element('text', { x: mx, y: my, 'text-anchor': 'middle', 'dominant-baseline': 'central',
         style: `font:600 ${label === '?' ? 23 : 17}px system-ui,sans-serif;stroke:#fff;stroke-width:3px;paint-order:stroke;fill:${reference ? '#555' : '#000'};pointer-events:none` }, label));
-      (reference ? this.references : this.layer).append(group);
+      if (group.childElementCount) (reference ? this.references : this.layer).append(group);
     }
+    this.resizeDots();
+    if (!this.resizeObserver) { this.resizeObserver = new ResizeObserver(() => this.resizeDots()); this.resizeObserver.observe(this.svg); }
   }
 }

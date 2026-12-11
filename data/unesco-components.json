@@ -1,0 +1,932 @@
+{
+  "checkedAt": "2026-12-11",
+  "note": "UNESCO 공식 지도 표의 구성유산 대표 좌표. 면적 전체·입구·중심 청사를 의미하지 않습니다. 17개 등재유산을 구성지점으로 분리.",
+  "records": [
+    {
+      "group": "736",
+      "component": "736",
+      "name": "Seokguram Grotto and Bulguksa Temple",
+      "lonLat": [
+        129.3490288888889,
+        35.79149805555555
+      ],
+      "source": "https://whc.unesco.org/en/list/736/maps/",
+      "ko": "석굴암·불국사 (대표점)"
+    },
+    {
+      "group": "737",
+      "component": "737",
+      "name": "Haeinsa Temple Janggyeong Panjeon, the Depositories for the Tripitaka Koreana Woodblocks",
+      "lonLat": [
+        128.09871111111113,
+        35.80167194444444
+      ],
+      "source": "https://whc.unesco.org/en/list/737/maps/",
+      "ko": "해인사 장경판전"
+    },
+    {
+      "group": "738",
+      "component": "738",
+      "name": "Jongmyo Shrine",
+      "lonLat": [
+        126.99361111111111,
+        37.57472222222223
+      ],
+      "source": "https://whc.unesco.org/en/list/738/maps/",
+      "ko": "종묘"
+    },
+    {
+      "group": "816",
+      "component": "816",
+      "name": "Changdeokgung Palace Complex",
+      "lonLat": [
+        126.99111111111111,
+        37.57888888888889
+      ],
+      "source": "https://whc.unesco.org/en/list/816/maps/",
+      "ko": "창덕궁"
+    },
+    {
+      "group": "817",
+      "component": "817",
+      "name": "Hwaseong Fortress",
+      "lonLat": [
+        127.00833,
+        37.27222
+      ],
+      "source": "https://whc.unesco.org/en/list/817/maps/",
+      "ko": "수원 화성"
+    },
+    {
+      "group": "977",
+      "component": "977-001",
+      "name": "Koch'ang Dolmen Site",
+      "lonLat": [
+        126.64927,
+        35.44722694444444
+      ],
+      "source": "https://whc.unesco.org/en/list/977/maps/",
+      "ko": "고창 고인돌 유적"
+    },
+    {
+      "group": "977",
+      "component": "977-002",
+      "name": "Hwasun Dolmen Site",
+      "lonLat": [
+        126.91716111111111,
+        34.98672805555556
+      ],
+      "source": "https://whc.unesco.org/en/list/977/maps/",
+      "ko": "화순 고인돌 유적"
+    },
+    {
+      "group": "977",
+      "component": "977-003",
+      "name": "Kanghwa Dolmen Sites",
+      "lonLat": [
+        126.43723,
+        37.773825
+      ],
+      "source": "https://whc.unesco.org/en/list/977/maps/",
+      "ko": "강화 고인돌 유적"
+    },
+    {
+      "group": "976",
+      "component": "976-001",
+      "name": "Mt. Namsan Belt",
+      "lonLat": [
+        129.23899999999998,
+        35.858000000000004
+      ],
+      "source": "https://whc.unesco.org/en/list/976/maps/",
+      "ko": "경주 남산 지구"
+    },
+    {
+      "group": "976",
+      "component": "976-002",
+      "name": "Wolsong Belt",
+      "lonLat": [
+        129.21999722222222,
+        35.829997222222225
+      ],
+      "source": "https://whc.unesco.org/en/list/976/maps/",
+      "ko": "경주 월성 지구"
+    },
+    {
+      "group": "976",
+      "component": "976-003",
+      "name": "Tumuli Park Belt",
+      "lonLat": [
+        129.20000000000002,
+        35.84
+      ],
+      "source": "https://whc.unesco.org/en/list/976/maps/",
+      "ko": "경주 대릉원 지구"
+    },
+    {
+      "group": "976",
+      "component": "976-004",
+      "name": "Hwangnyongsa Belt",
+      "lonLat": [
+        129.13,
+        35.843
+      ],
+      "source": "https://whc.unesco.org/en/list/976/maps/",
+      "ko": "경주 황룡사 지구"
+    },
+    {
+      "group": "976",
+      "component": "976-005",
+      "name": "Sansong (Fortress) Belt",
+      "lonLat": [
+        129.15999722222222,
+        35.841997222222226
+      ],
+      "source": "https://whc.unesco.org/en/list/976/maps/",
+      "ko": "경주 명활성 지구"
+    },
+    {
+      "group": "1319",
+      "component": "1319-001",
+      "name": "Donggureung Cluster",
+      "lonLat": [
+        127.13111111111111,
+        37.625
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "동구릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-002",
+      "name": "Hongyureung Cluster",
+      "lonLat": [
+        127.21222222222222,
+        37.630833333333335
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "홍릉·유릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-003",
+      "name": "Sareung Cluster",
+      "lonLat": [
+        127.20972222222223,
+        37.64
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "사릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-004",
+      "name": "Gwangneung Cluster",
+      "lonLat": [
+        127.1763888888889,
+        37.753055555555555
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "광릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-005",
+      "name": "Yeongneung Cluster",
+      "lonLat": [
+        127.60277777777777,
+        37.3075
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "영릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-006",
+      "name": "Jangneung Cluster",
+      "lonLat": [
+        128.4528611111111,
+        37.19741666666666
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "장릉 (영월)"
+    },
+    {
+      "group": "1319",
+      "component": "1319-007",
+      "name": "Seolleung Cluster",
+      "lonLat": [
+        127.04555555555555,
+        37.50861111111111
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "선릉·정릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-008",
+      "name": "Heolleung Cluster",
+      "lonLat": [
+        127.08277777777778,
+        37.465833333333336
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "헌릉·인릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-009",
+      "name": "Taereung Cluster",
+      "lonLat": [
+        127.09694444444445,
+        37.63472222222222
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "태릉·강릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-010",
+      "name": "Jeongneung Cluster",
+      "lonLat": [
+        127.00555555555556,
+        37.602222222222224
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "정릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-011",
+      "name": "Uireung Cluster",
+      "lonLat": [
+        127.05666666666666,
+        37.60333333333333
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "의릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-012",
+      "name": "Seooreung Cluster",
+      "lonLat": [
+        126.89444444444445,
+        37.635555555555555
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "서오릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-013",
+      "name": "Seosamreung Cluster",
+      "lonLat": [
+        126.86999999999999,
+        37.663333333333334
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "서삼릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-014",
+      "name": "Olleung Cluster",
+      "lonLat": [
+        126.95083333333334,
+        37.72
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "온릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-015",
+      "name": "Pajusamreung Cluster",
+      "lonLat": [
+        126.83027777777778,
+        37.74527777777778
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "파주 삼릉"
+    },
+    {
+      "group": "1319",
+      "component": "1319-016",
+      "name": "Jangneung Cluster",
+      "lonLat": [
+        126.70805555555556,
+        37.77333333333333
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "장릉 (파주)"
+    },
+    {
+      "group": "1319",
+      "component": "1319-017",
+      "name": "Jangneung Cluster",
+      "lonLat": [
+        126.71083333333334,
+        37.613055555555555
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "장릉 (김포)"
+    },
+    {
+      "group": "1319",
+      "component": "1319-018",
+      "name": "Yungneung Cluster",
+      "lonLat": [
+        126.99388888888889,
+        37.211666666666666
+      ],
+      "source": "https://whc.unesco.org/en/list/1319/maps/",
+      "ko": "융릉·건릉"
+    },
+    {
+      "group": "1324",
+      "component": "1324-001",
+      "name": "Hahoe Cluster: Hahoe Village",
+      "lonLat": [
+        128.51666666666668,
+        36.53916666666667
+      ],
+      "source": "https://whc.unesco.org/en/list/1324/maps/",
+      "ko": "하회마을"
+    },
+    {
+      "group": "1324",
+      "component": "1324-002",
+      "name": "Hahoe Cluster: Byeongsanseowon Confucian Academy",
+      "lonLat": [
+        128.55277777777778,
+        36.540277777777774
+      ],
+      "source": "https://whc.unesco.org/en/list/1324/maps/",
+      "ko": "병산서원 (하회 구성유산)"
+    },
+    {
+      "group": "1324",
+      "component": "1324-003",
+      "name": "Yangdong Cluster: Yangdong Village",
+      "lonLat": [
+        129.25333333333333,
+        36.00194444444445
+      ],
+      "source": "https://whc.unesco.org/en/list/1324/maps/",
+      "ko": "양동마을"
+    },
+    {
+      "group": "1324",
+      "component": "1324-004",
+      "name": "Yangdong Cluster:Oksanseowon Confucian Academy, Dongnakdang House",
+      "lonLat": [
+        129.1625,
+        36.01305555555555
+      ],
+      "source": "https://whc.unesco.org/en/list/1324/maps/",
+      "ko": "옥산서원·독락당 (양동 구성유산)"
+    },
+    {
+      "group": "1324",
+      "component": "1324-005",
+      "name": "Yangdong Cluster: Donggangseowon Confucian Academy",
+      "lonLat": [
+        129.2913888888889,
+        35.99916666666667
+      ],
+      "source": "https://whc.unesco.org/en/list/1324/maps/",
+      "ko": "동강서원"
+    },
+    {
+      "group": "1439",
+      "component": "1439-001",
+      "name": "Area 1",
+      "lonLat": [
+        127.18111111111112,
+        37.47888888888889
+      ],
+      "source": "https://whc.unesco.org/en/list/1439/maps/",
+      "ko": "남한산성 1구역"
+    },
+    {
+      "group": "1439",
+      "component": "1439-002",
+      "name": "Area 2",
+      "lonLat": [
+        127.1863888888889,
+        37.45916666666667
+      ],
+      "source": "https://whc.unesco.org/en/list/1439/maps/",
+      "ko": "남한산성 2구역"
+    },
+    {
+      "group": "1477",
+      "component": "1477-001",
+      "name": "Gongsanseong Fortress",
+      "lonLat": [
+        127.12722222222222,
+        36.46194444444445
+      ],
+      "source": "https://whc.unesco.org/en/list/1477/maps/",
+      "ko": "공주 공산성"
+    },
+    {
+      "group": "1477",
+      "component": "1477-002",
+      "name": "Royal Tombs in Songsan-ri",
+      "lonLat": [
+        127.11416666666666,
+        36.463055555555556
+      ],
+      "source": "https://whc.unesco.org/en/list/1477/maps/",
+      "ko": "공주 무령왕릉과 왕릉원"
+    },
+    {
+      "group": "1477",
+      "component": "1477-003",
+      "name": "Archeological Site in Gwanbuk-ri and Busosanseong Fortress",
+      "lonLat": [
+        126.915,
+        36.28972222222222
+      ],
+      "source": "https://whc.unesco.org/en/list/1477/maps/",
+      "ko": "부여 관북리 유적·부소산성"
+    },
+    {
+      "group": "1477",
+      "component": "1477-004",
+      "name": "Jeongnimsa Temple Site",
+      "lonLat": [
+        126.91333333333334,
+        36.278888888888886
+      ],
+      "source": "https://whc.unesco.org/en/list/1477/maps/",
+      "ko": "부여 정림사지"
+    },
+    {
+      "group": "1477",
+      "component": "1477-005",
+      "name": "Royal Tombs in Neungsan-ri",
+      "lonLat": [
+        126.94416666666667,
+        36.27833333333333
+      ],
+      "source": "https://whc.unesco.org/en/list/1477/maps/",
+      "ko": "부여 왕릉원"
+    },
+    {
+      "group": "1477",
+      "component": "1477-006",
+      "name": "Naseong City Wall",
+      "lonLat": [
+        126.94027777777778,
+        36.272777777777776
+      ],
+      "source": "https://whc.unesco.org/en/list/1477/maps/",
+      "ko": "부여 나성"
+    },
+    {
+      "group": "1477",
+      "component": "1477-007",
+      "name": "Archeological Site in Wanggung-ri",
+      "lonLat": [
+        127.05555555555556,
+        35.975
+      ],
+      "source": "https://whc.unesco.org/en/list/1477/maps/",
+      "ko": "익산 왕궁리 유적"
+    },
+    {
+      "group": "1477",
+      "component": "1477-008",
+      "name": "Mireuksa Temple Site",
+      "lonLat": [
+        127.03083333333333,
+        36.01166666666666
+      ],
+      "source": "https://whc.unesco.org/en/list/1477/maps/",
+      "ko": "익산 미륵사지"
+    },
+    {
+      "group": "1562",
+      "component": "1562-001",
+      "name": "Tongdosa Temple",
+      "lonLat": [
+        129.06555555555556,
+        35.488055555555555
+      ],
+      "source": "https://whc.unesco.org/en/list/1562/maps/",
+      "ko": "통도사"
+    },
+    {
+      "group": "1562",
+      "component": "1562-002",
+      "name": "Buseoksa Temple",
+      "lonLat": [
+        128.6875,
+        36.99888888888889
+      ],
+      "source": "https://whc.unesco.org/en/list/1562/maps/",
+      "ko": "부석사"
+    },
+    {
+      "group": "1562",
+      "component": "1562-003",
+      "name": "Bongjeongsa Temple",
+      "lonLat": [
+        128.66305555555556,
+        36.65333333333333
+      ],
+      "source": "https://whc.unesco.org/en/list/1562/maps/",
+      "ko": "봉정사"
+    },
+    {
+      "group": "1562",
+      "component": "1562-004",
+      "name": "Beopjusa Temple",
+      "lonLat": [
+        127.83333333333333,
+        36.54194444444444
+      ],
+      "source": "https://whc.unesco.org/en/list/1562/maps/",
+      "ko": "법주사"
+    },
+    {
+      "group": "1562",
+      "component": "1562-005",
+      "name": "Magoksa Temple",
+      "lonLat": [
+        127.01194444444444,
+        36.55888888888889
+      ],
+      "source": "https://whc.unesco.org/en/list/1562/maps/",
+      "ko": "마곡사"
+    },
+    {
+      "group": "1562",
+      "component": "1562-006",
+      "name": "Seonamsa Temple",
+      "lonLat": [
+        127.33111111111111,
+        34.99583333333334
+      ],
+      "source": "https://whc.unesco.org/en/list/1562/maps/",
+      "ko": "선암사"
+    },
+    {
+      "group": "1562",
+      "component": "1562-007",
+      "name": "Daeheungsa Temple",
+      "lonLat": [
+        126.61694444444444,
+        34.47555555555556
+      ],
+      "source": "https://whc.unesco.org/en/list/1562/maps/",
+      "ko": "대흥사"
+    },
+    {
+      "group": "1498",
+      "component": "1498-001",
+      "name": "Sosu-seowon",
+      "lonLat": [
+        128.58010555555555,
+        36.92540555555556
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "소수서원"
+    },
+    {
+      "group": "1498",
+      "component": "1498-002",
+      "name": "Namgye-seowon",
+      "lonLat": [
+        127.78325277777778,
+        35.54848888888889
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "남계서원"
+    },
+    {
+      "group": "1498",
+      "component": "1498-003",
+      "name": "Oksan-seowon",
+      "lonLat": [
+        129.16330555555555,
+        36.01170555555556
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "옥산서원"
+    },
+    {
+      "group": "1498",
+      "component": "1498-004",
+      "name": "Dosan-seowon",
+      "lonLat": [
+        128.84342222222224,
+        36.72729722222223
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "도산서원"
+    },
+    {
+      "group": "1498",
+      "component": "1498-005",
+      "name": "Piram-seowon",
+      "lonLat": [
+        126.75171666666667,
+        35.310605555555554
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "필암서원"
+    },
+    {
+      "group": "1498",
+      "component": "1498-006",
+      "name": "Dodong-seowon",
+      "lonLat": [
+        128.37190833333335,
+        35.700919444444445
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "도동서원"
+    },
+    {
+      "group": "1498",
+      "component": "1498-007",
+      "name": "Byeongsan-seowon",
+      "lonLat": [
+        128.55309444444447,
+        36.541013888888884
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "병산서원"
+    },
+    {
+      "group": "1498",
+      "component": "1498-008",
+      "name": "Museong-seowon",
+      "lonLat": [
+        126.98373055555555,
+        35.60183055555556
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "무성서원"
+    },
+    {
+      "group": "1498",
+      "component": "1498-009",
+      "name": "Donam-seown",
+      "lonLat": [
+        127.18076388888889,
+        36.20921944444445
+      ],
+      "source": "https://whc.unesco.org/en/list/1498/maps/",
+      "ko": "돈암서원"
+    },
+    {
+      "group": "1666",
+      "component": "1666-001",
+      "name": "Daeseong-dong Tumuli",
+      "lonLat": [
+        128.873725,
+        35.23726388888889
+      ],
+      "source": "https://whc.unesco.org/en/list/1666/maps/",
+      "ko": "김해 대성동 고분군"
+    },
+    {
+      "group": "1666",
+      "component": "1666-002",
+      "name": "Marisan Tumuli",
+      "lonLat": [
+        128.40739444444446,
+        35.268344444444445
+      ],
+      "source": "https://whc.unesco.org/en/list/1666/maps/",
+      "ko": "함안 말이산 고분군"
+    },
+    {
+      "group": "1666",
+      "component": "1666-003",
+      "name": "Okjeon Tumuli",
+      "lonLat": [
+        128.28003055555556,
+        35.58289444444445
+      ],
+      "source": "https://whc.unesco.org/en/list/1666/maps/",
+      "ko": "합천 옥전 고분군"
+    },
+    {
+      "group": "1666",
+      "component": "1666-004",
+      "name": "Jisan-dong Tumuli",
+      "lonLat": [
+        128.25567222222222,
+        35.72186388888889
+      ],
+      "source": "https://whc.unesco.org/en/list/1666/maps/",
+      "ko": "고령 지산동 고분군"
+    },
+    {
+      "group": "1666",
+      "component": "1666-005",
+      "name": "Songhak-dong Tumuli",
+      "lonLat": [
+        128.3213111111111,
+        34.98037777777778
+      ],
+      "source": "https://whc.unesco.org/en/list/1666/maps/",
+      "ko": "고성 송학동 고분군"
+    },
+    {
+      "group": "1666",
+      "component": "1666-006",
+      "name": "Yugok-ri and Durak-ri Tumuli",
+      "lonLat": [
+        127.6215111111111,
+        35.508175
+      ],
+      "source": "https://whc.unesco.org/en/list/1666/maps/",
+      "ko": "남원 유곡리와 두락리 고분군"
+    },
+    {
+      "group": "1666",
+      "component": "1666-007",
+      "name": "Gyo-dong and Songhyeon-dong Tumuli",
+      "lonLat": [
+        128.50478333333334,
+        35.54635555555555
+      ],
+      "source": "https://whc.unesco.org/en/list/1666/maps/",
+      "ko": "창녕 교동과 송현동 고분군"
+    },
+    {
+      "group": "1740",
+      "component": "1740",
+      "name": "Petroglyphs along the Bangucheon Stream",
+      "lonLat": [
+        129.17399722222223,
+        35.608450000000005
+      ],
+      "source": "https://whc.unesco.org/en/list/1740/maps/",
+      "ko": "반구천의 암각화 (대표점)"
+    },
+    {
+      "component": "1591bis-001",
+      "ko": "보성·순천·여수·고흥 갯벌",
+      "lonLat": [
+        127.56397222222222,
+        34.78899444444444
+      ],
+      "group": "1591",
+      "name": "보성·순천·여수·고흥 갯벌",
+      "source": "https://whc.unesco.org/en/list/1591/maps/",
+      "natural": true
+    },
+    {
+      "component": "1591bis-002",
+      "ko": "신안·무안 갯벌",
+      "lonLat": [
+        126.229,
+        34.977000000000004
+      ],
+      "group": "1591",
+      "name": "신안·무안 갯벌",
+      "source": "https://whc.unesco.org/en/list/1591/maps/",
+      "natural": true
+    },
+    {
+      "component": "1591bis-003",
+      "ko": "무안 함해만 갯벌",
+      "lonLat": [
+        126.37027777777777,
+        35.08555555555556
+      ],
+      "group": "1591",
+      "name": "무안 함해만 갯벌",
+      "source": "https://whc.unesco.org/en/list/1591/maps/",
+      "natural": true
+    },
+    {
+      "component": "1591bis-004",
+      "ko": "고창 갯벌",
+      "lonLat": [
+        126.54993055555555,
+        35.54903888888889
+      ],
+      "group": "1591",
+      "name": "고창 갯벌",
+      "source": "https://whc.unesco.org/en/list/1591/maps/",
+      "natural": true
+    },
+    {
+      "component": "1591bis-005",
+      "ko": "서천 갯벌",
+      "lonLat": [
+        126.61380277777778,
+        36.045275
+      ],
+      "group": "1591",
+      "name": "서천 갯벌",
+      "source": "https://whc.unesco.org/en/list/1591/maps/",
+      "natural": true
+    },
+    {
+      "component": "1591bis-006",
+      "ko": "서산 갯벌",
+      "lonLat": [
+        126.36,
+        36.902
+      ],
+      "group": "1591",
+      "name": "서산 갯벌",
+      "source": "https://whc.unesco.org/en/list/1591/maps/",
+      "natural": true
+    },
+    {
+      "component": "1264bis-001",
+      "ko": "한라산 천연보호구역",
+      "lonLat": [
+        126.52527777777777,
+        33.35861111111111
+      ],
+      "group": "1264",
+      "name": "한라산 천연보호구역",
+      "source": "https://whc.unesco.org/en/list/1264/maps/",
+      "natural": true
+    },
+    {
+      "component": "1264bis-002",
+      "ko": "거문오름 용암동굴계 1",
+      "lonLat": [
+        126.71888888888888,
+        33.44083333333333
+      ],
+      "group": "1264",
+      "name": "거문오름 용암동굴계 1",
+      "source": "https://whc.unesco.org/en/list/1264/maps/",
+      "natural": true
+    },
+    {
+      "component": "1264bis-003",
+      "ko": "거문오름 용암동굴계 2",
+      "lonLat": [
+        126.72027777777778,
+        33.46888888888889
+      ],
+      "group": "1264",
+      "name": "거문오름 용암동굴계 2",
+      "source": "https://whc.unesco.org/en/list/1264/maps/",
+      "natural": true
+    },
+    {
+      "component": "1264bis-004",
+      "ko": "거문오름 용암동굴계 3",
+      "lonLat": [
+        126.78610555555555,
+        33.55625
+      ],
+      "group": "1264",
+      "name": "거문오름 용암동굴계 3",
+      "source": "https://whc.unesco.org/en/list/1264/maps/",
+      "natural": true
+    },
+    {
+      "component": "1264bis-005",
+      "ko": "거문오름 용암동굴계 4",
+      "lonLat": [
+        126.75169166666667,
+        33.50074166666667
+      ],
+      "group": "1264",
+      "name": "거문오름 용암동굴계 4",
+      "source": "https://whc.unesco.org/en/list/1264/maps/",
+      "natural": true
+    },
+    {
+      "component": "1264bis-006",
+      "ko": "거문오름 용암동굴계 5",
+      "lonLat": [
+        126.74194166666666,
+        33.48596944444444
+      ],
+      "group": "1264",
+      "name": "거문오름 용암동굴계 5",
+      "source": "https://whc.unesco.org/en/list/1264/maps/",
+      "natural": true
+    },
+    {
+      "component": "1264bis-007",
+      "ko": "성산일출봉",
+      "lonLat": [
+        126.94222222222223,
+        33.45777777777778
+      ],
+      "group": "1264",
+      "name": "성산일출봉",
+      "source": "https://whc.unesco.org/en/list/1264/maps/",
+      "natural": true
+    }
+  ]
+}

@@ -7,3 +7,10 @@ https://www.data.go.kr/data/15129688/fileData.do
 관광자원: 국립공원공단 경관자원, 2025-06-12
 https://www.data.go.kr/data/15136451/fileData.do
 공공누리 제1유형(출처표시). 원본 좌표를 시도 경계와 대조·선별하고 명칭에 따라 분야를 분류했습니다. 원본 경관 관찰 지점이며 최신 유산 지정 상태나 시설 입구/정상 위치를 보증하지 않습니다.
+
+추가 사실 자료(2026-12-11 확인): 군청82곳/온천10곳/해수욕장249곳/UNESCO17개 등재유산의 대표 구성지점83개.
+외교부 https://passport.go.kr/home/kor/substitutional/map.do?menuPos=96&tabPos=A&tabPos2=A
+온천 관광지표본 https://www.data.go.kr/data/15021141/standard.do
+해수욕장(2014/2017 조사) https://www.data.go.kr/data/15149390/fileData.do
+UNESCO https://whc.unesco.org/en/statesparties/KR
+명칭·좌표·출처 사실 정보만 추출. 지점별 출처/범위 제약은 sources.html 및 data JSON 참조. 현재 운영·전국 온천 지정 전체 목록이 아님.
