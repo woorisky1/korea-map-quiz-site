@@ -7,10 +7,10 @@
   <meta name="description" content="관광통역안내사를 위한 시·도별 지명과 관광자원 지도 학습 게임">
   <link rel="icon" href="data:,">
   <title>지도 게임 · Korea Map Quiz</title>
-  <link rel="stylesheet" href="style.css?v=150d9229e514df02289045fa4288bdedc6de4602">
-  <script type="module" src="src/app.js?v=150d9229e514df02289045fa4288bdedc6de4602"></script>
-  <script type="module" src="src/park-game.js?v=150d9229e514df02289045fa4288bdedc6de4602"></script>
-<meta name="app-build" content="150d9229e514df02289045fa4288bdedc6de4602">
+  <link rel="stylesheet" href="style.css?v=6873a924aa0643d0b74288d993b1c9d241e04b0d">
+  <script type="module" src="src/app.js?v=6873a924aa0643d0b74288d993b1c9d241e04b0d"></script>
+  <script type="module" src="src/park-game.js?v=6873a924aa0643d0b74288d993b1c9d241e04b0d"></script>
+<meta name="app-build" content="6873a924aa0643d0b74288d993b1c9d241e04b0d">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
@@ -80,16 +80,15 @@
     <footer class="page-footer"><p>학습 기록은 이 브라우저에 저장됩니다. 다른 기기와 자동 동기화되지 않습니다.</p><button id="reset-all" class="text-button">전체 기록 초기화</button><a href="sources.html">지도·관광자료 출처</a><a href="map-preview.html">지도 검증 미리보기</a></footer>
   </div>
     <section id="park-panel" role="tabpanel" aria-labelledby="tab-park" hidden>
-      <div class="park-heading"><div><p class="eyebrow">대한민국 관광자원 지리 마스터</p><h1>국립공원 게임</h1></div><span class="park-badge">본토·주요 연안 23개</span></div>
+      <div class="park-heading"><div><p class="eyebrow">대한민국 관광자원 지리 마스터</p><h1>국립공원 게임</h1></div><span class="park-badge">본토·주요 연안 22개</span></div>
       <form id="park-settings" class="park-settings">
         <div class="park-mode-row"><label>게임 모드<select name="mode" aria-label="국립공원 게임 모드"><option value="region">지역명 맞추기</option><option value="park">관광자원명 맞추기</option></select></label><label id="park-level-label">지역 단위<select name="level" aria-label="국립공원 지역 단위"><option value="province">도 단위 (시·도)</option><option value="county">시·군 단위 (자치구 포함)</option></select></label></div>
-        <details class="park-display-settings"><summary>지도 표시·효과음</summary><div class="park-toggles"><label><input type="checkbox" name="provinceBorders" checked> 도 경계</label><label><input type="checkbox" name="countyBorders" checked> 시·군 경계</label><label><input id="park-setting-names" type="checkbox" name="names" checked> 행정구역명</label><label><input type="checkbox" name="seats" checked> 소재지</label><label><input type="checkbox" name="sound" checked> 효과음</label></div></details>
+        <label class="park-district-toggle"><input type="checkbox" name="metroDistricts"> 광역도시 구 경계·이름 표시</label><details class="park-display-settings"><summary>지도 표시·효과음</summary><div class="park-toggles"><label><input type="checkbox" name="provinceBorders" checked> 도 경계</label><label><input type="checkbox" name="countyBorders" checked> 시·군 경계</label><label><input id="park-setting-names" type="checkbox" name="names" checked> 행정구역명</label><label><input type="checkbox" name="seats" checked> 소재지</label><label><input type="checkbox" name="sound" checked> 효과음</label></div></details>
       </form>
       <p id="park-name-note" class="muted small"></p>
-      <div class="park-scoreboard" aria-label="국립공원 진행 현황"><span>전체 <strong id="park-total">23</strong></span><span>정답 <strong id="park-correct">0</strong></span><span>오답 <strong id="park-wrong">0</strong></span><span>미응답 <strong id="park-unanswered">23</strong></span><span>정답률 <strong id="park-accuracy">0%</strong></span><div class="park-round-actions"><button id="park-restart">다시 풀기</button><button id="park-review" disabled>오답 다시 풀기</button></div></div>
+      <div class="park-scoreboard" aria-label="국립공원 진행 현황"><span>전체 <strong id="park-total">22</strong></span><span>정답 <strong id="park-correct">0</strong></span><span>오답 <strong id="park-wrong">0</strong></span><span>미응답 <strong id="park-unanswered">22</strong></span><span>정답률 <strong id="park-accuracy">0%</strong></span><div class="park-round-actions"><button id="park-restart">다시 풀기</button><button id="park-review" disabled>오답 다시 풀기</button></div></div>
       <p id="park-round-note" class="muted small"></p><p id="park-feedback" class="park-feedback" role="status" tabindex="-1">국립공원 지도를 준비합니다.</p>
-      <div class="park-map-card"><div class="park-map-tools"><span>아이콘 클릭 → 목록 선택 → 즉시 판정</span><div><button id="park-zoom-out" aria-label="국립공원 지도 축소">−</button><button id="park-zoom-in" aria-label="국립공원 지도 확대">＋</button><button id="park-fit">전체 지도</button></div></div>
-        <div id="park-canvas" class="park-canvas" aria-label="국립공원 학습 지도" aria-busy="true"><div id="park-choices" class="park-choices" role="listbox" hidden></div></div>
+      <div class="park-map-card"><div class="park-map-tools"><span>아이콘 클릭 → 목록 선택 → 즉시 판정</span></div><div id="park-canvas" class="park-canvas" aria-label="국립공원 학습 지도" aria-busy="true"><div class="park-side-tools" role="group" aria-label="국립공원 지도 조작"><button id="park-zoom-in" aria-label="국립공원 지도 확대">+</button><button id="park-zoom-out" aria-label="국립공원 지도 축소">−</button><button id="park-fit">전체지도</button></div><div id="park-choices" class="park-choices" role="listbox" hidden></div></div>
         <div class="park-legend"><span><i class="unanswered"></i>미응답</span><span><i class="correct"></i>정답</span><span><i class="wrong"></i>오답·재도전</span><span class="park-seat-example"></span>시·군청 <span class="park-capital-example"></span>도청·광역 청사</div>
       </div>
       <p class="muted small">겹치는 아이콘은 간격을 벌려 표시하며 가는 연결선 끝이 원래 표시점입니다. 확대하면 더 자세히 선택할 수 있습니다.</p>

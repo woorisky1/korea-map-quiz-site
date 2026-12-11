@@ -1,5 +1,5 @@
-import {MapView} from './map-view.js?v=150d9229e514df02289045fa4288bdedc6de4602';
-import {parkIcon} from './park-icons.js?v=150d9229e514df02289045fa4288bdedc6de4602';
+import {MapView} from './map-view.js?v=6873a924aa0643d0b74288d993b1c9d241e04b0d';
+import {parkIcon} from './park-icons.js?v=6873a924aa0643d0b74288d993b1c9d241e04b0d';
 
 export class ParkMap {
  constructor(canvas,markup,catalog,onPick,onClose) {
@@ -13,8 +13,8 @@ export class ParkMap {
    const b=document.createElement('button');b.type='button';b.className='park-pin';b.dataset.parkId=p.id;b.innerHTML=parkIcon(p.kind);
    const label=document.createElement('span');label.className='park-pin-label';b.append(label);b.addEventListener('click',()=>onPick(p,b));this.pins.set(p.id,{node:b,label,park:p});this.overlay.append(b);
   }
-  for(const l of catalog.labels){const n=document.createElement('span');n.className='park-area-name'+(l.major?' major':'');n.textContent=l.text;this.overlay.append(n);this.labels.push({node:n,record:l});}
-  for(const s of catalog.seats){const n=document.createElement('span');n.className='park-seat '+s.kind;n.setAttribute('aria-hidden','true');this.overlay.append(n);this.seats.push({node:n,record:s});}
+  for(const l of catalog.labels){const n=document.createElement('span');n.className='park-area-name'+(l.major?' major':'')+(l.metroDistrict?' metro-district':'');n.textContent=l.text;n.hidden=l.visible===false;this.overlay.append(n);this.labels.push({node:n,record:l});}
+  for(const s of catalog.seats){const n=document.createElement('span');n.className='park-seat '+s.kind;n.setAttribute('aria-hidden','true');n.hidden=s.visible===false;this.overlay.append(n);this.seats.push({node:n,record:s});}
   this.observer=new MutationObserver(()=>this.schedule());this.observer.observe(this.svg,{attributes:true,attributeFilter:['viewBox']});
   this.resize=new ResizeObserver(()=>this.schedule());this.resize.observe(canvas);
   this.host.addEventListener('pointerdown',()=>onClose());this.schedule();
@@ -40,6 +40,7 @@ export class ParkMap {
   this.onPosition?.();
  }
  render(round) {
+  this.svg.classList.toggle('hide-metro-districts',!round.settings.metroDistricts);this.overlay.classList.toggle('hide-metro-districts',!round.settings.metroDistricts);
   this.svg.classList.toggle('hide-provinces',!round.settings.provinceBorders);this.svg.classList.toggle('hide-counties',!round.settings.countyBorders);
   this.overlay.classList.toggle('hide-names',round.settings.mode==='region'||!round.settings.names);this.overlay.classList.toggle('hide-seats',!round.settings.seats);
   for(const {node,label,park} of this.pins.values()) {

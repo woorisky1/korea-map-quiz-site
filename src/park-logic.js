@@ -1,8 +1,9 @@
 export const PARK_STORAGE_KEY='korea-map-quiz:parks:v1';
-export const PARK_DEFAULTS=Object.freeze({mode:'region',level:'province',provinceBorders:true,countyBorders:true,names:true,seats:true,sound:true});
+export const PARK_DEFAULTS=Object.freeze({mode:'region',level:'province',provinceBorders:true,countyBorders:true,names:true,seats:true,sound:true,metroDistricts:false});
 export function normalizeParkSettings(input={}) {
  const s={...PARK_DEFAULTS,...input};s.mode=s.mode==='park'?'park':'region';s.level=s.level==='county'?'county':'province';
  for(const k of ['provinceBorders','countyBorders','names','seats','sound'])s[k]=s[k]!==false;
+ s.metroDistricts=input.metroDistricts===true;
  return s;
 }
 export function answerKey(park,settings) {

@@ -1,5 +1,5 @@
-import {ParkMap} from './park-map.js?v=150d9229e514df02289045fa4288bdedc6de4602';
-import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel} from './park-logic.js?v=150d9229e514df02289045fa4288bdedc6de4602';
+import {ParkMap} from './park-map.js?v=6873a924aa0643d0b74288d993b1c9d241e04b0d';
+import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel} from './park-logic.js?v=6873a924aa0643d0b74288d993b1c9d241e04b0d';
 
 const $=s=>document.querySelector(s),panel=$('#park-panel');
 const asset=p=>{const sha=document.querySelector('meta[name=app-build]')?.content;return p+(sha?'?v='+encodeURIComponent(sha):'');};
@@ -19,8 +19,8 @@ function positionPopup(){
  if(!popupAnchor||$('#park-choices').hidden)return;
  const popup=$('#park-choices'),box=$('#park-canvas').getBoundingClientRect(),pin=popupAnchor.getBoundingClientRect();
  if(popupAnchor.hidden){closePopup();return;}
- const width=Math.min(420,box.width-16),height=Math.min(320,box.height-32);popup.style.width=width+'px';popup.style.maxHeight=height+'px';
- const desiredLeft=pin.left-box.left+pin.width/2-width/2,left=Math.max(8,Math.min(box.width-width-8,desiredLeft));
+ const width=Math.min(420,box.width-88),height=Math.min(320,box.height-32);popup.style.width=width+'px';popup.style.maxHeight=height+'px';
+ const desiredLeft=pin.left-box.left+pin.width/2-width/2,left=Math.max(8,Math.min(box.width-width-80,desiredLeft));
  const actualHeight=Math.min(popup.scrollHeight,height),below=pin.bottom-box.top+8,above=pin.top-box.top-actualHeight-8;
  popup.style.left=left+'px';popup.style.top=Math.max(8,Math.min(box.height-actualHeight-8,below+actualHeight<box.height-8?below:above))+'px';
 }
@@ -68,7 +68,7 @@ async function initialize(){
   // The list belongs to the canvas, above the icon overlay and inside map edges.
   $('#park-canvas').append($('#park-choices'));
   loaded=true;render();message(saved.notice||'');
-  $('#park-source').textContent=catalog.notes.join(' ');$('#park-canvas').setAttribute('aria-busy','false');persist();
+  $('#park-source').textContent=catalog.notes.join(' ')+' 표시·출제 제외: '+(catalog.displayPolicy?.omittedParks||[]).map(p=>p.name+' ('+p.reason+')').join(', ');$('#park-canvas').setAttribute('aria-busy','false');persist();
  }catch(error){message(error.message+' 탭을 다시 선택하면 재시도합니다.');$('#park-canvas').setAttribute('aria-busy','false');}
  finally{loading=false;}
 }
