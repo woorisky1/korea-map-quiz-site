@@ -1,4 +1,4 @@
-import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=597abb27a22092fa359a71ba2a9814b2bde19564';
+import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=150d9229e514df02289045fa4288bdedc6de4602';
 
 export const STORAGE_KEY = 'korea-map-quiz:v1';
 export const emptyState = () => ({ version: 1, settings: { ...DEFAULT_SETTINGS }, session: null, history: [], stats: {} });
