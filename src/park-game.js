@@ -1,5 +1,5 @@
-import {ParkMap} from './park-map.js?v=839adaa3a2ff0af3b73e488428c580bfbac13769';
-import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=839adaa3a2ff0af3b73e488428c580bfbac13769';
+import {ParkMap} from './park-map.js?v=b0a2db140eed127ade0ba71ac334691716418093';
+import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=b0a2db140eed127ade0ba71ac334691716418093';
 
 const $=s=>document.querySelector(s),panel=$('#park-panel');
 const asset=p=>{const sha=document.querySelector('meta[name=app-build]')?.content;return p+(sha?'?v='+encodeURIComponent(sha):'');};
@@ -9,8 +9,8 @@ function persist(){try{storage.setItem(PARK_STORAGE_KEY,JSON.stringify(round));}
 function sound(correct,completed=false){
  if(!round.settings.sound)return;
  try{const Audio=window.AudioContext||window.webkitAudioContext;audio ||= new Audio();audio.resume().catch(()=>{});const t=audio.currentTime;
-  for(const [offset,frequency] of completed?[[0,523.25],[.13,659.25],[.26,783.99],[.43,1046.5]]:correct?[[0,523.25],[.09,659.25]]:[[0,349.23]]){
-   const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.setValueAtTime(frequency,t+offset);g.gain.setValueAtTime(0,t+offset);g.gain.linearRampToValueAtTime(.035,t+offset+.02);g.gain.exponentialRampToValueAtTime(.0001,t+offset+.17);o.connect(g);g.connect(audio.destination);o.start(t+offset);o.stop(t+offset+.18);
+  for(const [offset,frequency] of completed?[[0,523.25],[.13,659.25],[.26,783.99],[.43,1046.5]]:correct?[[0,659.25],[.1,783.99],[.2,1046.5]]:[[0,440],[.14,329.63]]){
+   const o=audio.createOscillator(),g=audio.createGain();o.type='triangle';o.frequency.setValueAtTime(frequency,t+offset);g.gain.setValueAtTime(0,t+offset);g.gain.linearRampToValueAtTime(.1,t+offset+.02);g.gain.exponentialRampToValueAtTime(.0001,t+offset+.21);o.connect(g);g.connect(audio.destination);o.start(t+offset);o.stop(t+offset+.23);
   }
  }catch{}
 }
@@ -41,7 +41,7 @@ function pick(park,anchor){
 function render(){
  const score=parkScore(round);
  for(const [key,value] of Object.entries(score))$('#park-'+key).textContent=key==='accuracy'?value+'%':value;
- $('#park-round-note').textContent=(round.review?`오답 복습 ${score.total}문제 · 기존 정답 유지. `:'')+'정답률 = 응답한 문항 중 최근 답안이 정답인 비율. 미응답은 제외합니다.';
+ $('#park-round-note').textContent=(round.review?`오답 복습 ${score.total}문제 · 기존 정답 유지. `:'')+'모든 문제를 맞히면 완료됩니다. 정답률 = 응답한 문항 중 최근 답안이 정답인 비율. 미응답은 제외합니다.';
  $('#park-review').disabled=!round.activeIds.some(id=>round.errorIds.includes(id));$('#park-show-result').disabled=!parkReport(round,catalog).finished;
  const settings=round.settings;
  for(const [key,value] of Object.entries(settings)){const input=$(`#park-settings [name=${key}]`);if(!input)continue;if(input.type==='checkbox')input.checked=value;else input.value=value;}

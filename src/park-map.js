@@ -1,5 +1,5 @@
-import {MapView} from './map-view.js?v=839adaa3a2ff0af3b73e488428c580bfbac13769';
-import {parkIcon} from './park-icons.js?v=839adaa3a2ff0af3b73e488428c580bfbac13769';
+import {MapView} from './map-view.js?v=b0a2db140eed127ade0ba71ac334691716418093';
+import {parkIcon} from './park-icons.js?v=b0a2db140eed127ade0ba71ac334691716418093';
 
 export class ParkMap {
  constructor(canvas,markup,catalog,onPick,onClose) {
@@ -48,7 +48,7 @@ export class ParkMap {
    node.classList.toggle('correct',correct);node.classList.toggle('wrong',a?.status==='wrong');node.classList.toggle('inactive',!active);
    node.disabled=correct||!active;node.setAttribute('aria-label',round.settings.mode==='region'?park.name+(correct?' · 정답 완료':' 선택'):correct?park.name+' · 정답 완료':`${park.kind==='sea'?'해상·해안형':park.kind==='culture'?'역사문화형':'산악형'} 국립공원 선택`);
    label.textContent=round.settings.mode==='region'||correct?park.shortName:'';
-   label.hidden=!label.textContent;
+   if(a?.status==='wrong')node.setAttribute('aria-label',node.getAttribute('aria-label')+' · 오답, 다시 선택하세요');label.hidden=!label.textContent;
   }
   this.schedule();
  }

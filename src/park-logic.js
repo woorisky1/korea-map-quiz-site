@@ -44,7 +44,7 @@ export function validateParkRound(value,catalog) {
   const p=catalog.parks.find(p=>p.id===id);if(!p||!a||typeof a.firstCorrect!=='boolean'||!options.has(a.firstKey)||a.firstCorrect!==(a.firstKey===answerKey(p,settings))||(a.firstCorrect&&(a.mistakes!==0||a.attempts!==1))||(!a.firstCorrect&&a.mistakes<1)||(a.mistakes>0&&!value.errorIds.includes(id))||!['correct','wrong'].includes(a.status)||!options.has(a.key)||!Number.isInteger(a.attempts)||a.attempts<1||!Number.isInteger(a.mistakes)||a.mistakes<0||a.attempts!==a.mistakes+Number(a.status==='correct')||(a.status==='correct')!==(a.key===answerKey(p,settings)))return null;
  }
  if(value.completionShown&&value.activeIds.some(id=>!value.answers[id]))return null;
- return {...value,settings};
+ return {...value,settings,completionShown:value.completionShown&&value.activeIds.every(id=>value.answers[id]?.status==='correct')};
 }
 export function loadParkRound(storage,catalog) {
  try {const raw=storage.getItem(PARK_STORAGE_KEY);if(!raw)return {round:newParkRound(catalog),notice:''};const round=validateParkRound(JSON.parse(raw),catalog);return {round:round||newParkRound(catalog),notice:round?'이전 국립공원 학습을 복구했습니다.':'국립공원 진행 형식이 달라 새 회차를 시작합니다. 기존 학습 지도 기록은 유지됩니다.'};}
@@ -54,5 +54,5 @@ export function loadParkRound(storage,catalog) {
 export function parkReport(round,catalog){
  const options=new Map(parkOptions(catalog,round.settings).map(o=>[o.key,o.label]));
  const rows=round.activeIds.map(id=>{const p=catalog.parks.find(p=>p.id===id),a=round.answers[id];return {id,name:p.name,firstAnswer:a?options.get(a.firstKey):'미응답',answer:a?options.get(a.key):'미응답',correctAnswer:answerLabel(p,round.settings,catalog),firstCorrect:a?.firstCorrect===true,correct:a?.status==='correct',mistakes:a?.mistakes||0};});
- const score=parkScore(round);return {...score,rows,finished:score.unanswered===0,firstAccuracy:Math.round(rows.filter(r=>r.firstCorrect).length/rows.length*100),mistakes:rows.reduce((n,r)=>n+r.mistakes,0),errorCount:round.activeIds.filter(id=>round.errorIds.includes(id)).length};
+ const score=parkScore(round);return {...score,rows,finished:score.correct===score.total,firstAccuracy:Math.round(rows.filter(r=>r.firstCorrect).length/rows.length*100),mistakes:rows.reduce((n,r)=>n+r.mistakes,0),errorCount:round.activeIds.filter(id=>round.errorIds.includes(id)).length};
 }
