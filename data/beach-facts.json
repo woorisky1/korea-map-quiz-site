@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-12",
+  "scope": "관통사 학습 우선추천 동해안12곳, 공식시험필수·현행전체목록 아님",
+  "records": [
+    {
+      "id": "east-beach-01",
+      "name": "송지호해수욕장",
+      "alias": "송지호해변",
+      "provinceId": "32",
+      "city": "고성군",
+      "locality": "죽왕면",
+      "section": "north",
+      "lonLat": [
+        128.5279,
+        38.330714
+      ],
+      "source": "https://www.gwgs.go.kr/tour",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    },
+    {
+      "id": "east-beach-02",
+      "name": "속초해수욕장",
+      "alias": "속초해변",
+      "provinceId": "32",
+      "city": "속초시",
+      "locality": "조양동",
+      "section": "north",
+      "lonLat": [
+        128.602025,
+        38.190571
+      ],
+      "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=50ec7a5a-7114-4c41-8887-1bae67cb2eca",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    },
+    {
+      "id": "east-beach-03",
+      "name": "낙산해수욕장",
+      "alias": "낙산해수욕장",
+      "provinceId": "32",
+      "city": "양양군",
+      "locality": "강현면·양양읍",
+      "section": "north",
+      "lonLat": [
+        128.63572448849814,
+        38.11589349484475
+      ],
+      "source": "https://tour.yangyang.go.kr/pub/vs_naksan.do",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2017",
+      "pointKind": "원본 WKT 대표점(X/Y 열 순서 오류는 WKT로 대조)"
+    },
+    {
+      "id": "east-beach-04",
+      "name": "하조대해수욕장",
+      "alias": "하조대해수욕장",
+      "provinceId": "32",
+      "city": "양양군",
+      "locality": "현북면",
+      "section": "north",
+      "lonLat": [
+        128.72530852186236,
+        38.02316052900896
+      ],
+      "source": "https://tour.yangyang.go.kr/pub/vs_naksan.do",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2017",
+      "pointKind": "원본 WKT 대표점(X/Y 열 순서 오류는 WKT로 대조)"
+    },
+    {
+      "id": "east-beach-05",
+      "name": "주문진해수욕장",
+      "alias": "주문진해변",
+      "provinceId": "32",
+      "city": "강릉시",
+      "locality": "주문진읍",
+      "section": "central",
+      "lonLat": [
+        128.818839,
+        37.911274
+      ],
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110970",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    },
+    {
+      "id": "east-beach-06",
+      "name": "경포해수욕장",
+      "alias": "경포대해변",
+      "provinceId": "32",
+      "city": "강릉시",
+      "locality": "강문동·안현동",
+      "section": "central",
+      "lonLat": [
+        128.907831,
+        37.805486
+      ],
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111055",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    },
+    {
+      "id": "east-beach-07",
+      "name": "망상해수욕장",
+      "alias": "망상해변",
+      "provinceId": "32",
+      "city": "동해시",
+      "locality": "망상동",
+      "section": "central",
+      "lonLat": [
+        129.090441,
+        37.593511
+      ],
+      "source": "https://dh.go.kr/tour/index.do?menuCode=07_01_03_01",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    },
+    {
+      "id": "east-beach-08",
+      "name": "추암해수욕장",
+      "alias": "추암해변",
+      "provinceId": "32",
+      "city": "동해시",
+      "locality": "추암동",
+      "section": "central",
+      "lonLat": [
+        129.159249,
+        37.477228
+      ],
+      "source": "https://dh.go.kr/tour/index.do?menuCode=07_01_03_01",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    },
+    {
+      "id": "east-beach-09",
+      "name": "맹방해수욕장",
+      "alias": "맹방해변",
+      "provinceId": "32",
+      "city": "삼척시",
+      "locality": "근덕면",
+      "section": "central",
+      "lonLat": [
+        129.232302,
+        37.39028
+      ],
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=199503",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    },
+    {
+      "id": "east-beach-10",
+      "name": "고래불해수욕장",
+      "alias": null,
+      "provinceId": "37",
+      "city": "영덕군",
+      "locality": "병곡면",
+      "section": "south",
+      "lonLat": [
+        129.4109022,
+        36.5994137
+      ],
+      "source": "https://ydstay.kr/stay/detail?category=T&category2=%EC%98%81%EB%8D%95&id=2",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://ydstay.kr/stay/detail?category=T&category2=%EC%98%81%EB%8D%95&id=2",
+      "pointDate": "2026-12-12",
+      "pointKind": "영덕 공식 관광 안내 지도점(바다온 지도점과 약115m 이내 대조)"
+    },
+    {
+      "id": "east-beach-11",
+      "name": "월포해수욕장",
+      "alias": "월포해수욕장",
+      "provinceId": "37",
+      "city": "포항시",
+      "locality": "북구 청하면",
+      "section": "south",
+      "lonLat": [
+        129.371235,
+        36.201746
+      ],
+      "source": "https://www1.pohang.go.kr/dept/contents.do?mid=0305010100",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    },
+    {
+      "id": "east-beach-12",
+      "name": "진하해수욕장",
+      "alias": "진하해수욕장",
+      "provinceId": "26",
+      "city": "울주군",
+      "locality": "서생면",
+      "section": "south",
+      "lonLat": [
+        129.345046,
+        35.381645
+      ],
+      "source": "https://www.ulsan.go.kr/tour/korean/unit/attrctn/view.ulsan?mId=001001000000000000&unqId=16",
+      "checkedAt": "2026-12-12",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 조사 대표점"
+    }
+  ]
+}

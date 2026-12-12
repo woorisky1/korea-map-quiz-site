@@ -1,0 +1,14 @@
+import {normalizeParkSettings,newParkRound,validateParkRound} from './park-logic.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70';
+export const BEACH_STORAGE_KEY='korea-map-quiz:beaches:v1';
+export const BEACH_SECTIONS={all:'동해안 전체',north:'북부 · 고성~양양',central:'중부 · 강릉~삼척',south:'남부 · 영덕~울주'};
+export function beachSettings(input={}){return {...normalizeParkSettings(input),mode:input.mode==='region'?'region':'park',scope:'point',level:'county',area:Object.hasOwn(BEACH_SECTIONS,input.area)?input.area:'all',count:['5','10','all'].includes(String(input.count))?String(input.count):'10',names:input.names!==false,seats:false};}
+export function beachCatalog(full,settings){const parks=full.parks.filter(p=>settings.area==='all'||p.section===settings.area),ids=new Set(parks.map(p=>p.representativeRegionId));return {...full,parks,labels:full.labels.filter(p=>ids.has(p.id))};}
+export function spreadQuestions(parks,count,random=Math.random){
+ const remaining=[...parks];for(let i=remaining.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[remaining[i],remaining[j]]=[remaining[j],remaining[i]];}
+ const chosen=remaining.length?[remaining.pop()]:[];while(chosen.length<Math.min(count,parks.length)){let best=0,d=-1;remaining.forEach((p,i)=>{const min=Math.min(...chosen.map(q=>(p.svg[0]-q.svg[0])**2+(p.svg[1]-q.svg[1])**2));if(min>d){best=i;d=min;}});chosen.push(remaining.splice(best,1)[0]);}return chosen.map(p=>p.id);
+}
+export function newBeachRound(full,input={},random=Math.random){const settings=beachSettings(input),catalog=beachCatalog(full,settings),round=newParkRound(catalog,settings);round.activeIds=spreadQuestions(catalog.parks,settings.count==='all'?catalog.parks.length:Number(settings.count),random);return round;}
+export function restoreBeachRound(value,full){if(!value?.settings)return null;const settings=beachSettings(value.settings),catalog=beachCatalog(full,settings);const round=validateParkRound({...value,settings},catalog);return round?{...round,settings}:null;}
+// Screen-space connected groups: hit areas never overlap; geographic coordinates are unchanged.
+export function beachClusters(points,gap=48){const pending=[...points],groups=[];while(pending.length){const group=[pending.shift()];for(let i=0;i<group.length;i++)for(let j=pending.length-1;j>=0;j--)if(Math.hypot(group[i].x-pending[j].x,group[i].y-pending[j].y)<gap)group.push(pending.splice(j,1)[0]);groups.push(group);}return groups;}
+export function beachIcon(){return '<svg viewBox="0 0 36 36" aria-hidden="true" focusable="false"><circle class="park-icon-bg" cx="18" cy="18" r="17"/><circle cx="25" cy="11" r="4" style="fill:#FFC857;stroke:none"/><path d="M5 24c5 0 7-12 14-11 5 1 5 7 1 9 5-1 9 1 11 4v4H5Z" style="fill:#00A8E8;stroke:none"/><path d="M11 24c2-6 5-10 9-8-4-1-5 4-2 6-3-1-4 1-7 2Z" style="fill:white;stroke:none"/><path d="M5 29c4-3 7 2 11 0s8 2 15-1" style="fill:none;stroke:#0066CC;stroke-width:2;stroke-linecap:round"/></svg>';}

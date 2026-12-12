@@ -7,10 +7,11 @@
   <meta name="description" content="관광통역안내사를 위한 시·도별 지명과 관광자원 지도 학습 게임">
   <link rel="icon" href="data:,">
   <title>지도 게임 · Korea Map Quiz</title>
-  <link rel="stylesheet" href="style.css?v=b0a2db140eed127ade0ba71ac334691716418093">
-  <script type="module" src="src/app.js?v=b0a2db140eed127ade0ba71ac334691716418093"></script>
-  <script type="module" src="src/park-game.js?v=b0a2db140eed127ade0ba71ac334691716418093"></script>
-<meta name="app-build" content="b0a2db140eed127ade0ba71ac334691716418093">
+  <link rel="stylesheet" href="style.css?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70">
+  <script type="module" src="src/app.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70"></script>
+  <script type="module" src="src/park-game.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70"></script>
+  <script type="module" src="src/beach-game.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70"></script>
+<meta name="app-build" content="f7a775956cced2cab77dc88b9de53ebd9fd64b70">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
@@ -18,7 +19,7 @@
     <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">지도</span><span>지도 게임<small>KOREA MAP QUIZ</small></span></a>
     <nav id="study-nav" aria-label="학습 메뉴"><button id="open-history" class="quiet">학습 기록</button><button id="open-help" class="quiet">사용 방법</button></nav>
   </header>
-  <nav class="game-tabs" role="tablist" aria-label="지도와 관광자원 게임"><button id="tab-study" role="tab" aria-selected="true" aria-controls="study-app">학습 지도</button><button id="tab-park" role="tab" aria-selected="false" aria-controls="park-panel" tabindex="-1">국립공원 게임</button></nav>
+  <nav class="game-tabs" role="tablist" aria-label="지도와 관광자원 게임"><button id="tab-study" role="tab" aria-selected="true" aria-controls="study-app">학습 지도</button><button id="tab-park" role="tab" aria-selected="false" aria-controls="park-panel" tabindex="-1">국립공원 게임</button><button id="tab-beach" role="tab" aria-selected="false" aria-controls="beach-panel" tabindex="-1">해수욕장 게임</button></nav>
   <main id="main"><div id="study-app" role="tabpanel" aria-labelledby="tab-study">
     <div id="notice" class="notice" role="status" hidden></div>
     <section id="setup-section" class="setup-section">
@@ -94,8 +95,15 @@
       <p class="muted small">겹치는 아이콘은 간격을 벌려 표시하며 가는 연결선 끝이 원래 표시점입니다. 확대하면 더 자세히 선택할 수 있습니다.</p>
       <details class="park-sources"><summary>지도·소속 자료와 기준일</summary><p id="park-source" class="small muted"></p><p class="small"><a href="sources.html">전체 출처</a> · <a href="data/park-facts.json">공원별 공식 소개·표시점 출처</a> · <a href="data/park-game.json">소속 행정구역·확인 기준</a></p></details>
     </section>
+<section id="beach-panel" role="tabpanel" aria-labelledby="tab-beach" hidden>
+<div class="park-heading"><h1>동해안 해수욕장 게임</h1><span class="park-badge">우선 학습 12곳</span></div>
+<form id="beach-settings" class="park-settings"><div class="park-mode-row"><label>해안 구간<select name="beach-area"><option value="all">동해안 전체</option><option value="north">북부 · 고성~양양</option><option value="central">중부 · 강릉~삼척</option><option value="south">남부 · 영덕~울주</option></select></label><label>문제 수<select name="beach-count"><option value="5">5개</option><option value="10" selected>10개</option><option value="all">전체</option></select></label><label>학습 모드<select name="beach-mode"><option value="park">해수욕장 이름 맞추기</option><option value="region">소재 시·군 맞추기</option></select></label></div><div class="park-toggles"><label><input type="checkbox" name="beach-sound" checked>효과음</label><label><input type="checkbox" name="beach-names" checked>주변 시·군명</label></div></form>
+<p id="beach-note" class="small muted">동해안 학습 자료를 준비합니다.</p><div class="park-scoreboard"><span>전체 <strong id="beach-total">0</strong></span><span>정답 <strong id="beach-correct">0</strong></span><span>오답 <strong id="beach-wrong">0</strong></span><span>미응답 <strong id="beach-unanswered">0</strong></span><span>정답률 <strong id="beach-accuracy">0%</strong></span><div class="park-round-actions"><button id="beach-new">같은 설정으로 다시하기</button><button id="beach-review" disabled>틀렸던 문제 다시 풀기</button><button id="beach-result" disabled>결과 보기</button></div></div>
+<p id="beach-feedback" class="park-feedback" role="status" tabindex="-1"></p><div class="park-map-card"><div class="park-map-tools"><span>숫자 묶음은 눌러 확대 · 파도 아이콘은 눌러 답 선택</span></div><div id="beach-canvas" class="park-canvas beach-canvas" aria-label="동해안 해수욕장 학습 지도" aria-busy="true" tabindex="-1"><div class="park-side-tools" role="group" aria-label="해수욕장 지도 조작"><button id="beach-in" aria-label="해수욕장 지도 확대">+</button><button id="beach-out" aria-label="해수욕장 지도 축소">−</button><button id="beach-fit">전체지도</button></div><div id="beach-choices" class="park-choices" role="listbox" hidden></div></div><div class="park-legend"><span><i class="unanswered"></i>미응답</span><span><i class="correct"></i>정답 ✓</span><span><i class="wrong"></i>오답 !</span><span>숫자 원 = 가까운 지점 묶음</span></div></div>
+<p class="muted small">개별 아이콘은 실제 대표 좌표에 고정됩니다. 가까운 지점은 묶어 표시하며 확대하면 나뉩니다. 최대 확대에서도 겹치면 지점 목록으로 선택합니다.</p><details class="park-sources"><summary>자료 출처·학습 범위</summary><p id="beach-source" class="small muted"></p><p><a href="data/beach-facts.json">해수욕장별 소재지·좌표 출처</a> · <a href="sources.html">전체 출처</a></p></details></section>
   </main>
 
+  <dialog id="beach-result-dialog" aria-labelledby="beach-result-title"><h2 id="beach-result-title">해수욕장 학습을 마쳤습니다</h2><p id="beach-summary"></p><div class="park-result-actions"><button id="beach-report-toggle">결과 리포트</button><button id="beach-result-new">같은 설정으로 다시하기</button><button id="beach-result-review">틀린 것만 다시하기</button><button id="beach-result-settings">처음 설정으로</button><button id="beach-close">지도 보기</button></div><section id="beach-report" hidden><h3>문항별 결과</h3><div class="park-report-scroll"><table><thead><tr><th>해수욕장</th><th>소재지</th><th>첫 답안</th><th>마지막 답안</th><th>정답</th><th>오답 횟수</th></tr></thead><tbody id="beach-report-rows"></tbody></table></div></section></dialog>
   <dialog id="park-result-dialog" aria-labelledby="park-result-title"><h2 id="park-result-title">국립공원 학습을 마쳤습니다</h2><p id="park-result-summary"></p><div class="park-result-actions"><button id="park-result-report">결과 리포트</button><button id="park-result-new">같은 설정으로 다시하기</button><button id="park-result-retry">틀린 것만 다시하기</button><button id="park-result-settings">처음 설정으로</button><button id="park-result-close">지도 보기</button></div><section id="park-report" hidden><h3>문항별 결과</h3><p class="small">첫 시도와 마지막 답안을 구분합니다. 오답 횟수는 선택한 횟수입니다.</p><div class="park-report-scroll"><table><thead><tr><th>공원</th><th>첫 답안</th><th>마지막 답안</th><th>정답</th><th>오답 횟수</th></tr></thead><tbody id="park-report-rows"></tbody></table></div></section></dialog>
   <dialog id="result-dialog" aria-labelledby="modal-title"><h2 id="modal-title">학습을 마쳤습니다</h2><p id="modal-summary"></p><div class="modal-actions"><button id="modal-retry" class="primary">틀린 문제 다시 풀기</button><button id="modal-new">이 설정으로 다시 풀기</button><button id="modal-settings">설정으로 돌아가기</button></div></dialog>
   <dialog id="history-dialog"><div class="dialog-heading"><h2>나의 학습 기록</h2><button data-close="history-dialog">닫기</button></div><div id="history-content"></div><button id="export-records">기록 JSON 백업</button></dialog>

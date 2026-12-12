@@ -20,3 +20,5 @@ https://www.knps.or.kr/front/portal/stats/statsDtl.do?menuNo=8000627&refId=REFM0
 https://www.data.go.kr/data/15087584/fileData.do
 금정산 공식2026소개 추가, 한라산제외23공원/88소속연결. 대표점은기존공단경관·팔공산기상청예보·금정산공단지질명소. 청사166곳 공식주소/안내좌표.
 지점별출처 data/park-facts.json, data/park-seats.json, data/park-game.json 및 sources.html 참조. 아이콘은프로젝트자체SVG, 원본사진·지도이미지·소개설명문복제없음.
+
+동해안 해수욕장 게임12곳: 해양수산부2014/2017 WKT대표점 및영덕군 공식관광지도. 명칭·소재지2026-12-12 공식자료대조. 공식시험필수·현행운영전체목록이 아님. 지점별링크·확인일 data/beach-facts.json. 아이콘은자체SVG.

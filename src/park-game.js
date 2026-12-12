@@ -1,19 +1,14 @@
-import {ParkMap} from './park-map.js?v=b0a2db140eed127ade0ba71ac334691716418093';
-import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=b0a2db140eed127ade0ba71ac334691716418093';
+import {activateGame} from './game-tabs.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70';
+import {playQuizSound} from './quiz-audio.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70';
+import {ParkMap} from './park-map.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70';
+import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70';
 
 const $=s=>document.querySelector(s),panel=$('#park-panel');
 const asset=p=>{const sha=document.querySelector('meta[name=app-build]')?.content;return p+(sha?'?v='+encodeURIComponent(sha):'');};
-let catalog,round,map,storage,loaded=false,loading=false,popupPark=null,popupAnchor=null,audio,savingFailed=false;
+let catalog,round,map,storage,loaded=false,loading=false,popupPark=null,popupAnchor=null,savingFailed=false;
 function message(text){$('#park-feedback').textContent=text;}
 function persist(){try{storage.setItem(PARK_STORAGE_KEY,JSON.stringify(round));}catch{savingFailed=true;message('이 브라우저에서는 국립공원 기록을 저장할 수 없습니다. 현재 화면에서 학습은 계속할 수 있습니다.');}}
-function sound(correct,completed=false){
- if(!round.settings.sound)return;
- try{const Audio=window.AudioContext||window.webkitAudioContext;audio ||= new Audio();audio.resume().catch(()=>{});const t=audio.currentTime;
-  for(const [offset,frequency] of completed?[[0,523.25],[.13,659.25],[.26,783.99],[.43,1046.5]]:correct?[[0,659.25],[.1,783.99],[.2,1046.5]]:[[0,440],[.14,329.63]]){
-   const o=audio.createOscillator(),g=audio.createGain();o.type='triangle';o.frequency.setValueAtTime(frequency,t+offset);g.gain.setValueAtTime(0,t+offset);g.gain.linearRampToValueAtTime(.1,t+offset+.02);g.gain.exponentialRampToValueAtTime(.0001,t+offset+.21);o.connect(g);g.connect(audio.destination);o.start(t+offset);o.stop(t+offset+.23);
-  }
- }catch{}
-}
+function sound(correct,completed=false){playQuizSound(round.settings.sound,correct,completed);}
 function closePopup(restoreFocus=false){const anchor=popupAnchor;$('#park-choices').hidden=true;$('#park-choices').replaceChildren();popupPark=null;popupAnchor=null;for(const p of map?.pins.values()||[])p.node.setAttribute('aria-expanded','false');if(restoreFocus)anchor?.focus({preventScroll:true});}
 function positionPopup(){
  if(!popupAnchor||$('#park-choices').hidden)return;
@@ -72,14 +67,7 @@ async function initialize(){
  }catch(error){message(error.message+' 탭을 다시 선택하면 재시도합니다.');$('#park-canvas').setAttribute('aria-busy','false');}
  finally{loading=false;}
 }
-function tab(which){
- const isPark=which==='park';$('#study-app').hidden=isPark;panel.hidden=!isPark;$('#study-nav').hidden=isPark;document.body.classList.toggle('park-active',isPark);
- for(const [id,active] of [['tab-study',!isPark],['tab-park',isPark]]){$('#'+id).setAttribute('aria-selected',String(active));$('#'+id).tabIndex=active?0:-1;}
- if(isPark){initialize();map?.schedule();}else closePopup();
- history.replaceState(null,'',isPark?'#parks':location.pathname+location.search);
-}
-$('#tab-study').addEventListener('click',()=>tab('study'));$('#tab-park').addEventListener('click',()=>tab('park'));
-for(const id of ['tab-study','tab-park'])$('#'+id).addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();const target=e.key==='Home'?'tab-study':e.key==='End'?'tab-park':id==='tab-study'?'tab-park':'tab-study';$('#'+target).click();$('#'+target).focus();}});
+document.addEventListener('game-tab-change',e=>{if(e.detail==='park'){initialize();map?.schedule();}else{closePopup();$('#park-result-dialog').close();}});
 $('#park-settings').addEventListener('change',e=>{
  if(!loaded)return;const input=e.target,key=input.name,value=input.type==='checkbox'?input.checked:input.value,settings=normalizeParkSettings({...round.settings,[key]:value});closePopup();$('#park-result-dialog').close();
  round=['mode','level','scope'].includes(key)?newParkRound(catalog,settings):{...round,settings};persist();render();if(['mode','level','scope'].includes(key))message('모드를 변경해 국립공원 진행을 새로 시작했습니다. 기존 학습 지도 기록은 유지됩니다.');
@@ -97,7 +85,7 @@ $('#park-choices').addEventListener('keydown',e=>{
  if(e.key==='Escape'){e.preventDefault();closePopup(true);return;}
  if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();const index=e.key==='Home'?0:e.key==='End'?items.length-1:(i+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items[index]?.focus();}
 });
-if(location.hash==='#parks')tab('park');
+if(location.hash==='#parks')activateGame('park');
 
 function showResult(){
  if(!loaded)return;const report=parkReport(round,catalog);if(!report.finished)return;closePopup();
