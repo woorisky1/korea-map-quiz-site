@@ -7,10 +7,10 @@
   <meta name="description" content="관광통역안내사를 위한 시·도별 지명과 관광자원 지도 학습 게임">
   <link rel="icon" href="data:,">
   <title>지도 게임 · Korea Map Quiz</title>
-  <link rel="stylesheet" href="style.css?v=6873a924aa0643d0b74288d993b1c9d241e04b0d">
-  <script type="module" src="src/app.js?v=6873a924aa0643d0b74288d993b1c9d241e04b0d"></script>
-  <script type="module" src="src/park-game.js?v=6873a924aa0643d0b74288d993b1c9d241e04b0d"></script>
-<meta name="app-build" content="6873a924aa0643d0b74288d993b1c9d241e04b0d">
+  <link rel="stylesheet" href="style.css?v=839adaa3a2ff0af3b73e488428c580bfbac13769">
+  <script type="module" src="src/app.js?v=839adaa3a2ff0af3b73e488428c580bfbac13769"></script>
+  <script type="module" src="src/park-game.js?v=839adaa3a2ff0af3b73e488428c580bfbac13769"></script>
+<meta name="app-build" content="839adaa3a2ff0af3b73e488428c580bfbac13769">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
@@ -82,11 +82,11 @@
     <section id="park-panel" role="tabpanel" aria-labelledby="tab-park" hidden>
       <div class="park-heading"><div><p class="eyebrow">대한민국 관광자원 지리 마스터</p><h1>국립공원 게임</h1></div><span class="park-badge">본토·주요 연안 22개</span></div>
       <form id="park-settings" class="park-settings">
-        <div class="park-mode-row"><label>게임 모드<select name="mode" aria-label="국립공원 게임 모드"><option value="region">지역명 맞추기</option><option value="park">관광자원명 맞추기</option></select></label><label id="park-level-label">지역 단위<select name="level" aria-label="국립공원 지역 단위"><option value="province">도 단위 (시·도)</option><option value="county">시·군 단위 (자치구 포함)</option></select></label></div>
+        <div class="park-mode-row"><label>게임 모드<select name="mode" aria-label="국립공원 게임 모드"><option value="region">지역명 맞추기</option><option value="park">관광자원명 맞추기</option></select></label><label id="park-scope-label">문제 기준<select name="scope" aria-label="국립공원 문제 기준"><option value="point">표시점 위치 (기본)</option><option value="whole">공원 전체 소속 (심화)</option></select></label><label id="park-level-label">지역 단위<select name="level" aria-label="국립공원 지역 단위"><option value="province">도 단위 (시·도)</option><option value="county">시·군 단위 (자치구 포함)</option></select></label></div>
         <label class="park-district-toggle"><input type="checkbox" name="metroDistricts"> 광역도시 구 경계·이름 표시</label><details class="park-display-settings"><summary>지도 표시·효과음</summary><div class="park-toggles"><label><input type="checkbox" name="provinceBorders" checked> 도 경계</label><label><input type="checkbox" name="countyBorders" checked> 시·군 경계</label><label><input id="park-setting-names" type="checkbox" name="names" checked> 행정구역명</label><label><input type="checkbox" name="seats" checked> 소재지</label><label><input type="checkbox" name="sound" checked> 효과음</label></div></details>
       </form>
       <p id="park-name-note" class="muted small"></p>
-      <div class="park-scoreboard" aria-label="국립공원 진행 현황"><span>전체 <strong id="park-total">22</strong></span><span>정답 <strong id="park-correct">0</strong></span><span>오답 <strong id="park-wrong">0</strong></span><span>미응답 <strong id="park-unanswered">22</strong></span><span>정답률 <strong id="park-accuracy">0%</strong></span><div class="park-round-actions"><button id="park-restart">다시 풀기</button><button id="park-review" disabled>오답 다시 풀기</button></div></div>
+      <div class="park-scoreboard" aria-label="국립공원 진행 현황"><span>전체 <strong id="park-total">22</strong></span><span>정답 <strong id="park-correct">0</strong></span><span>오답 <strong id="park-wrong">0</strong></span><span>미응답 <strong id="park-unanswered">22</strong></span><span>정답률 <strong id="park-accuracy">0%</strong></span><div class="park-round-actions"><button id="park-restart">다시 풀기</button><button id="park-review" disabled>틀렸던 문제 다시 풀기</button><button id="park-show-result" disabled>결과 보기</button></div></div>
       <p id="park-round-note" class="muted small"></p><p id="park-feedback" class="park-feedback" role="status" tabindex="-1">국립공원 지도를 준비합니다.</p>
       <div class="park-map-card"><div class="park-map-tools"><span>아이콘 클릭 → 목록 선택 → 즉시 판정</span></div><div id="park-canvas" class="park-canvas" aria-label="국립공원 학습 지도" aria-busy="true"><div class="park-side-tools" role="group" aria-label="국립공원 지도 조작"><button id="park-zoom-in" aria-label="국립공원 지도 확대">+</button><button id="park-zoom-out" aria-label="국립공원 지도 축소">−</button><button id="park-fit">전체지도</button></div><div id="park-choices" class="park-choices" role="listbox" hidden></div></div>
         <div class="park-legend"><span><i class="unanswered"></i>미응답</span><span><i class="correct"></i>정답</span><span><i class="wrong"></i>오답·재도전</span><span class="park-seat-example"></span>시·군청 <span class="park-capital-example"></span>도청·광역 청사</div>
@@ -96,6 +96,7 @@
     </section>
   </main>
 
+  <dialog id="park-result-dialog" aria-labelledby="park-result-title"><h2 id="park-result-title">국립공원 학습을 마쳤습니다</h2><p id="park-result-summary"></p><div class="park-result-actions"><button id="park-result-report">결과 리포트</button><button id="park-result-new">같은 설정으로 다시하기</button><button id="park-result-retry">틀린 것만 다시하기</button><button id="park-result-settings">처음 설정으로</button><button id="park-result-close">지도 보기</button></div><section id="park-report" hidden><h3>문항별 결과</h3><p class="small">첫 시도와 마지막 답안을 구분합니다. 오답 횟수는 선택한 횟수입니다.</p><div class="park-report-scroll"><table><thead><tr><th>공원</th><th>첫 답안</th><th>마지막 답안</th><th>정답</th><th>오답 횟수</th></tr></thead><tbody id="park-report-rows"></tbody></table></div></section></dialog>
   <dialog id="result-dialog" aria-labelledby="modal-title"><h2 id="modal-title">학습을 마쳤습니다</h2><p id="modal-summary"></p><div class="modal-actions"><button id="modal-retry" class="primary">틀린 문제 다시 풀기</button><button id="modal-new">이 설정으로 다시 풀기</button><button id="modal-settings">설정으로 돌아가기</button></div></dialog>
   <dialog id="history-dialog"><div class="dialog-heading"><h2>나의 학습 기록</h2><button data-close="history-dialog">닫기</button></div><div id="history-content"></div><button id="export-records">기록 JSON 백업</button></dialog>
   <dialog id="help-dialog"><div class="dialog-heading"><h2>사용 방법</h2><button data-close="help-dialog">닫기</button></div><ol><li>학습 범위·문제 수를 정하고 시작하세요.</li><li>지도 지역이나 군청 점을 누르고 같은 범위·분야의 최대 15개 선택지에서 고르세요. 정답만 입력되고 오답은 재선택합니다.</li><li>모두 입력하면 제출하세요. 결과에서 오답만 다시 풀면 기존 정답은 유지됩니다.</li></ol><p>모바일은 선택지가 3열로 바뀝니다. 작은 지역은 지도 확대 또는 문제 목록으로 선택하세요.</p><p>난이도는 오답 선택지 구성과 시간제한 사용 시 문제당 시간(초급 60초·중급 45초·고급 30초)을 바꿉니다. 힌트는 내부 라벨점 기준의 대략적인 방향이며 정확한 도심 위치는 아닙니다.</p><p>시간제한 사용 시 제한시간이 지나면 미입력 문항도 오답으로 자동 채점합니다. 문제 수가 범위 내 데이터보다 많으면 전체 지역 수만큼 출제합니다.</p><p>분야별 등록 자료 수는 시·도마다 다릅니다. 관광자원은 국립공원공단 경관자원 원본의 지점 좌표이며 이름에 따른 분류입니다. 모든 관광자원·국립공원·유산의 완전한 목록은 아닙니다.</p></dialog>
