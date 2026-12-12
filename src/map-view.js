@@ -25,6 +25,15 @@ export class MapView {
     container.replaceChildren(this.svg);
     this.view = { x: 0, y: 0, size: 1000 };
     this.session = null;
+    this.minSize = 200;
+    const wheelTarget = container.closest('.park-canvas') || container;
+    this.listen(wheelTarget, 'wheel', event => {
+      if(event.ctrlKey || event.target.closest('.park-choices,.park-side-tools,.beach-help,dialog,select,input,textarea'))return;
+      if(!event.deltaY)return;event.preventDefault();
+      const delta=event.deltaY*(event.deltaMode===1?16:event.deltaMode===2?wheelTarget.clientHeight:1);
+      this.wheelDelta=(this.wheelDelta||0)+delta;this.wheelPoint=[event.clientX,event.clientY];
+      if(this.wheelFrame)return;this.wheelFrame=requestAnimationFrame(()=>{this.wheelFrame=null;const factor=Math.exp(Math.max(-150,Math.min(150,this.wheelDelta))*.0015);this.wheelDelta=0;this.zoomAt(factor,...this.wheelPoint);});
+    }, {passive:false});
     let drag = null, suppressClick = false;
     const select = event => {
       const id = event.target.closest('[data-region-id]')?.dataset.regionId;
@@ -56,10 +65,10 @@ export class MapView {
     this.drawView();
   }
 
-  listen(node, event, listener) {
-    node.addEventListener(event, listener); this.listeners.push(() => node.removeEventListener(event, listener));
+  listen(node, event, listener, options) {
+    node.addEventListener(event, listener, options); this.listeners.push(() => node.removeEventListener(event, listener, options));
   }
-  destroy() { this.listeners.forEach(remove => remove()); this.resizeObserver?.disconnect(); }
+  destroy() { if(this.wheelFrame)cancelAnimationFrame(this.wheelFrame);this.listeners.forEach(remove => remove()); this.resizeObserver?.disconnect(); }
 
   drawView() {
     const view = this.view;
@@ -67,6 +76,7 @@ export class MapView {
     view.y = Math.max(-100, Math.min(1100 - view.size, view.y));
     this.svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.size} ${view.size}`);
     this.resizeDots();
+    this.onViewChange?.();
   }
 
   resizeDots() {
@@ -75,8 +85,13 @@ export class MapView {
     for (const dot of this.svg.querySelectorAll('.seat-dot,.resource-dot')) dot.setAttribute('r', 3 * this.view.size / width);
   }
 
+  zoomAt(factor,clientX,clientY) {
+    const matrix=this.svg.getScreenCTM();if(!matrix)return;const point=new DOMPoint(clientX,clientY).matrixTransform(matrix.inverse()),v=this.view,size=Math.max(this.minSize,Math.min(1000,v.size*factor)),u=(point.x-v.x)/v.size,w=(point.y-v.y)/v.size;
+    v.x=point.x-u*size;v.y=point.y-w*size;v.size=size;this.drawView();
+  }
+
   zoom(factor) {
-    const view = this.view, size = Math.max(200, Math.min(1000, view.size * factor));
+    const view = this.view, size = Math.max(this.minSize, Math.min(1000, view.size * factor));
     view.x += (view.size - size) / 2; view.y += (view.size - size) / 2; view.size = size;
     this.drawView();
   }

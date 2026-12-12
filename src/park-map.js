@@ -1,11 +1,11 @@
-import {MapView} from './map-view.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70';
-import {parkIcon} from './park-icons.js?v=f7a775956cced2cab77dc88b9de53ebd9fd64b70';
+import {MapView} from './map-view.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
+import {parkIcon} from './park-icons.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
 
 export class ParkMap {
  constructor(canvas,markup,catalog,onPick,onClose) {
   this.canvas=canvas;this.catalog=catalog;this.pins=new Map();this.labels=[];this.seats=[];this.onClose=onClose;
   this.host=document.createElement('div');this.host.className='park-map-svg';canvas.append(this.host);
-  this.surface=new MapView(this.host,markup,[],()=>{});this.svg=this.surface.svg;
+  this.surface=new MapView(this.host,markup,[],()=>{});this.svg=this.surface.svg;this.surface.onViewChange=()=>{this.onClose();this.onNavigate?.();this.schedule();};
   this.surface.layer.remove();this.surface.references.remove();
   this.overlay=document.createElement('div');this.overlay.className='park-overlay';canvas.append(this.overlay);
   this.leaders=document.createElementNS('http://www.w3.org/2000/svg','svg');this.leaders.classList.add('park-leaders');this.leaders.setAttribute('aria-hidden','true');this.overlay.append(this.leaders);
