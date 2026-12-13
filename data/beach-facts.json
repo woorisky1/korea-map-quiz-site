@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12",
-  "scope": "관통사 학습 우선추천 동해안12곳, 공식시험필수·현행전체목록 아님",
+  "checkedAt": "2026-12-13",
+  "scope": "학습추천 동해12·서해9·남해권11곳, 공식시험필수·현행운영전체목록 아님. 부산5곳은 학습편의상 남해권 분류.",
   "records": [
     {
       "id": "east-beach-01",
@@ -19,7 +19,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
     },
     {
       "id": "east-beach-02",
@@ -37,7 +38,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
     },
     {
       "id": "east-beach-03",
@@ -55,7 +57,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2017",
-      "pointKind": "원본 WKT 대표점(X/Y 열 순서 오류는 WKT로 대조)"
+      "pointKind": "원본 WKT 대표점(X/Y 열 순서 오류는 WKT로 대조)",
+      "sea": "east"
     },
     {
       "id": "east-beach-04",
@@ -73,7 +76,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2017",
-      "pointKind": "원본 WKT 대표점(X/Y 열 순서 오류는 WKT로 대조)"
+      "pointKind": "원본 WKT 대표점(X/Y 열 순서 오류는 WKT로 대조)",
+      "sea": "east"
     },
     {
       "id": "east-beach-05",
@@ -91,7 +95,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
     },
     {
       "id": "east-beach-06",
@@ -109,7 +114,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
     },
     {
       "id": "east-beach-07",
@@ -127,7 +133,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
     },
     {
       "id": "east-beach-08",
@@ -145,7 +152,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
     },
     {
       "id": "east-beach-09",
@@ -163,7 +171,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
     },
     {
       "id": "east-beach-10",
@@ -181,7 +190,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://ydstay.kr/stay/detail?category=T&category2=%EC%98%81%EB%8D%95&id=2",
       "pointDate": "2026-12-12",
-      "pointKind": "영덕 공식 관광 안내 지도점(바다온 지도점과 약115m 이내 대조)"
+      "pointKind": "영덕 공식 관광 안내 지도점(바다온 지도점과 약115m 이내 대조)",
+      "sea": "east"
     },
     {
       "id": "east-beach-11",
@@ -199,7 +209,8 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
     },
     {
       "id": "east-beach-12",
@@ -217,7 +228,388 @@
       "checkedAt": "2026-12-12",
       "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
       "pointDate": "2014",
-      "pointKind": "해양수산부 조사 대표점"
+      "pointKind": "해양수산부 조사 대표점",
+      "sea": "east"
+    },
+    {
+      "id": "west-beach-01",
+      "name": "을왕리해수욕장",
+      "alias": "을왕리해수욕장",
+      "provinceId": "23",
+      "city": "영종구",
+      "locality": "을왕동",
+      "section": "north",
+      "sea": "west",
+      "lonLat": [
+        126.37250560003856,
+        37.44773333099743
+      ],
+      "source": "https://www.yeongjong.go.kr/tour/regional_tour/yongyoo/view.do?trspt_sn=119",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "west-beach-02",
+      "name": "동막해변",
+      "alias": "동막해수욕장",
+      "provinceId": "23",
+      "city": "강화군",
+      "locality": "화도면",
+      "section": "north",
+      "sea": "west",
+      "lonLat": [
+        126.45928459971115,
+        37.59209663115285
+      ],
+      "source": "https://www.ganghwa.go.kr/open_content/tour/tour/tourInfoDetail.do?tour_seq=111&tourdiv=beach_park",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "west-beach-03",
+      "name": "만리포해수욕장",
+      "alias": "만리포해수욕장",
+      "provinceId": "34",
+      "city": "태안군",
+      "locality": "소원면",
+      "section": "central",
+      "sea": "west",
+      "lonLat": [
+        126.14042690004379,
+        36.784748980791285
+      ],
+      "source": "https://www.taean.go.kr/prog/tursmCn/tour/sub02_01/view.do?cntno=26",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "west-beach-04",
+      "name": "꽃지해수욕장",
+      "alias": "꽃지해수욕장",
+      "provinceId": "34",
+      "city": "태안군",
+      "locality": "안면읍",
+      "section": "central",
+      "sea": "west",
+      "lonLat": [
+        126.33601699971686,
+        36.49720188095467
+      ],
+      "source": "https://www.taean.go.kr/prog/tursmCn/tour/sub02_01/view.do?cntno=33",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "west-beach-05",
+      "name": "대천해수욕장",
+      "alias": "대천해수욕장",
+      "provinceId": "34",
+      "city": "보령시",
+      "locality": "신흑동",
+      "section": "central",
+      "sea": "west",
+      "lonLat": [
+        126.5135262001945,
+        36.310228310898005
+      ],
+      "source": "https://eminwon.brcn.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&countYn=Y&data_open_yn=1&initValue=Y&jndinm=OfrBcAdvNewsEJB&method=selectOfrNews&methodnm=selectOfrNewsMgt&news_epct_no=15921&subCheck=N",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "west-beach-06",
+      "name": "무창포해수욕장",
+      "alias": "무창포해수욕장",
+      "provinceId": "34",
+      "city": "보령시",
+      "locality": "웅천읍",
+      "section": "central",
+      "sea": "west",
+      "lonLat": [
+        126.53880452020717,
+        36.24768908105993
+      ],
+      "source": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=594801",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2017",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "west-beach-07",
+      "name": "변산해수욕장",
+      "alias": "변산해수욕장",
+      "provinceId": "35",
+      "city": "부안군",
+      "locality": "변산면",
+      "section": "south",
+      "sea": "west",
+      "lonLat": [
+        126.53096289953479,
+        35.68086443110787
+      ],
+      "source": "https://www.buan.go.kr/tour/index.buan?menuCd=DOM_000000209002001000",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "west-beach-08",
+      "name": "격포해수욕장",
+      "alias": "격포해수욕장",
+      "provinceId": "35",
+      "city": "부안군",
+      "locality": "변산면",
+      "section": "south",
+      "sea": "west",
+      "lonLat": [
+        126.4695493997594,
+        35.63003006133407
+      ],
+      "source": "https://www.buan.go.kr/tour/board/view.buan?boardId=BBS_0000241&dataSid=245902&menuCd=DOM_000000210001008000",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "west-beach-09",
+      "name": "선유도해수욕장",
+      "alias": "선유도해수욕장",
+      "provinceId": "35",
+      "city": "군산시",
+      "locality": "옥도면",
+      "section": "south",
+      "sea": "west",
+      "lonLat": [
+        126.41284869963441,
+        35.82310528088689
+      ],
+      "source": "https://www.gunsan.go.kr/tour/m2353",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-10",
+      "name": "해운대해수욕장",
+      "alias": "해운대해수욕장",
+      "provinceId": "21",
+      "city": "해운대구",
+      "locality": "우동·중동",
+      "section": "north",
+      "sea": "south",
+      "lonLat": [
+        129.1599436996939,
+        35.158572090506915
+      ],
+      "source": "https://www.data.go.kr/data/15043252/fileData.do",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-11",
+      "name": "광안리해수욕장",
+      "alias": "광안리해수욕장",
+      "provinceId": "21",
+      "city": "수영구",
+      "locality": "광안동",
+      "section": "north",
+      "sea": "south",
+      "lonLat": [
+        129.11852150021684,
+        35.15377436085993
+      ],
+      "source": "https://www.busan.go.kr/kids/user/article/view.busan?articleIdx=789",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-12",
+      "name": "송정해수욕장(부산)",
+      "alias": null,
+      "provinceId": "21",
+      "city": "해운대구",
+      "locality": "송정동",
+      "section": "north",
+      "sea": "south",
+      "lonLat": [
+        129.199722,
+        35.178728
+      ],
+      "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=44f4a823-e846-40e9-830a-23cc98d5272f",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://access.visitkorea.or.kr/ms/detail.do?cotId=44f4a823-e846-40e9-830a-23cc98d5272f",
+      "pointDate": "2026-12-13",
+      "pointKind": "한국관광공사 공식 길찾기 지도점"
+    },
+    {
+      "id": "south-beach-13",
+      "name": "송도해수욕장(부산)",
+      "alias": "송도해수욕장",
+      "provinceId": "21",
+      "city": "서구",
+      "locality": "암남동",
+      "section": "north",
+      "sea": "south",
+      "lonLat": [
+        129.016945199715,
+        35.07593117083387
+      ],
+      "source": "https://www.data.go.kr/data/15021141/standard.do",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-14",
+      "name": "다대포해수욕장",
+      "alias": "다대포해수욕장",
+      "provinceId": "21",
+      "city": "사하구",
+      "locality": "다대동",
+      "section": "north",
+      "sea": "south",
+      "lonLat": [
+        128.96553729985683,
+        35.046873990682045
+      ],
+      "source": "https://www.data.go.kr/data/15043252/fileData.do",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-15",
+      "name": "상주은모래비치",
+      "alias": "상주은모래해수욕장",
+      "provinceId": "38",
+      "city": "남해군",
+      "locality": "상주면",
+      "section": "central",
+      "sea": "south",
+      "lonLat": [
+        127.9880889001756,
+        34.72078333055872
+      ],
+      "source": "https://council.namhae.go.kr/UPLOAD_FILE/council_sosikji2/9_2_compressed.pdf",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-16",
+      "name": "송정솔바람해변",
+      "alias": "송정솔바람해수욕장",
+      "provinceId": "38",
+      "city": "남해군",
+      "locality": "미조면",
+      "section": "central",
+      "sea": "south",
+      "lonLat": [
+        128.02389489970093,
+        34.72224645122306
+      ],
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=87544160-3e3f-44dd-8432-bbc33f0048de",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-17",
+      "name": "학동흑진주몽돌해변",
+      "alias": "학동흑진주몽돌해변",
+      "provinceId": "38",
+      "city": "거제시",
+      "locality": "동부면",
+      "section": "central",
+      "sea": "south",
+      "lonLat": [
+        128.64151939990307,
+        34.77476883110503
+      ],
+      "source": "https://tour.geoje.go.kr/index.geoje?menuCd=DOM_000008502003011004",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-18",
+      "name": "신지명사십리해수욕장",
+      "alias": "명사십리해수욕장",
+      "provinceId": "12",
+      "city": "완도군",
+      "locality": "신지면",
+      "section": "south",
+      "sea": "south",
+      "lonLat": [
+        126.80901389982743,
+        34.32739444103824
+      ],
+      "source": "https://www.wando.go.kr/tour/sub.cs?m=24",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-19",
+      "name": "율포솔밭해수욕장",
+      "alias": "율포솔밭해수욕장",
+      "provinceId": "12",
+      "city": "보성군",
+      "locality": "회천면",
+      "section": "south",
+      "sea": "south",
+      "lonLat": [
+        127.08959439964248,
+        34.67009167131863
+      ],
+      "source": "https://www.boseong.go.kr/tour/tourist/beach?idx=54&mode=view",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://www.data.go.kr/data/15149390/fileData.do",
+      "pointDate": "2014",
+      "pointKind": "해양수산부 원본 WKT 대표점"
+    },
+    {
+      "id": "south-beach-20",
+      "name": "만성리검은모래해변",
+      "alias": null,
+      "provinceId": "12",
+      "city": "여수시",
+      "locality": "만흥동",
+      "section": "south",
+      "sea": "south",
+      "lonLat": [
+        127.744611,
+        34.7759774
+      ],
+      "source": "https://yeosu.go.kr/smartyeosu/trrsrt/detailTrrsrt.ac?trrsrtGoodsUuid=TGD_3ebd0c57926847669b5e63899f201507",
+      "checkedAt": "2026-12-13",
+      "pointSource": "https://yeosu.go.kr/smartyeosu/trrsrt/detailTrrsrt.ac?trrsrtGoodsUuid=TGD_3ebd0c57926847669b5e63899f201507",
+      "pointDate": "2026-12-13",
+      "pointKind": "여수시 공식 관광 길찾기 지도점"
     }
   ]
 }

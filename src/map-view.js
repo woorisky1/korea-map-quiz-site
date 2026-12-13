@@ -47,7 +47,7 @@ export class MapView {
       if (!event.isPrimary || event.button !== 0) return;
       suppressClick = false;
       drag = { id: event.pointerId, x: event.clientX, y: event.clientY, startX: this.view.x,
-        startY: this.view.y, size: this.view.size, moved: false };
+        startY: this.view.y, inverse: this.svg.getScreenCTM()?.inverse(), moved: false };
     });
     this.listen(container, 'pointermove', event => {
       if (!drag || event.pointerId !== drag.id) return;
@@ -55,8 +55,9 @@ export class MapView {
       if (!drag.moved && Math.hypot(dx, dy) < 6) return;
       if (!drag.moved) container.setPointerCapture(event.pointerId);
       drag.moved = suppressClick = true;
-      const unit = drag.size / this.svg.getBoundingClientRect().width;
-      this.view.x = drag.startX - dx * unit; this.view.y = drag.startY - dy * unit;
+      if(!drag.inverse)return;
+      const a=new DOMPoint(drag.x,drag.y).matrixTransform(drag.inverse),b=new DOMPoint(event.clientX,event.clientY).matrixTransform(drag.inverse);
+      this.view.x = drag.startX - (b.x-a.x); this.view.y = drag.startY - (b.y-a.y);
       this.drawView();
     });
     const finish = () => { drag = null; };

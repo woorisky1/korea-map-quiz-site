@@ -1,7 +1,7 @@
-import {activateGame} from './game-tabs.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
-import {playQuizSound} from './quiz-audio.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
-import {ParkMap} from './park-map.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
-import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
+import {activateGame,openMainMenu} from './game-tabs.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import {playQuizSound} from './quiz-audio.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import {ParkMap} from './park-map.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
 
 const $=s=>document.querySelector(s),panel=$('#park-panel');
 const asset=p=>{const sha=document.querySelector('meta[name=app-build]')?.content;return p+(sha?'?v='+encodeURIComponent(sha):'');};
@@ -97,5 +97,8 @@ function showResult(){
 $('#park-show-result').addEventListener('click',showResult);
 $('#park-result-report').addEventListener('click',()=>{$('#park-report').hidden=!$('#park-report').hidden;});
 $('#park-result-new').addEventListener('click',restart);$('#park-result-retry').addEventListener('click',retry);
-$('#park-result-settings').addEventListener('click',()=>{$('#park-result-dialog').close();$('#park-settings').scrollIntoView({behavior:'smooth',block:'start'});$('#park-settings [name=mode]').focus({preventScroll:true});message('처음 설정으로 돌아왔습니다. 모드·문제 기준·지역 단위를 바꾸면 새 회차를 시작합니다. 현재 결과는 결과 보기에서 다시 확인할 수 있습니다.');});
+$('#park-result-settings').addEventListener('click',()=>{$('#park-result-dialog').close();map.reset();render();$('#park-settings').scrollIntoView({behavior:'smooth',block:'start'});$('#park-settings [name=mode]').focus({preventScroll:true});message('처음 설정으로 돌아왔습니다. 모드·문제 기준·지역 단위를 바꾸면 새 회차를 시작합니다. 현재 결과는 결과 보기에서 다시 확인할 수 있습니다.');});
 $('#park-result-close').addEventListener('click',()=>$('#park-result-dialog').close());
+
+document.addEventListener('game-full-map',()=>{if(loaded){map.reset();render();}});
+$('#park-result-menu').onclick=()=>{$('#park-result-dialog').close();openMainMenu();};

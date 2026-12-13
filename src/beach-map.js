@@ -1,5 +1,5 @@
-import {ParkMap} from './park-map.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
-import {beachClusters,beachIcon} from './beach-logic.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
+import {ParkMap} from './park-map.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import {beachClusters,beachIcon} from './beach-logic.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
 export class BeachMap extends ParkMap{
  constructor(canvas,markup,catalog,onPick,onClose,onGroup){super(canvas,markup,catalog,onPick,onClose);this.surface.minSize=60;this.onGroup=onGroup;this.groups=document.createElement('div');this.groups.className='beach-clusters';this.overlay.append(this.groups);for(const {node,label} of this.pins.values()){node.classList.add('beach-pin');node.dataset.beachId=node.dataset.parkId;node.innerHTML=beachIcon();node.append(label);}this.fitIds(catalog.parks.map(p=>p.id),true);}
  position(){if(!this.groups)return;const box=this.canvas.getBoundingClientRect();if(!box.width)return;const active=this.round?.activeIds||this.catalog.parks.map(p=>p.id),points=[];this.groups.replaceChildren();this.leaders.replaceChildren();
@@ -10,5 +10,6 @@ export class BeachMap extends ParkMap{
  render(round){this.round=round;super.render(round);}
  zoom(factor){this.onClose();const v=this.surface.view,size=Math.max(60,Math.min(1000,v.size*factor));v.x+=(v.size-size)/2;v.y+=(v.size-size)/2;v.size=size;this.surface.drawView();this.schedule();}
  fitIds(ids,initial=false){this.onClose();const pts=ids.map(id=>this.pins.get(id)?.park.svg).filter(Boolean);if(!pts.length)return;const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),span=Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys));let size=Math.max(60,Math.min(1000,span*1.8+70));if(!initial)size=Math.min(size,this.surface.view.size*.55);size=Math.max(60,size);this.surface.view={x:(Math.min(...xs)+Math.max(...xs)-size)/2,y:(Math.min(...ys)+Math.max(...ys)-size)/2,size};this.surface.drawView();this.schedule();}
- reset(){this.onClose();if(!this.round||this.round.settings.area==='all'&&!this.round.review){this.surface.reset();this.schedule();}else this.fitIds(this.round.activeIds,true);}
+ fullReset(){this.onClose();if(this.round?.settings.sea&&this.round.settings.sea!=='all')this.fitIds(this.catalog.parks.filter(p=>p.sea===this.round.settings.sea).map(p=>p.id),true);else{this.surface.reset();this.schedule();}}
+ reset(){if(this.round&&(this.round.review||this.round.settings.area!=='all'))this.fitIds(this.round.activeIds,true);else this.fullReset();}
 }

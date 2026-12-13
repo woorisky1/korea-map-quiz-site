@@ -1,7 +1,7 @@
 import { normalizeSettings, regionPool, learningPool, createSession, chooseAnswer, answeredCount, gradeSession,
-  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
-import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
-import { MapView } from './map-view.js?v=79a2577ca4029f2e09244c5f2ebab621392d5681';
+  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import { MapView } from './map-view.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#settings-form');
@@ -386,3 +386,7 @@ try {
   notice(error.message + ' 로컬에서는 HTTP 서버로 실행해야 합니다. README를 확인해 주세요.');
   $('#game-map').setAttribute('aria-busy', 'false');
 }
+
+document.addEventListener('game-tab-change',e=>{if(e.detail==='study')map?.drawView();});
+document.addEventListener('game-full-map',()=>{map?.reset();});
+document.getElementById('modal-menu').addEventListener('click',()=>{document.getElementById('result-dialog').close();document.getElementById('open-main-menu').click();});
