@@ -16,7 +16,7 @@ export class MapView {
     const doc = new DOMParser().parseFromString(markup, 'image/svg+xml');
     if (doc.querySelector('parsererror')) throw new Error('지도 파일 형식에 오류가 있습니다.');
     this.svg = document.importNode(doc.documentElement, true);
-    this.svg.querySelector('#map-labels').remove();
+    this.svg.querySelector('#map-labels')?.remove();
     this.svg.querySelectorAll('path title').forEach(title => title.remove());
     this.layer = element('g', { id: 'question-markers' });
     this.references = element('g', { id: 'map-reference-labels' });
@@ -25,7 +25,7 @@ export class MapView {
     container.replaceChildren(this.svg);
     this.view = { x: 0, y: 0, size: 1000 };
     this.session = null;
-    this.minSize = 200;
+    this.minSize = 60;
     const wheelTarget = container.closest('.park-canvas') || container;
     this.listen(wheelTarget, 'wheel', event => {
       if(event.ctrlKey || event.target.closest('.park-choices,.park-side-tools,.beach-help,.study-help,dialog,select,input,textarea'))return;
@@ -43,17 +43,20 @@ export class MapView {
     this.listen(this.svg, 'keydown', event => {
       if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); select(event); }
     });
-    this.listen(container, 'pointerdown', event => {
+    const dragTarget=container.closest('.park-canvas')||container;
+    this.listen(dragTarget,'click',event=>{if(suppressClick){event.preventDefault();event.stopImmediatePropagation();}},true);
+    this.listen(dragTarget, 'pointerdown', event => {
+      if(event.target.closest('.park-choices,.park-side-tools,.game-help'))return;
       if (!event.isPrimary || event.button !== 0) return;
       suppressClick = false;
       drag = { id: event.pointerId, x: event.clientX, y: event.clientY, startX: this.view.x,
         startY: this.view.y, inverse: this.svg.getScreenCTM()?.inverse(), moved: false };
     });
-    this.listen(container, 'pointermove', event => {
+    this.listen(dragTarget, 'pointermove', event => {
       if (!drag || event.pointerId !== drag.id) return;
       const dx = event.clientX - drag.x, dy = event.clientY - drag.y;
       if (!drag.moved && Math.hypot(dx, dy) < 6) return;
-      if (!drag.moved) container.setPointerCapture(event.pointerId);
+      if (!drag.moved) dragTarget.setPointerCapture(event.pointerId);
       drag.moved = suppressClick = true;
       if(!drag.inverse)return;
       const a=new DOMPoint(drag.x,drag.y).matrixTransform(drag.inverse),b=new DOMPoint(event.clientX,event.clientY).matrixTransform(drag.inverse);
@@ -61,8 +64,8 @@ export class MapView {
       this.drawView();
     });
     const finish = () => { drag = null; };
-    this.listen(container, 'pointerup', finish);
-    this.listen(container, 'pointercancel', finish);
+    this.listen(dragTarget, 'pointerup', finish);
+    this.listen(dragTarget, 'pointercancel', finish);
     this.drawView();
   }
 
@@ -83,6 +86,7 @@ export class MapView {
   resizeDots() {
     const matrix=this.svg.getScreenCTM(),scale=matrix&&Math.hypot(matrix.a,matrix.b);if(!scale)return;
     for(const dot of this.svg.querySelectorAll('.seat-dot,.resource-dot'))dot.setAttribute('r',3/scale);
+    if(this.svg.classList.contains('common-map'))for(const label of this.svg.querySelectorAll('#question-markers text')){label.style.fontSize=12/scale+'px';label.style.strokeWidth=3/scale+'px';}
   }
 
   zoomAt(factor,clientX,clientY) {
@@ -105,7 +109,7 @@ export class MapView {
     const questions = session?.questions || visible.filter(r => r.field === 'administration').concat(visible.filter(r => r.field !== 'administration').slice(0,40)).map(r => ({ id: r.id }));
     const questionIds = new Set(questions.map(q => q.id));
     const contextual = session ? visible.filter(r => r.field === 'administration' && !questionIds.has(r.id)).map(r => ({id:r.id})) : [];
-    for (const path of this.svg.querySelectorAll('path')) {
+    for (const path of this.svg.querySelectorAll('path[data-region-id]')) {
       const id = path.dataset.regionId;
       path.setAttribute('tabindex', '-1');
       path.setAttribute('role', 'presentation');
@@ -130,6 +134,7 @@ export class MapView {
       if (reference) label = shorten(region.baseName || region.name);
       else if (!session) label = showNames ? shorten(region.baseName || region.name) : '';
       else label = shorten(graded && showCorrect ? region.baseName || region.name : this.answerNames.get(session.answers[question.id])) || '';
+      if(session&&questionIds.has(question.id)){if(session.answers[question.id]===question.id)label='✓ '+label;else if(session.mistakes?.[question.id]>0)label='!';}
       const estimatedWidth = [...label].reduce((sum, char) => sum + (/[가-힣]/.test(char) ? 17 : 9), 8);
       const width = label === '?' ? 24 : Math.min(170,estimatedWidth), height = label === '?' ? 24 : 26;
       let mx = x, my = y;

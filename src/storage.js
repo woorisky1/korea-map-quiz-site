@@ -1,4 +1,4 @@
-import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=e54c2157e8a7260e0bda220e6e48d1672dd148db';
 
 export const STORAGE_KEY = 'korea-map-quiz:v1';
 export const emptyState = () => ({ version: 1, settings: { ...DEFAULT_SETTINGS }, session: null, history: [], stats: {} });
@@ -26,6 +26,7 @@ export function validateSession(session, regions) {
       && (!session.answers[q.id] || session.answers[q.id] === q.id))) return null;
   }
   for(const records of [session.help||{},session.priorHelp||{}]){if(typeof records!=='object'||Array.isArray(records)||Object.entries(records).some(([id,h])=>!questionIds.has(id)||!h||typeof h!=='object'||Object.entries(h).some(([k,v])=>!['hint','answer'].includes(k)||v!==true)))return null;}
+  for(const records of [session.firstAnswers||{},session.priorFirstAnswers||{}])if(typeof records!=='object'||Array.isArray(records)||Object.entries(records).some(([id,a])=>!session.questions.find(q=>q.id===id)?.options.includes(a)))return null;
   const safe = { ...session, settings: normalizeSettings(session.settings, regions) };
   if (session.dataVersion === 'korea-learning-v4') {
     const allowed = new Set(optionPool(regions, safe.settings).map(r=>r.id));
@@ -47,6 +48,7 @@ export function loadState(storage, regions) {
     const saved = JSON.parse(raw);
     if (saved.version !== 1) return { state, notice: '기록 형식이 변경되어 새 학습을 시작합니다.' };
     state.settings = normalizeSettings(saved.settings, regions);
+    if(saved.display&&typeof saved.display==='object')state.display=Object.fromEntries(['provinceBorders','countyBorders','names','seats','metroDistricts'].filter(k=>typeof saved.display[k]==='boolean').map(k=>[k,saved.display[k]]));
     state.session = validateSession(saved.session, regions);
     if (Array.isArray(saved.history)) state.history = saved.history.filter(r => typeof r.id === 'string'
       && Number.isFinite(r.score) && r.score >= 0 && r.score <= 100 && Number.isFinite(r.submittedAt)).slice(-100);

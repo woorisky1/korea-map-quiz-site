@@ -1,10 +1,10 @@
-import {normalizeParkSettings,newParkRound,validateParkRound} from './park-logic.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {normalizeParkSettings,newParkRound,validateParkRound} from './park-logic.js?v=e54c2157e8a7260e0bda220e6e48d1672dd148db';
 export const BEACH_STORAGE_KEY='korea-map-quiz:beaches:v1';
 export const BEACH_SEAS={all:'전체',east:'동해',west:'서해',south:'남해'};
 export const BEACH_AREAS={east:{all:'동해 전체',north:'북부 · 고성~양양',central:'중부 · 강릉~삼척',south:'남부 · 영덕~울주'},west:{all:'서해 전체',north:'인천',central:'충남',south:'전북'},south:{all:'남해 전체',north:'부산',central:'경남',south:'전남광주'}};
 export function beachAreas(settings){return BEACH_AREAS[settings.sea]||{all:'전체 구간'};}
 export const BEACH_SECTIONS={all:'동해안 전체',north:'북부 · 고성~양양',central:'중부 · 강릉~삼척',south:'남부 · 영덕~울주'};
-export function beachSettings(input={}){return {...normalizeParkSettings(input),mode:input.mode==='region'?'region':'park',scope:'point',level:'county',sea:Object.hasOwn(BEACH_SEAS,input.sea)?input.sea:'all',area:input.sea==='all'||!input.sea?'all':Object.hasOwn(BEACH_SECTIONS,input.area)?input.area:'all',count:['5','10','all'].includes(String(input.count))?String(input.count):'10',names:input.names!==false,seats:false};}
+export function beachSettings(input={}){return {...normalizeParkSettings(input),mode:input.mode==='region'?'region':'park',scope:'point',level:'county',sea:Object.hasOwn(BEACH_SEAS,input.sea)?input.sea:'all',area:input.sea==='all'||!input.sea?'all':Object.hasOwn(BEACH_SECTIONS,input.area)?input.area:'all',count:['5','10','all'].includes(String(input.count))?String(input.count):'10',names:input.names!==false,seats:input.seats===true};}
 export function beachCatalog(full,settings){const parks=full.parks.filter(p=>(settings.sea==='all'||p.sea===settings.sea)&&(settings.area==='all'||p.section===settings.area)),ids=new Set(parks.map(p=>p.representativeRegionId));return {...full,parks,labels:full.labels.filter(p=>ids.has(p.id))};}
 export function spreadQuestions(parks,count,random=Math.random){
  const remaining=[...parks];for(let i=remaining.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[remaining[i],remaining[j]]=[remaining[j],remaining[i]];}

@@ -37,6 +37,7 @@ export function reviewParkErrors(round,catalog) {
 }
 export function validateParkRound(value,catalog) {
  if(!value||value.version!==2||value.dataVersion!==catalog.dataVersion||typeof value.review!=='boolean'||typeof value.completionShown!=='boolean'||!value.priorAnswers||Array.isArray(value.priorAnswers)||!Array.isArray(value.errorIds)||!value.answers||Array.isArray(value.answers))return null;
+ for(const records of [value.help||{},value.priorHelp||{}]){if(typeof records!=='object'||Array.isArray(records)||Object.entries(records).some(([id,h])=>!catalog.parks.some(p=>p.id===id)||!h||typeof h!=='object'||Object.entries(h).some(([k,v])=>!['hint','answer'].includes(k)||v!==true)))return null;}
  const settings=normalizeParkSettings(value.settings),ids=new Set(catalog.parks.map(p=>p.id)),options=new Set(parkOptions(catalog,settings).map(o=>o.key));
  if(!Array.isArray(value.activeIds)||!value.activeIds.length||new Set(value.activeIds).size!==value.activeIds.length||!value.activeIds.every(id=>ids.has(id)))return null;
  if(new Set(value.errorIds).size!==value.errorIds.length||!value.errorIds.every(id=>ids.has(id)))return null;
