@@ -1,9 +1,9 @@
-import {activateGame,openMainMenu} from './game-tabs.js?v=e54c2157e8a7260e0bda220e6e48d1672dd148db';
-import {playQuizSound} from './quiz-audio.js?v=e54c2157e8a7260e0bda220e6e48d1672dd148db';
-import {normalizeSettings,learningPool,createSession,chooseAnswer,gradeSession,retrySession,recordResult} from './quiz.js?v=e54c2157e8a7260e0bda220e6e48d1672dd148db';
-import {loadState,saveState,resetStorage,emptyState} from './storage.js?v=e54c2157e8a7260e0bda220e6e48d1672dd148db';
-import {MapView} from './map-view.js?v=e54c2157e8a7260e0bda220e6e48d1672dd148db';
-import {asset,commonMap,decorateMap,displayOptions,tools,resultMenu,reportTable,reportRows,helpLabel,popupClose,positionPopup,legend,HelpPanel,ContextLayer,scoreboard} from './game-ui.js?v=e54c2157e8a7260e0bda220e6e48d1672dd148db';
+import {activateGame,openMainMenu} from './game-tabs.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
+import {playQuizSound} from './quiz-audio.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
+import {normalizeSettings,learningPool,createSession,chooseAnswer,gradeSession,retrySession,recordResult} from './quiz.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
+import {loadState,saveState,resetStorage,emptyState} from './storage.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
+import {MapView} from './map-view.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
+import {asset,commonMap,decorateMap,displayOptions,tools,resultMenu,reportTable,reportRows,helpLabel,popupClose,positionPopup,legend,HelpPanel,ContextLayer,scoreboard} from './game-ui.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
 const $=s=>document.querySelector(s),form=$('#settings-form'),canvas=$('#study-map-shell'),popup=$('#answer-card');
 let catalog,common,regions=[],byId,state,storage,map,selectedId=null,help,request=0,loaded=false,context;
 const cache=new Map();let display={provinceBorders:true,countyBorders:true,names:true,seats:true,metroDistricts:false};
