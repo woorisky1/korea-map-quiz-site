@@ -1,4 +1,4 @@
-import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=47d251dfed552f28868647982a899a800bf6a12f';
 
 export const STORAGE_KEY = 'korea-map-quiz:v1';
 export const emptyState = () => ({ version: 1, settings: { ...DEFAULT_SETTINGS }, session: null, history: [], stats: {} });
@@ -25,6 +25,7 @@ export function validateSession(session, regions) {
     if (!session.questions.every(q => (session.attempts[q.id] || 0) === (session.mistakes[q.id] || 0) + Number(session.answers[q.id] === q.id)
       && (!session.answers[q.id] || session.answers[q.id] === q.id))) return null;
   }
+  for(const records of [session.help||{},session.priorHelp||{}]){if(typeof records!=='object'||Array.isArray(records)||Object.entries(records).some(([id,h])=>!questionIds.has(id)||!h||typeof h!=='object'||Object.entries(h).some(([k,v])=>!['hint','answer'].includes(k)||v!==true)))return null;}
   const safe = { ...session, settings: normalizeSettings(session.settings, regions) };
   if (session.dataVersion === 'korea-learning-v4') {
     const allowed = new Set(optionPool(regions, safe.settings).map(r=>r.id));

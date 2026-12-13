@@ -1,8 +1,8 @@
-import {activateGame,openMainMenu} from './game-tabs.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {playQuizSound} from './quiz-audio.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {BeachMap} from './beach-map.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {BEACH_STORAGE_KEY,BEACH_SEAS,beachAreas,beachCatalog,newBeachRound,restoreBeachRound,firstConsonant,recordBeachHelp,beachReviewIds,reviewBeachRound} from './beach-logic.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {parkOptions,chooseParkAnswer,parkScore,parkReport,answerLabel} from './park-logic.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import {activateGame,openMainMenu} from './game-tabs.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {playQuizSound} from './quiz-audio.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {BeachMap} from './beach-map.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {BEACH_STORAGE_KEY,BEACH_SEAS,beachAreas,beachCatalog,newBeachRound,restoreBeachRound,firstConsonant,recordBeachHelp,beachReviewIds,reviewBeachRound} from './beach-logic.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {parkOptions,chooseParkAnswer,parkScore,parkReport,answerLabel} from './park-logic.js?v=47d251dfed552f28868647982a899a800bf6a12f';
 const $=id=>document.getElementById('beach-'+id);
 let full,catalog,round,map,loaded=false,loading=false,anchor=null,storage,selectedId=null,helpMode=null;
 const message=text=>$('feedback').textContent=text;

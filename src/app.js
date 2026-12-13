@@ -1,13 +1,18 @@
+import {playQuizSound} from './quiz-audio.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {firstConsonant} from './beach-logic.js?v=47d251dfed552f28868647982a899a800bf6a12f';
 import { normalizeSettings, regionPool, learningPool, createSession, chooseAnswer, answeredCount, gradeSession,
-  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import { MapView } from './map-view.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+  retrySession, recordResult, hintFor, SECONDS_PER_QUESTION } from './quiz.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import { loadState, saveState, resetStorage, emptyState } from './storage.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import { MapView } from './map-view.js?v=47d251dfed552f28868647982a899a800bf6a12f';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#settings-form');
 let regions = [], byId, state, map, selectedId = null, storage, savingFailed = false;
 let catalog, mapRequest = 0;
 const svgCache = new Map();
+let popupOpen=false,studyHelpMode=null;
+$('#study-map-shell').append($('#answer-card'));const studyReportHost=document.createElement('section');studyReportHost.id='study-report-host';studyReportHost.hidden=true;studyReportHost.append($('#results'));$('#result-dialog').append(studyReportHost);
+
 const assetUrl = path => { const version = document.querySelector('meta[name="app-build"]')?.content; return path + (version ? '?v=' + encodeURIComponent(version) : ''); };
 const provinceFor = settings => catalog.provinces.find(p => p.id === settings.region);
 const migrateProvince = value => catalog.provinces.some(p => p.id === value) ? value : byId.get(value)?.provinceId || catalog.defaultProvinceId;
@@ -26,8 +31,8 @@ async function refreshMap(settings) {
     if (token !== mapRequest) return;
     map?.destroy();
     const visible = learningPool(regions, { ...settings, excludeCenters: false }).map(r => ({...r,anchor:{...r.anchor,svg:r.anchor[anchorKey]},seat:r.seat ? {...r.seat,svg:r.seat[anchorKey]} : null}));
-    map = new MapView($('#game-map'), svgCache.get(mapPath), visible, id => select(id, Boolean(state.session)), regions);
-    map.referenceIds = new Set(settings.excludeCenters ? settings.centerIds : []);
+    map = new MapView($('#game-map'), svgCache.get(mapPath), visible, (id,event) => select(id, Boolean(state.session),event), regions);
+    map.referenceIds = new Set(settings.excludeCenters ? settings.centerIds : []);map.onViewChange=()=>{closeStudyPopup();hideStudyHelp();updateStudyTools();};
     $('#game-map').setAttribute('aria-label', province.name + ' 학습 지도');
     $('#map-source').textContent = catalog.sourceNote + '. 경계선은 2025년 기준이며 최신 경계선 검증 전입니다.'
       + ' 작은 해상 섬은 생략했습니다(1㎢ 미만, 학습 지점 지형 유지).'
@@ -40,20 +45,11 @@ async function refreshMap(settings) {
   } catch (error) { if (token === mapRequest) { notice(error.message); $('#game-map').setAttribute('aria-busy','false'); } }
 }
 
-let audioContext;
-function softFeedback() {
-  if(!state.session?.settings.audioFeedback) return;
-  try { const Audio = window.AudioContext || window.webkitAudioContext; audioContext ||= new Audio(); audioContext.resume();
-    const oscillator=audioContext.createOscillator(),gain=audioContext.createGain(),t=audioContext.currentTime;
-    oscillator.type='sine'; oscillator.frequency.setValueAtTime(440,t); oscillator.frequency.exponentialRampToValueAtTime(370,t+.17);
-    gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(.035,t+.025);gain.gain.exponentialRampToValueAtTime(.0001,t+.18);
-    oscillator.connect(gain);gain.connect(audioContext.destination);oscillator.start(t);oscillator.stop(t+.19);
-  } catch {}
-}
+function softFeedback(correct=false,completed=false){playQuizSound(state.session?.settings.audioFeedback,correct,completed);}
 
 function notice(message) {
   if (savingFailed) message = '이 브라우저에서 기록을 저장할 수 없습니다. 현재 탭에서 학습은 계속할 수 있습니다. 기록 JSON을 백업해 주세요.';
-  $('#notice').textContent = message;
+  $('#notice').textContent = message;$('#study-feedback').textContent=message;
   $('#notice').hidden = !message;
 }
 
@@ -105,15 +101,16 @@ function updateScopeNote() {
   $('#setting-region').closest('label').hidden = settings.mapScope === 'national';
   for (const option of $('#setting-region').options) option.hidden = option.value === '39' && !settings.includeIslands;
   const actual = settings.count === 'all' ? count : Math.min(Number(settings.count), count);
-  $('#scope-note').textContent = `등록된 ${count}개 중 ${actual}문제 · 선택지는 같은 범위·같은 분야에서 최대 15개만 표시합니다. 다른 도의 지명으로 채우지 않습니다.`;
+  $('#scope-note').textContent = `등록된 ${count}개 중 ${actual}문제 · 같은 범위·분야에서 최대 15개 선택지`;
   if (!state?.session && map) $('#start-game').disabled = count === 0;
-  $('#field-note').textContent = count ? (settings.field === 'administration' ? '시·도 단위로 선택하며 그 안의 검증된 행정구역을 출제합니다.' : (catalog?.extraNote || '')) : '이 범위에는 해당 분야 자료가 없습니다. 전국 지도·다른 시도 또는 주요 섬 포함을 선택하세요.';
+  $('#field-note').textContent = count ? (settings.field === 'administration' ? '시·도 안의 행정구역을 학습합니다.' : '관광자원은 등록된 대표 지점 기준입니다. 자료 출처는 지도 아래에서 확인하세요.') : '이 범위에는 해당 분야 자료가 없습니다. 전국 지도·다른 시도 또는 주요 섬 포함을 선택하세요.';
   if(count === 1) $('#field-note').textContent += ' 자료가 1개라 지도 보기 학습으로 사용하거나 전국으로 넓혀 보세요.';
   $('#time-note').hidden = !settings.timed;
   if (settings.timed) $('#time-note').textContent = `제한시간 ${actual * SECONDS_PER_QUESTION[settings.difficulty] / 60}분. 시간이 지나면 미입력도 오답으로 자동 채점합니다.`;
 }
 
 function start(input = readSettings(), previousIds = []) {
+  $('#result-dialog').close();closeStudyPopup();hideStudyHelp();
   try {
     const settings = normalizeSettings(input, regions);
     state.settings = settings;
@@ -127,14 +124,11 @@ function start(input = readSettings(), previousIds = []) {
   } catch (error) { notice(error.message); }
 }
 
-function select(id, moveFocus = false) {
-  selectedId = id;
+function select(id, moveFocus = false,event) {
+  hideStudyHelp();selectedId = id;popupOpen=Boolean(state.session?.status==='playing'&&state.session.answers[id]!==id);
   renderMap(); renderQuestion(); renderQuestionList();
   if (!state.session) $('#study-name').textContent = byId.get(id)?.name || provinceFor(state.settings)?.name || '지도 학습';
-  if (moveFocus && state.session) {
-    $('#answer-card').scrollIntoView({ block: 'nearest' });
-    $('#answer-title').setAttribute('tabindex', '-1'); $('#answer-title').focus({ preventScroll: true });
-  }
+  $('#answer-card').hidden=!popupOpen;if(popupOpen)$('#study-map-shell').scrollIntoView({block:'nearest'});positionStudyPopup();if(moveFocus&&popupOpen)$('#options button:not(:disabled)')?.focus({preventScroll:true});
 }
 
 function renderMap() {
@@ -158,7 +152,7 @@ function renderQuestion() {
   const question = session.questions[index], name = byId.get(question.id).name;
   const graded = session.status === 'graded', locked = !session.activeIds.includes(question.id) || session.answers[question.id] === question.id;
   $('#question-number').textContent = `문제 ${index + 1} / ${session.questions.length}${locked && !graded ? ' · 이전 정답 유지' : ''}`;
-  $('#answer-title').textContent = graded ? name : '선택한 지역의 지명은?';
+  $('#answer-title').textContent=graded?name:session.settings.field==='administration'?'선택한 지역의 지명은?':'선택한 지점의 이름은?';
   $('#answer-instruction').textContent = graded ? '선택한 답과 실제 정답을 비교하세요.'
     : locked ? '정답을 입력했습니다. 아직 풀지 않은 지역을 선택해 주세요.' : `${question.options.length}개 중 하나를 고르세요. 틀린 선택은 입력되지 않습니다.`;
   const options = $('#options'); options.replaceChildren(); options.hidden = graded;
@@ -169,11 +163,12 @@ function renderQuestion() {
     button.disabled = locked;
     button.addEventListener('click', () => {
       state.session = chooseAnswer(state.session, question.id, id);
-      if(id !== question.id) { softFeedback(); const message='다른 지명을 골라 보세요. 답은 입력되지 않았습니다.'; notice(message); setTimeout(()=>{if($('#notice').textContent===message)notice('');},1800); }
+      if(id !== question.id) { softFeedback(false); const message='다른 지명을 골라 보세요. 답은 입력되지 않았습니다.'; notice(message); setTimeout(()=>{if($('#notice').textContent===message)notice('');},1800); }
       else notice('정답입니다. 다음 지역을 선택하세요.');
-      persist(); render();
+      popupOpen=false;hideStudyHelp();const finished=id===question.id&&state.session.questions.every(q=>state.session.answers[q.id]===q.id);
+      if(id===question.id)softFeedback(true,finished);persist();render();if(finished)submit();
       // Preserve keyboard position when the options are rebuilt after selecting.
-      $('#options').querySelector(`[data-answer-id="${id}"]`)?.focus({ preventScroll: true });
+      if(!finished)$('#study-feedback').focus({preventScroll:true});
     });
     options.append(button);
   }
@@ -195,7 +190,7 @@ function renderQuestionList() {
     const button = document.createElement('button'), answer = byId.get(session.answers[question.id])?.name;
     button.type = 'button'; button.dataset.questionId = question.id;
     button.textContent = `${index + 1}. ${answer || '지역 선택'}`;
-    button.setAttribute('aria-pressed', String(question.id === selectedId));
+    button.setAttribute('aria-pressed', String(question.id === selectedId));if(session.status==='playing'){button.classList.toggle('correct',session.answers[question.id]===question.id);button.classList.toggle('wrong',session.answers[question.id]!==question.id&&session.mistakes?.[question.id]>0);}
     if (question.id === selectedId) button.classList.add('selected');
     if (session.status === 'graded') {
       const correct = session.answers[question.id] === question.id;
@@ -213,18 +208,18 @@ function renderResults() {
   const session = state.session, result = session?.result;
   $('#results').hidden = !result;
   if (!result) return;
-  $('#result-title').textContent = result.expired ? '제한시간이 끝나 답안을 채점했습니다' : result.wrong ? '오답을 확인하고 한 번 더 기억해 보세요' : '모든 문제를 맞혔습니다!';
+  $('#result-title').textContent = result.expired ? '제한시간이 끝나 답안을 채점했습니다' : result.wrong ? '첫 시도에서 헷갈렸던 문제를 복습하세요' : '모든 문제를 맞혔습니다!';
   const summary = $('#result-summary'); summary.replaceChildren();
-  for (const [label, value] of [['전체 문제', result.total], ['첫시도 정답', result.correct], ['오답 경험·미입력', result.wrong], ['첫시도 정답률', result.accuracy + '%'], ['오답 선택', (result.mistakeCount || 0) + '회'], ['환산 점수', result.score + '점']]) {
+  for (const [label, value] of [['전체 문제', result.total], ['첫시도 정답', result.correct], ['오답 경험·미입력', result.wrong], ['첫시도 정답률', result.accuracy + '%'], ['도움받은 정답',session.activeIds.filter(id=>session.answers[id]===id&&(session.help?.[id]?.hint||session.help?.[id]?.answer)).length],['오답 선택', (result.mistakeCount || 0) + '회'], ['환산 점수', result.score + '점']]) {
     const metric = document.createElement('div'); metric.className = 'metric';
     const strong = document.createElement('strong'), span = document.createElement('span');
     strong.textContent = value; span.textContent = label; metric.append(strong, span); summary.append(metric);
   }
-  $('#retry-wrong').disabled = result.wrong === 0;
+  $('#retry-wrong').disabled = !studyReviewIds().length;
   const tbody = $('#result-table'); tbody.replaceChildren();
   for (const [index, question] of session.questions.entries()) {
     const tr = document.createElement('tr'), correct = session.answers[question.id] === question.id && !session.mistakes?.[question.id];
-    for (const [column, value] of [index + 1, byId.get(session.answers[question.id])?.name || '미입력', byId.get(question.id).name, correct ? '정답' : '오답'].entries()) {
+    for (const [column, value] of [index + 1, byId.get(session.answers[question.id])?.name || '미입력', byId.get(question.id).name, (correct ? '정답' : '오답')+(session.help?.[question.id]?.hint?' · 힌트':'')+(session.help?.[question.id]?.answer?' · 정답 확인':'')].entries()) {
       const td = document.createElement('td'); td.textContent = value;
       if (column === 3) td.className = correct ? 'status-correct' : 'status-wrong';
       tr.append(td);
@@ -236,13 +231,7 @@ function renderResults() {
 function render() {
   const session = state.session;
   document.body.classList.toggle('resource-field', (session?.settings || state.settings).field !== 'administration');
-  const mapCard = $('.map-card');
-  if (session) $('.board').prepend(mapCard);
-  else $('#setup-section').prepend(mapCard);
-  $('.board').hidden = !session;
-  $('#setup-section').hidden = Boolean(session);
-  $('#quiz-section').hidden = !session;
-  $('#question-list-section').hidden = !session;
+  $('.board').hidden=false;$('#setup-section').hidden=false;$('#quiz-section').hidden=!session;$('#question-list-section').hidden=!session;$('#start-game').textContent=session?'같은 설정으로 새 회차':'학습 시작';
   if (session) {
     if (!session.questions.some(q => q.id === selectedId)) selectedId = session.questions[0].id;
     const count = answeredCount(session);
@@ -251,17 +240,17 @@ function render() {
     $('#round-label').textContent = session.retryMode === 'wrong' ? '오답만 다시 학습' : '오늘의 지도 학습';
     $('#quiz-heading').textContent = session.status === 'graded' ? '지도에서 정답과 오답을 확인하세요' : '선택한 지역의 지명을 골라 주세요';
   }
-  renderMap(); renderQuestion(); renderQuestionList(); renderResults(); tick();
+  renderMap();renderQuestion();renderQuestionList();renderResults();renderStudyScore();$('#answer-card').hidden=!popupOpen;positionStudyPopup();tick();
 }
 
 function submit(expired = false) {
   if (!state.session || state.session.status !== 'playing') return;
   try {
-    state.session = gradeSession(state.session, { expired });
+    state.session = gradeSession(state.session, { expired });if(expired)softFeedback(true,true);
     state = recordResult(state, state.session);
-    persist(); render(); $('#result-title').focus({ preventScroll: true });
+    popupOpen=false;hideStudyHelp();persist();render();
     $('#modal-summary').textContent = `첫시도 정답률 ${state.session.result.accuracy}% · 오답 선택 ${state.session.result.mistakeCount || 0}회`;
-    $('#modal-retry').disabled = !state.session.result.wrong;
+    $('#modal-retry').disabled = !studyReviewIds().length;$('#study-report-host').hidden=true;
     $('#result-dialog').showModal();
     notice(expired ? '시간제한에 따라 미입력 문항을 포함해 자동 채점했습니다.' : '채점이 끝났습니다. 결과와 오답을 확인하세요.');
   } catch (error) { notice(error.message); }
@@ -278,19 +267,16 @@ function tick() {
 }
 
 function retry(wrongOnly) {
+  $('#result-dialog').close();
   try {
-    state.session = retrySession(state.session, wrongOnly);
+    const priorHelp={...state.session.priorHelp,...state.session.help};const reviewIds=studyReviewIds();state.session = retrySession(wrongOnly?{...state.session,result:{...state.session.result,wrongIds:reviewIds}}:state.session,wrongOnly);state.session.priorHelp=priorHelp;state.session.help={};popupOpen=false;hideStudyHelp();
     selectedId = state.session.activeIds[0]; $('#show-correct').checked = false;
     notice(wrongOnly ? '기존 정답은 유지하고 틀린 문제만 비웠습니다.' : '같은 문제의 답을 모두 비웠습니다.');
     persist(); render(); $('#quiz-heading').scrollIntoView({ block: 'start' });
   } catch (error) { notice(error.message); }
 }
 
-function settingsScreen() {
-  if (state.session?.status === 'playing' && !confirm('진행 중인 답안을 종료하고 설정으로 돌아갈까요? 학습 결과 기록은 유지됩니다.')) return;
-  state.session = null; selectedId = null; $('#show-names').checked = true;
-  map.reset(); setForm(state.settings); persist(); refreshMap(state.settings); $('#settings-form').scrollIntoView({ block: 'start' });
-}
+function settingsScreen(){$('#result-dialog').close();closeStudyPopup();hideStudyHelp();map.reset();setForm(state.session?.settings||state.settings);persist();render();$('#settings-form').scrollIntoView({block:'start'});form.elements.mapScope.focus({preventScroll:true});}
 
 function history() {
   const host = $('#history-content'); host.replaceChildren();
@@ -348,7 +334,7 @@ try {
   persist();
   await refreshMap(state.session?.settings || state.settings);
   if (state.session?.status === 'graded') state = recordResult(state, state.session);
-  form.addEventListener('change', async event => { state.settings = readSettings(); if(!state.settings.includeIslands && state.settings.region === '39') { state.settings.region = catalog.defaultProvinceId; form.elements.region.value = state.settings.region; } selectedId = null; if(event.target.name !== 'centerChoice') renderCenterChoices(state.settings); else $('#center-note').textContent = '중심 도시 제외 목록을 변경했습니다.'; updateScopeNote(); persist(); if (['region','field','excludeCenters','centerChoice','mapScope','includeIslands'].includes(event.target.name)) await refreshMap(state.settings); });
+  form.addEventListener('change',async event=>{const running=Boolean(state.session);state.settings=readSettings();if(!state.settings.includeIslands&&state.settings.region==='39'){state.settings.region=catalog.defaultProvinceId;form.elements.region.value=state.settings.region;}popupOpen=false;hideStudyHelp();selectedId=null;if(['audioFeedback','hints'].includes(event.target.name)&&state.session){state.session.settings={...state.session.settings,[event.target.name]:state.settings[event.target.name]};persist();render();return;}if(running)state.session=null;renderCenterChoices(state.settings);updateScopeNote();persist();await refreshMap(state.settings);if(running)start(state.settings);});
   form.addEventListener('submit', event => { event.preventDefault(); start(); });
   $('#submit-game').addEventListener('click', () => submit());
   for(const [id,action] of [['modal-retry',()=>retry(true)],['modal-new',()=>start(state.session.settings,state.session.questions.map(q=>q.id))],['modal-settings',settingsScreen]]) $('#' + id).addEventListener('click',()=>{ $('#result-dialog').close(); action(); });
@@ -365,7 +351,7 @@ try {
   $('#reset-view').addEventListener('click', () => { map.reset(); renderMap(); });
   $('#show-names').addEventListener('change', renderMap);
   $('#show-correct').addEventListener('change', renderMap);
-  $('#answer-map').addEventListener('click', () => { $('#show-correct').checked = true; renderMap(); $('#game-map').scrollIntoView({ block: 'center' }); });
+  $('#answer-map').addEventListener('click', () => {$('#result-dialog').close(); $('#show-correct').checked = true; renderMap(); $('#game-map').scrollIntoView({ block: 'center' }); });
   $('#open-history').addEventListener('click', history);
   $('#open-help').addEventListener('click', () => $('#help-dialog').showModal());
   document.querySelectorAll('[data-close]').forEach(button => button.addEventListener('click', () => $('#' + button.dataset.close).close()));
@@ -390,3 +376,19 @@ try {
 document.addEventListener('game-tab-change',e=>{if(e.detail==='study')map?.drawView();});
 document.addEventListener('game-full-map',()=>{map?.reset();});
 document.getElementById('modal-menu').addEventListener('click',()=>{document.getElementById('result-dialog').close();document.getElementById('open-main-menu').click();});
+
+function closeStudyPopup(){popupOpen=false;$('#answer-card').hidden=true;}
+function studyReviewIds(){const session=state?.session;if(!session)return [];return session.questions.filter(q=>(session.mistakes?.[q.id]||0)>0||session.answers[q.id]!==q.id||session.help?.[q.id]?.answer||session.priorHelp?.[q.id]?.answer).map(q=>q.id);}
+function positionStudyPopup(){if(!popupOpen||!map)return;const box=$('#study-map-shell').getBoundingClientRect(),region=map.regions.get(selectedId);if(!region)return;const matrix=map.svg.getScreenCTM();if(!matrix)return;const pt=new DOMPoint(...(region.seat?.svg||region.anchor.svg)).matrixTransform(matrix),popup=$('#answer-card'),width=Math.min(420,box.width-104),height=Math.min(320,box.height-24);popup.style.width=width+'px';popup.style.maxHeight=height+'px';const h=Math.min(popup.scrollHeight,height);popup.style.left=Math.max(8,Math.min(box.width-width-96,pt.x-box.left-width/2))+'px';popup.style.top=Math.max(8,Math.min(box.height-h-8,pt.y-box.top+15))+'px';}
+function updateStudyTools(){const session=state?.session,active=Boolean(session&&selectedId&&session.questions.some(q=>q.id===selectedId));for(const kind of ['hint','answer1','answer2']){$('#study-'+kind).disabled=!session||(kind!=='answer2'&&!active)||(kind==='hint'&&!session.settings.hints);$('#study-'+kind).setAttribute('aria-pressed',String(studyHelpMode===kind));}if(map){$('#zoom-in').disabled=map.view.size<=200;$('#zoom-out').disabled=map.view.size>=1000;}}
+function renderStudyScore(){const session=state.session,ids=session?.activeIds||[],correct=ids.filter(id=>session.answers[id]===id).length,wrong=ids.filter(id=>session.answers[id]!==id&&session.mistakes?.[id]>0).length;for(const [k,v] of Object.entries({total:ids.length,correct,wrong,unanswered:ids.length-correct-wrong,accuracy:correct+wrong?Math.round(correct/(correct+wrong)*100)+'%':'0%'}))$('#study-'+k).textContent=v;$('#study-restart').disabled=!session;$('#study-review').disabled=!session||session.status!=='graded'||!studyReviewIds().length;$('#study-result').disabled=session?.status!=='graded';updateStudyTools();}
+function hideStudyHelp(){studyHelpMode=null;$('#study-map-shell').querySelector('.study-help')?.remove();$('#study-map-shell').querySelectorAll('.study-help-number').forEach(n=>n.remove());if(state)updateStudyTools();}
+function toggleStudyHelp(kind){const session=state.session;if(!session)return;const previous=studyHelpMode;hideStudyHelp();closeStudyPopup();if(previous===kind)return;const matrix=map.svg.getScreenCTM(),box=$('#game-map').getBoundingClientRect(),questions=session.questions.filter(q=>{if(kind!=='answer2')return q.id===selectedId;const r=map.regions.get(q.id);if(!r||!matrix)return false;const p=new DOMPoint(...(r.seat?.svg||r.anchor.svg)).matrixTransform(matrix);return p.x>=box.left&&p.x<=box.right&&p.y>=box.top&&p.y<=box.bottom;});if(!questions.length){notice('문제를 먼저 선택하세요.');return;}studyHelpMode=kind;session.help||={};const help=document.createElement('section');help.className='study-help';help.setAttribute('aria-live','polite');const title=document.createElement('strong');title.textContent=kind==='hint'?'선택 문제 초성':kind==='answer1'?'선택 문제 정답':`화면 안 ${questions.length}문제 정답`;help.append(title);const list=document.createElement('ol');for(const q of questions){session.help[q.id]={...session.help[q.id],[kind==='hint'?'hint':'answer']:true};const li=document.createElement('li');li.textContent=kind==='hint'?firstConsonant(byId.get(q.id).baseName||byId.get(q.id).name):byId.get(q.id).name;list.append(li);if(kind==='answer2'){const r=map.regions.get(q.id),pt=new DOMPoint(...(r.seat?.svg||r.anchor.svg)).matrixTransform(matrix),n=document.createElement('span');n.className='beach-help-number study-help-number';n.textContent=String(list.children.length);n.style.left=pt.x-box.left+'px';n.style.top=pt.y-box.top+'px';n.setAttribute('aria-hidden','true');$('#study-map-shell').append(n);}}help.append(list);$('#study-map-shell').append(help);persist();updateStudyTools();}
+for(const kind of ['hint','answer1','answer2'])$('#study-'+kind).addEventListener('click',()=>toggleStudyHelp(kind));
+$('#study-popup-close').onclick=closeStudyPopup;$('#study-feedback').tabIndex=-1;
+$('#study-restart').onclick=()=>{if(state.session)start(state.session.settings,state.session.questions.map(q=>q.id));};$('#study-review').onclick=()=>retry(true);$('#study-result').onclick=()=>{if(state.session?.status==='graded'){$('#study-report-host').hidden=true;$('#result-dialog').showModal();}};$('#modal-report').onclick=()=>{$('#study-report-host').hidden=!$('#study-report-host').hidden;};$('#modal-view').onclick=()=>$('#result-dialog').close();
+document.addEventListener('pointerdown',e=>{if(popupOpen&&!e.target.closest('#answer-card,.question-marker,#question-list,.park-side-tools'))closeStudyPopup();});
+document.addEventListener('game-tab-change',e=>{if(e.detail!=='study'){closeStudyPopup();hideStudyHelp();$('#result-dialog').close();}});
+$('#answer-card').addEventListener('keydown',e=>{if(e.key==='Escape'){closeStudyPopup();return;}const items=[...$('#options button:not(:disabled)')],i=items.indexOf(document.activeElement);if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();items[e.key==='Home'?0:e.key==='End'?items.length-1:(i+(e.key==='ArrowDown'?1:-1)+items.length)%items.length]?.focus();}});
+
+$('#modal-all').onclick=()=>retry(false);

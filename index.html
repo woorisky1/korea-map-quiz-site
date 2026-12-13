@@ -7,11 +7,11 @@
   <meta name="description" content="관광통역안내사를 위한 시·도별 지명과 관광자원 지도 학습 게임">
   <link rel="icon" href="data:,">
   <title>지도 게임 · Korea Map Quiz</title>
-  <link rel="stylesheet" href="style.css?v=6b366eb888aedaf1984dcac467476ce9796a94c7">
-  <script type="module" src="src/app.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7"></script>
-  <script type="module" src="src/park-game.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7"></script>
-  <script type="module" src="src/beach-game.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7"></script>
-<meta name="app-build" content="6b366eb888aedaf1984dcac467476ce9796a94c7">
+  <link rel="stylesheet" href="style.css?v=47d251dfed552f28868647982a899a800bf6a12f">
+  <script type="module" src="src/app.js?v=47d251dfed552f28868647982a899a800bf6a12f"></script>
+  <script type="module" src="src/park-game.js?v=47d251dfed552f28868647982a899a800bf6a12f"></script>
+  <script type="module" src="src/beach-game.js?v=47d251dfed552f28868647982a899a800bf6a12f"></script>
+<meta name="app-build" content="47d251dfed552f28868647982a899a800bf6a12f">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
@@ -22,15 +22,8 @@
   <nav class="game-tabs" role="tablist" aria-label="지도와 관광자원 게임"><button id="tab-study" role="tab" aria-selected="true" aria-controls="study-app">학습 지도</button><button id="tab-park" role="tab" aria-selected="false" aria-controls="park-panel" tabindex="-1">국립공원 게임</button><button id="tab-beach" role="tab" aria-selected="false" aria-controls="beach-panel" tabindex="-1">해수욕장 게임</button></nav>
   <main id="main"><div id="study-app" role="tabpanel" aria-labelledby="tab-study">
     <div id="notice" class="notice" role="status" hidden></div>
-    <section id="setup-section" class="setup-section">
-      <div class="card map-card">
-        <div class="map-toolbar"><label><input id="show-names" type="checkbox" checked> 지명 표시</label><div><button id="zoom-out" aria-label="지도 축소">−</button><button id="zoom-in" aria-label="지도 확대">＋</button><button id="reset-view">지도 맞춤</button></div></div>
-        <p class="map-help muted small" id="map-help">작은 지명은 확대해서 확인하세요. 지도를 드래그하면 이동합니다.</p>
-        <div id="game-map" class="map-container" aria-label="강원특별자치도 학습 지도" aria-busy="true"></div>
-        <div id="map-legend" class="legend" hidden><span><i class="correct-swatch"></i> 첫시도 정답</span><span><i class="wrong-swatch"></i> 오답 경험·미입력</span><label><input id="show-correct" type="checkbox"> 지도에 실제 정답 표시</label></div>
-        <p id="map-source" class="map-source">국가데이터처 SGIS · 경계 2025.06.30 · 명칭·코드 대조 2026.11.11<br>최신 경계선 검증 전 학습용 지도입니다. 표시점은 지명 배치용입니다.</p>
-      </div>
-      <form id="settings-form" class="card settings-card">
+    <div class="park-heading"><h1>학습 지도</h1><span class="park-badge">지역·관광자원 학습</span></div><section id="setup-section" class="setup-section">
+      <form id="settings-form" class="card settings-card park-settings">
         <h2>오늘의 학습 설정</h2>
         <div class="form-grid"><label class="wide">지도 범위<select name="mapScope"><option value="province">시·도 지도</option><option value="national">대한민국 전국 지도</option></select></label>
           <label>시·도<select id="setting-region" name="region"><option value="32">강원특별자치도</option></select></label>
@@ -39,7 +32,7 @@
           <label>난이도<select name="difficulty"><option value="beginner">초급 · 다양한 선택지</option><option value="intermediate">중급 · 비슷한 유형 우선</option><option value="advanced">고급 · 가까운 지역 우선</option></select></label>
           <label class="wide">출제 순서<select name="order"><option value="random">무작위</option><option value="sequential">순서대로</option><option value="wrong">누적 오답이 많은 순서</option></select></label>
         </div>
-        <div class="toggles"><label><input type="checkbox" name="includeIslands"> 제주·주요 섬 포함</label><label><input type="checkbox" name="audioFeedback" checked> 오답 알림음</label><label><input type="checkbox" name="shuffleOptions" checked> 선택지 섞기</label><label><input type="checkbox" name="hints" checked> 힌트 사용</label><label><input type="checkbox" name="timed"> 시간제한</label><label><input type="checkbox" name="excludeCenters" checked> 중심 도시 제외</label></div>
+        <div class="toggles"><label><input type="checkbox" name="includeIslands"> 제주·주요 섬 포함</label><label><input type="checkbox" name="audioFeedback" checked> 효과음</label><label><input type="checkbox" name="shuffleOptions" checked> 선택지 섞기</label><label><input type="checkbox" name="hints" checked> 힌트 사용</label><label><input type="checkbox" name="timed"> 시간제한</label><label><input type="checkbox" name="excludeCenters" checked> 중심 도시 제외</label></div>
         <p id="center-note" class="muted small"></p>
         <details id="center-settings"><summary>중심 도시 제외 목록 변경</summary><p class="muted small">익숙한 도시를 직접 선택하세요. 기본 목록은 학습 편의를 위한 추천입니다.</p><div id="center-choices" class="center-choices"></div></details>
         <p id="gunwi-note" class="muted small" hidden>군위군은 2023년 7월 1일 대구광역시로 편입됐습니다. 대구 지도를 선택하면 군위군을 학습할 수 있습니다. <a href="https://council.daegu.go.kr/attach/bbs/policy/ab1d67791a2dee7056a026263d27ccf9.pdf" target="_blank" rel="noopener">소속 확인 자료</a></p>
@@ -56,8 +49,15 @@
       <progress id="answer-progress" value="0" max="10" aria-label="답 입력 진행률"></progress>
     </section>
 
-    <section class="board" aria-label="지도 학습 화면">
-      <aside id="answer-card" class="card answer-card">
+    <div id="study-scoreboard" class="park-scoreboard"><span>전체 <strong id="study-total">0</strong></span><span>정답 <strong id="study-correct">0</strong></span><span>오답 <strong id="study-wrong">0</strong></span><span>미응답 <strong id="study-unanswered">0</strong></span><span>정답률 <strong id="study-accuracy">0%</strong></span><div class="park-round-actions"><button id="study-restart">같은 설정으로 다시하기</button><button id="study-review" disabled>틀렸던 문제 다시 풀기</button><button id="study-result" disabled>결과 보기</button></div></div><p id="study-feedback" class="park-feedback" role="status"></p><section class="board" aria-label="지도 학습 화면">      <div class="card map-card">
+        <div class="map-toolbar"><label><input id="show-names" type="checkbox" checked> 지명 표시</label></div>
+        <p class="map-help muted small" id="map-help">작은 지명은 확대해서 확인하세요. 지도를 드래그하면 이동합니다.</p>
+        <div id="study-map-shell" class="park-canvas study-map-shell"><div id="game-map" class="map-container" aria-label="학습 지도" aria-busy="true"></div><div class="park-side-tools" aria-label="학습 지도 조작"><button id="zoom-in" aria-label="지도 확대">+</button><button id="zoom-out" aria-label="지도 축소">−</button><button id="reset-view">전체지도</button><button id="study-hint" aria-pressed="false" disabled>힌트보기</button><button id="study-answer1" aria-pressed="false" disabled>정답보기1</button><button id="study-answer2" aria-pressed="false" disabled>정답보기2</button></div></div>
+        <div id="map-legend" class="legend" hidden><span><i class="correct-swatch"></i> 정답 ✓</span><span><i class="wrong-swatch"></i> 미입력</span><label><input id="show-correct" type="checkbox"> 지도에 실제 정답 표시</label></div>
+        <p id="map-source" class="map-source">국가데이터처 SGIS · 경계 2025.06.30 · 명칭·코드 대조 2026.11.11<br>최신 경계선 검증 전 학습용 지도입니다. 표시점은 지명 배치용입니다.</p>
+      </div>
+
+      <aside id="answer-card" class="card answer-card park-choices" aria-label="학습 문제 답 선택" hidden><button id="study-popup-close" aria-label="답 선택 닫기">×</button>
         <div id="study-message"><p class="eyebrow">먼저 살펴보기</p><h2 id="study-name">강원 18개 시군</h2><p>지도를 눌러 지역을 살펴보세요. 준비가 되면 위에서 학습을 시작하세요.</p><p class="muted small">문제를 푸는 동안에는 지명을 숨기며 맞는 지명을 고르면 이름이 표시됩니다.</p></div>
         <div id="question-panel" hidden>
           <p id="question-number" class="eyebrow"></p><h2 id="answer-title">지역을 선택하세요</h2>
@@ -106,8 +106,8 @@
   <dialog id="main-menu-dialog" aria-labelledby="main-menu-title"><h2 id="main-menu-title">전체메뉴</h2><p>학습할 게임을 선택하세요.</p><div class="main-menu-choices"><button data-game-choice="park">국립공원 게임</button><button data-game-choice="beach">해수욕장 게임</button><button data-game-choice="study">학습 지도</button></div></dialog>
   <dialog id="beach-result-dialog" aria-labelledby="beach-result-title"><h2 id="beach-result-title">해수욕장 학습을 마쳤습니다</h2><p id="beach-summary"></p><div class="park-result-actions"><button id="beach-report-toggle">결과 리포트</button><button id="beach-result-new">같은 설정으로 다시하기</button><button id="beach-result-review">틀린 것만 다시하기</button><button id="beach-result-settings">처음 설정으로</button><button id="beach-result-menu">전체메뉴</button><button id="beach-close">지도 보기</button></div><section id="beach-report" hidden><h3>문항별 결과</h3><div class="park-report-scroll"><table><thead><tr><th>해수욕장</th><th>소재지</th><th>첫 답안</th><th>마지막 답안</th><th>정답</th><th>오답 횟수</th><th>도움 사용</th></tr></thead><tbody id="beach-report-rows"></tbody></table></div></section></dialog>
   <dialog id="park-result-dialog" aria-labelledby="park-result-title"><h2 id="park-result-title">국립공원 학습을 마쳤습니다</h2><p id="park-result-summary"></p><div class="park-result-actions"><button id="park-result-report">결과 리포트</button><button id="park-result-new">같은 설정으로 다시하기</button><button id="park-result-retry">틀린 것만 다시하기</button><button id="park-result-settings">처음 설정으로</button><button id="park-result-menu">전체메뉴</button><button id="park-result-close">지도 보기</button></div><section id="park-report" hidden><h3>문항별 결과</h3><p class="small">첫 시도와 마지막 답안을 구분합니다. 오답 횟수는 선택한 횟수입니다.</p><div class="park-report-scroll"><table><thead><tr><th>공원</th><th>첫 답안</th><th>마지막 답안</th><th>정답</th><th>오답 횟수</th></tr></thead><tbody id="park-report-rows"></tbody></table></div></section></dialog>
-  <dialog id="result-dialog" aria-labelledby="modal-title"><h2 id="modal-title">학습을 마쳤습니다</h2><p id="modal-summary"></p><div class="modal-actions"><button id="modal-retry" class="primary">틀린 문제 다시 풀기</button><button id="modal-new">이 설정으로 다시 풀기</button><button id="modal-menu">전체메뉴</button><button id="modal-settings">설정으로 돌아가기</button></div></dialog>
+  <dialog id="result-dialog" aria-labelledby="modal-title"><h2 id="modal-title">학습을 마쳤습니다</h2><p id="modal-summary"></p><div class="modal-actions"><button id="modal-retry" class="primary">틀린 문제 다시 풀기</button><button id="modal-all">같은 문제 전체 다시</button><button id="modal-new">이 설정으로 다시 풀기</button><button id="modal-report">결과 리포트</button><button id="modal-view">지도 보기</button><button id="modal-menu">전체메뉴</button><button id="modal-settings">설정으로 돌아가기</button></div></dialog>
   <dialog id="history-dialog"><div class="dialog-heading"><h2>나의 학습 기록</h2><button data-close="history-dialog">닫기</button></div><div id="history-content"></div><button id="export-records">기록 JSON 백업</button></dialog>
-  <dialog id="help-dialog"><div class="dialog-heading"><h2>사용 방법</h2><button data-close="help-dialog">닫기</button></div><ol><li>학습 범위·문제 수를 정하고 시작하세요.</li><li>지도 지역이나 군청 점을 누르고 같은 범위·분야의 최대 15개 선택지에서 고르세요. 정답만 입력되고 오답은 재선택합니다.</li><li>모두 입력하면 제출하세요. 결과에서 오답만 다시 풀면 기존 정답은 유지됩니다.</li></ol><p>모바일은 선택지가 3열로 바뀝니다. 작은 지역은 지도 확대 또는 문제 목록으로 선택하세요.</p><p>난이도는 오답 선택지 구성과 시간제한 사용 시 문제당 시간(초급 60초·중급 45초·고급 30초)을 바꿉니다. 힌트는 내부 라벨점 기준의 대략적인 방향이며 정확한 도심 위치는 아닙니다.</p><p>시간제한 사용 시 제한시간이 지나면 미입력 문항도 오답으로 자동 채점합니다. 문제 수가 범위 내 데이터보다 많으면 전체 지역 수만큼 출제합니다.</p><p>분야별 등록 자료 수는 시·도마다 다릅니다. 관광자원은 국립공원공단 경관자원 원본의 지점 좌표이며 이름에 따른 분류입니다. 모든 관광자원·국립공원·유산의 완전한 목록은 아닙니다.</p></dialog>
+  <dialog id="help-dialog"><div class="dialog-heading"><h2>사용 방법</h2><button data-close="help-dialog">닫기</button></div><ol><li>학습 범위·문제 수를 정하고 시작하세요.</li><li>지도 지역이나 군청 점을 누르고 같은 범위·분야의 최대 15개 선택지에서 고르세요. 정답만 입력되고 오답은 재선택합니다.</li><li>모든 문제를 맞히면 결과창이 자동으로 열립니다. 첫 시도 기록과 최종 답안을 리포트에서 확인하고 복습할 수 있습니다.</li></ol><p>모바일은 선택지가 3열로 바뀝니다. 작은 지역은 지도 확대 또는 문제 목록으로 선택하세요.</p><p>난이도는 오답 선택지 구성과 시간제한 사용 시 문제당 시간(초급 60초·중급 45초·고급 30초)을 바꿉니다. 힌트보기는 선택 문제의 첫 초성, 정답보기1은 선택 정답, 정답보기2는 화면 안 문제 정답을 잠시 표시합니다. 다시 누르면 숨기며 답안은 자동 입력하지 않습니다.</p><p>시간제한 사용 시 제한시간이 지나면 미입력 문항도 오답으로 자동 채점합니다. 문제 수가 범위 내 데이터보다 많으면 전체 지역 수만큼 출제합니다.</p><p>분야별 등록 자료 수는 시·도마다 다릅니다. 관광자원은 국립공원공단 경관자원 원본의 지점 좌표이며 이름에 따른 분류입니다. 모든 관광자원·국립공원·유산의 완전한 목록은 아닙니다.</p></dialog>
 </body>
 </html>

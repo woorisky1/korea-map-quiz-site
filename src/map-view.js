@@ -28,7 +28,7 @@ export class MapView {
     this.minSize = 200;
     const wheelTarget = container.closest('.park-canvas') || container;
     this.listen(wheelTarget, 'wheel', event => {
-      if(event.ctrlKey || event.target.closest('.park-choices,.park-side-tools,.beach-help,dialog,select,input,textarea'))return;
+      if(event.ctrlKey || event.target.closest('.park-choices,.park-side-tools,.beach-help,.study-help,dialog,select,input,textarea'))return;
       if(!event.deltaY)return;event.preventDefault();
       const delta=event.deltaY*(event.deltaMode===1?16:event.deltaMode===2?wheelTarget.clientHeight:1);
       this.wheelDelta=(this.wheelDelta||0)+delta;this.wheelPoint=[event.clientX,event.clientY];
@@ -37,7 +37,7 @@ export class MapView {
     let drag = null, suppressClick = false;
     const select = event => {
       const id = event.target.closest('[data-region-id]')?.dataset.regionId;
-      if (id && this.regions.has(id) && (!this.session || this.session.questions.some(q => q.id === id))) onSelect(id);
+      if (id && this.regions.has(id) && (!this.session || this.session.questions.some(q => q.id === id))) onSelect(id,event);
     };
     this.listen(this.svg, 'click', event => { if (!suppressClick) select(event); });
     this.listen(this.svg, 'keydown', event => {
@@ -81,9 +81,8 @@ export class MapView {
   }
 
   resizeDots() {
-    const width = this.svg.getBoundingClientRect().width;
-    if (!width) return;
-    for (const dot of this.svg.querySelectorAll('.seat-dot,.resource-dot')) dot.setAttribute('r', 3 * this.view.size / width);
+    const matrix=this.svg.getScreenCTM(),scale=matrix&&Math.hypot(matrix.a,matrix.b);if(!scale)return;
+    for(const dot of this.svg.querySelectorAll('.seat-dot,.resource-dot'))dot.setAttribute('r',3/scale);
   }
 
   zoomAt(factor,clientX,clientY) {
@@ -116,8 +115,9 @@ export class MapView {
         path.setAttribute('role','button'); path.setAttribute('tabindex','0');
         path.setAttribute('aria-label', session ? '문제 지역 선택' : '지역 선택');
       }
-      path.style.fill = graded && questionIds.has(id) ? (session.answers[id] === id && !session.mistakes?.[id] ? '#8FD19E' : '#F28B82')
-        : id === selectedId ? '#FFE08A' : '#fff';
+      const correct=session?.answers[id]===id,wrong=session?.mistakes?.[id]>0&&!correct;
+      path.style.fill = !graded&&correct?'#B9E8C5':!graded&&wrong?'#FFB6AE':graded && questionIds.has(id) ? (session.answers[id] === id ? '#B9E8C5' : '#FFB6AE')
+        : id === selectedId ? '#FFE08A' : this.container.id==='game-map'?'#F2F7E9':'#fff';
     }
     this.layer.replaceChildren();
     this.references.replaceChildren();
@@ -142,7 +142,7 @@ export class MapView {
       }
       occupied.push({ x: mx, y: my, width });
       const correct = session?.answers[question.id] === question.id;
-      const fill = graded ? (correct ? '#8FD19E' : '#F28B82') : selectedId === question.id ? '#FFE08A' : '#fff';
+      const fill = graded ? (correct ? '#B9E8C5' : '#FFB6AE') : selectedId === question.id ? '#FFE08A' : '#fff';
       const chosen = session?.answers[question.id];
       const group = element('g', { 'data-region-id': question.id, class: reference ? 'reference-marker' : 'question-marker', role: reference ? 'img' : 'button', tabindex: reference ? '-1' : '0',
         'aria-label': session ? `문제 ${index + 1}${chosen ? ', 선택한 답 ' + this.answerNames.get(chosen) : ', 미입력'}` : showNames ? region.name : '지역 선택',
@@ -150,7 +150,7 @@ export class MapView {
       if (label && region.field !== 'administration' && Math.hypot(mx-x,my-y)>15) group.append(element('line',{x1:x,y1:y,x2:mx,y2:my,stroke:'#999','stroke-width':.7,'pointer-events':'none'}));
       if (region.seat || region.field !== 'administration') {
         const point = region.seat?.svg || region.anchor.svg;
-        group.append(element('circle', { cx:point[0], cy:point[1], r:3, fill:'#3498DB', stroke:'none', class:region.seat ? 'seat-dot' : 'resource-dot' }));
+        group.append(element('circle', { cx:point[0], cy:point[1], r:3, fill:correct?'#198754':session?.mistakes?.[question.id]>0?'#D94C4C':'#3498DB', stroke:'none', class:region.seat ? 'seat-dot' : 'resource-dot' }));
       }
       if (label) group.append(element('text', { x: mx, y: my, 'text-anchor': 'middle', 'dominant-baseline': 'central',
         style: `font:600 ${label === '?' ? 23 : 17}px system-ui,sans-serif;stroke:#fff;stroke-width:3px;paint-order:stroke;fill:${reference ? '#555' : '#000'};pointer-events:none` }, label));

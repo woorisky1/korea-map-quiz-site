@@ -1,5 +1,5 @@
-import {ParkMap} from './park-map.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {beachClusters,beachIcon} from './beach-logic.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import {ParkMap} from './park-map.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {beachClusters,beachIcon} from './beach-logic.js?v=47d251dfed552f28868647982a899a800bf6a12f';
 export class BeachMap extends ParkMap{
  constructor(canvas,markup,catalog,onPick,onClose,onGroup){super(canvas,markup,catalog,onPick,onClose);this.surface.minSize=60;this.onGroup=onGroup;this.groups=document.createElement('div');this.groups.className='beach-clusters';this.overlay.append(this.groups);for(const {node,label} of this.pins.values()){node.classList.add('beach-pin');node.dataset.beachId=node.dataset.parkId;node.innerHTML=beachIcon();node.append(label);}this.fitIds(catalog.parks.map(p=>p.id),true);}
  position(){if(!this.groups)return;const box=this.canvas.getBoundingClientRect();if(!box.width)return;const active=this.round?.activeIds||this.catalog.parks.map(p=>p.id),points=[];this.groups.replaceChildren();this.leaders.replaceChildren();

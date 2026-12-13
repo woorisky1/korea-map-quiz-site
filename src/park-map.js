@@ -1,5 +1,5 @@
-import {MapView} from './map-view.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {parkIcon} from './park-icons.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import {MapView} from './map-view.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {parkIcon} from './park-icons.js?v=47d251dfed552f28868647982a899a800bf6a12f';
 
 export class ParkMap {
  constructor(canvas,markup,catalog,onPick,onClose) {

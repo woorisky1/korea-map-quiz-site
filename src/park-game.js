@@ -1,7 +1,7 @@
-import {activateGame,openMainMenu} from './game-tabs.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {playQuizSound} from './quiz-audio.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {ParkMap} from './park-map.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
-import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=6b366eb888aedaf1984dcac467476ce9796a94c7';
+import {activateGame,openMainMenu} from './game-tabs.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {playQuizSound} from './quiz-audio.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {ParkMap} from './park-map.js?v=47d251dfed552f28868647982a899a800bf6a12f';
+import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=47d251dfed552f28868647982a899a800bf6a12f';
 
 const $=s=>document.querySelector(s),panel=$('#park-panel');
 const asset=p=>{const sha=document.querySelector('meta[name=app-build]')?.content;return p+(sha?'?v='+encodeURIComponent(sha):'');};
