@@ -1,4 +1,4 @@
-import {BeachMap} from './beach-map.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
+import {BeachMap} from './beach-map.js?v=04f2212aba5f288ed1f0563ea273d105e983f84a';
 
 // SVG is scenery only. Use the same HTML-button overlay as the park/beach maps.
 export class StudyMap extends BeachMap {

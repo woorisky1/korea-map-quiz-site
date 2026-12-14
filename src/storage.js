@@ -1,4 +1,5 @@
-import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
+import {TOPICS} from './study-topics.js?v=04f2212aba5f288ed1f0563ea273d105e983f84a';
+import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=04f2212aba5f288ed1f0563ea273d105e983f84a';
 
 export const STORAGE_KEY = 'korea-map-quiz:v1';
 export const emptyState = () => ({ version: 1, settings: { ...DEFAULT_SETTINGS }, session: null, history: [], stats: {} });
@@ -29,7 +30,7 @@ export function validateSession(session, regions) {
   for(const records of [session.firstAnswers||{},session.priorFirstAnswers||{}])if(typeof records!=='object'||Array.isArray(records)||Object.entries(records).some(([id,a])=>!session.questions.find(q=>q.id===id)?.options.includes(a)))return null;
   const safe = { ...session, settings: normalizeSettings(session.settings, regions) };
   if (session.dataVersion === 'korea-learning-v4') {
-    const allowed = new Set(optionPool(regions, safe.settings).map(r=>r.id));
+    const allowed = new Set(optionPool(regions, {...safe.settings,legacyDistricts:session.settings?.questionPolicy!==2}).map(r=>r.id));
     if (!session.questions.every(q=>allowed.has(q.id) && q.options.every(id=>allowed.has(id)))) return null;
   }
   if (safe.status === 'graded') {
@@ -50,6 +51,12 @@ export function loadState(storage, regions) {
     state.settings = normalizeSettings(saved.settings, regions);
     if(saved.display&&typeof saved.display==='object')state.display=Object.fromEntries(['provinceBorders','countyBorders','names','seats','metroDistricts'].filter(k=>typeof saved.display[k]==='boolean').map(k=>[k,saved.display[k]]));
     state.session = validateSession(saved.session, regions);
+    state.topic=Object.hasOwn(TOPICS,saved.topic)?saved.topic:null;
+    state.topics={};
+    for(const key of Object.keys(TOPICS)){
+      const entry=saved.topics?.[key];
+      if(entry&&typeof entry==='object'){try{state.topics[key]={settings:normalizeSettings(entry.settings||{},regions),session:validateSession(entry.session,regions)};}catch{/* Reject only the damaged topic; keep other rounds and history. */}}
+    }
     if (Array.isArray(saved.history)) state.history = saved.history.filter(r => typeof r.id === 'string'
       && Number.isFinite(r.score) && r.score >= 0 && r.score <= 100 && Number.isFinite(r.submittedAt)).slice(-100);
     if (saved.stats && typeof saved.stats === 'object') {

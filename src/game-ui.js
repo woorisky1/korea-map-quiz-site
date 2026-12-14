@@ -1,4 +1,4 @@
-import {firstConsonant} from './beach-logic.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
+import {firstConsonant} from './beach-logic.js?v=04f2212aba5f288ed1f0563ea273d105e983f84a';
 
 export const asset = path => {const sha=document.querySelector('meta[name=app-build]')?.content;return path+(sha?'?v='+encodeURIComponent(sha):'');};
 let commonPromise;

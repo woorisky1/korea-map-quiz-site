@@ -1,10 +1,11 @@
+import {matchesField,corePool,isMetroDistrict} from './study-topics.js?v=04f2212aba5f288ed1f0563ea273d105e983f84a';
 export const DEFAULT_SETTINGS = Object.freeze({
   region: 'all', field: 'administration', count: 'all', difficulty: 'beginner',
   order: 'random', shuffleOptions: true, hints: true, timed: false, excludeCenters: true,
   mapScope: 'province', includeIslands: false, audioFeedback: true,
 });
 export const SECONDS_PER_QUESTION = { beginner: 60, intermediate: 45, advanced: 30 };
-export const FIELD_IDS = ['administration','attractions','mountains','waters','temples','heritage','caves','hot_springs','beaches','unesco','unesco_cultural','unesco_natural','mixed'];
+export const FIELD_IDS = ['administration','attractions','mountains','waters','temples','heritage','caves','natural_caves','springs','tradition','heritage_cultural','heritage_natural','hot_springs','beaches','unesco','unesco_cultural','unesco_natural','mixed'];
 
 export function normalizeSettings(input = {}, regions = []) {
   const settings = { ...DEFAULT_SETTINGS, ...input };
@@ -19,6 +20,7 @@ export function normalizeSettings(input = {}, regions = []) {
   settings.mapScope = input.mapScope === 'national' ? 'national' : 'province';
   settings.includeIslands = input.includeIslands === true;
   settings.audioFeedback = input.audioFeedback !== false;
+  settings.studyLevel = input.studyLevel === 'core' ? 'core' : 'all';
   settings.centerIds = [...new Set((Array.isArray(input.centerIds) ? input.centerIds : regions.filter(r => r.isCenter).map(r => r.id))
     .filter(id => regions.some(r => r.id === id && (r.field || 'administration') === 'administration')))];
   if (!FIELD_IDS.includes(settings.field)) settings.field = 'administration';
@@ -40,8 +42,11 @@ export function regionPool(regions, setting) {
 }
 
 export function learningPool(regions, settings) {
-  return regionPool(regions, settings.mapScope === 'national' ? 'all' : settings.region).filter(r => settings.includeIslands || !r.isIsland).filter(r => settings.field === 'mixed'
-    || (r.categories || [r.field || 'administration']).includes(settings.field))
+  const source=settings.studyLevel==='core'?corePool(regions,settings.field):regions;
+  return regionPool(source, settings.mapScope === 'national' ? 'all' : settings.region)
+    .filter(r => settings.legacyDistricts === true || !isMetroDistrict(r))
+    .filter(r => settings.includeIslands || !r.isIsland)
+    .filter(r => matchesField(r,settings.field))
     .filter(r => !(settings.excludeCenters !== false && (settings.centerIds || regions.filter(r => r.isCenter).map(r => r.id)).includes(r.id)));
 }
 
@@ -70,6 +75,7 @@ export function createOptions(target, regions, settings, random = Math.random) {
 
 export function createSession(regions, input, stats = {}, random = Math.random, now = Date.now(), previousIds = []) {
   const settings = normalizeSettings(input, regions);
+  settings.questionPolicy=2;settings.legacyDistricts=false;
   let pool = learningPool(regions, settings);
   if (!pool.length) throw new Error('선택한 범위에 학습할 지역이 없습니다.');
   if (settings.order === 'random') pool = shuffled(pool, random);
