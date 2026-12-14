@@ -44,8 +44,9 @@ export class MapView {
       if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); select(event); }
     });
     const dragTarget=container.closest('.park-canvas')||container;
-    this.listen(dragTarget,'click',event=>{if(suppressClick){event.preventDefault();event.stopImmediatePropagation();}},true);
+    this.listen(dragTarget,'click',event=>{if(suppressClick&&event.detail>0){event.preventDefault();event.stopImmediatePropagation();}},true);
     this.listen(dragTarget, 'pointerdown', event => {
+      suppressClick=false;
       if(event.target.closest('.park-choices,.park-side-tools,.game-help'))return;
       if (!event.isPrimary || event.button !== 0) return;
       suppressClick = false;

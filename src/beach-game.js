@@ -1,9 +1,9 @@
-import {commonMap,decorateMap,displayOptions,tools,resultMenu,reportTable,reportRows,helpLabel,popupClose,positionPopup,legend,HelpPanel,scoreboard} from './game-ui.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
-import {activateGame,openMainMenu} from './game-tabs.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
-import {playQuizSound} from './quiz-audio.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
-import {BeachMap} from './beach-map.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
-import {BEACH_STORAGE_KEY,BEACH_SEAS,beachAreas,beachCatalog,newBeachRound,restoreBeachRound,firstConsonant,recordBeachHelp,beachReviewIds,reviewBeachRound} from './beach-logic.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
-import {parkOptions,chooseParkAnswer,parkScore,parkReport,answerLabel} from './park-logic.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
+import {commonMap,decorateMap,displayOptions,tools,resultMenu,reportTable,reportRows,helpLabel,popupClose,positionPopup,legend,HelpPanel,scoreboard} from './game-ui.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
+import {activateGame,openMainMenu} from './game-tabs.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
+import {playQuizSound} from './quiz-audio.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
+import {BeachMap} from './beach-map.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
+import {BEACH_STORAGE_KEY,BEACH_SEAS,beachAreas,beachCatalog,newBeachRound,restoreBeachRound,firstConsonant,recordBeachHelp,beachReviewIds,reviewBeachRound} from './beach-logic.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
+import {parkOptions,chooseParkAnswer,parkScore,parkReport,answerLabel} from './park-logic.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
 const $=id=>document.getElementById('beach-'+id);
 let full,catalog,round,map,loaded=false,loading=false,anchor=null,storage,selectedId=null,helpMode=null,help;
 scoreboard(document.querySelector('#beach-panel .park-scoreboard'),'beach',['beach-new','beach-review','beach-result']);displayOptions($('settings'),'beach',Object.fromEntries(['sound','names','seats','provinceBorders','countyBorders','metroDistricts'].map(k=>[k,'beach-'+k])));tools($('canvas').querySelector('.park-side-tools'),['beach-in','beach-out','beach-fit','beach-hint','beach-answer1','beach-answer2']);resultMenu($('result-dialog'),['beach-report-toggle','beach-result-new','beach-result-review','beach-result-settings','beach-result-menu','beach-close']);reportTable($('report'),'beach-report-rows');legend(document.querySelector('#beach-panel .park-legend'));

@@ -7,11 +7,11 @@
   <meta name="description" content="관광통역안내사를 위한 시·도별 지명과 관광자원 지도 학습 게임">
   <link rel="icon" href="data:,">
   <title>지도 게임 · Korea Map Quiz</title>
-  <link rel="stylesheet" href="style.css?v=f08e517985036f310ee42e7b63bf31b577f096bb">
-  <script type="module" src="src/app.js?v=f08e517985036f310ee42e7b63bf31b577f096bb"></script>
-  <script type="module" src="src/park-game.js?v=f08e517985036f310ee42e7b63bf31b577f096bb"></script>
-  <script type="module" src="src/beach-game.js?v=f08e517985036f310ee42e7b63bf31b577f096bb"></script>
-<meta name="app-build" content="f08e517985036f310ee42e7b63bf31b577f096bb">
+  <link rel="stylesheet" href="style.css?v=3aa925a59f8222addc02ccab9cc061d93b134a2f">
+  <script type="module" src="src/app.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f"></script>
+  <script type="module" src="src/park-game.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f"></script>
+  <script type="module" src="src/beach-game.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f"></script>
+<meta name="app-build" content="3aa925a59f8222addc02ccab9cc061d93b134a2f">
 </head>
 <body>
   <a class="skip" href="#main">본문으로 이동</a>
@@ -21,17 +21,17 @@
   </header>
   <nav class="game-tabs" role="tablist" aria-label="지도와 관광자원 게임"><button id="tab-study" role="tab" aria-selected="true" aria-controls="study-app">학습 지도</button><button id="tab-park" role="tab" aria-selected="false" aria-controls="park-panel" tabindex="-1">국립공원 게임</button><button id="tab-beach" role="tab" aria-selected="false" aria-controls="beach-panel" tabindex="-1">해수욕장 게임</button></nav>
   <main id="main"><div id="study-app" role="tabpanel" aria-labelledby="tab-study">
-    <div class="park-heading"><h1>학습 지도</h1><span class="park-badge">지역·관광자원 학습</span></div>
+    <div class="park-heading"><h1>학습 지도</h1></div>
     <form id="settings-form" class="park-settings"><div class="park-mode-row">
       <label>지도 범위<select name="mapScope"><option value="province">시·도 지도</option><option value="national">대한민국 전국 지도</option></select></label>
       <label>시·도<select id="setting-region" name="region"></select></label>
       <label>학습 분야<select name="field"></select></label>
       <label>문제 수<select name="count"><option value="5">5개</option><option value="10">10개</option><option value="15">15개</option><option value="30">30개</option><option value="all">전체</option></select></label>
-    </div><details class="game-advanced"><summary>고급 설정</summary><div class="park-mode-row"><label>난이도<select name="difficulty"><option value="beginner">초급 · 다양한 선택지</option><option value="intermediate">중급 · 비슷한 유형 우선</option><option value="advanced">고급 · 가까운 지역 우선</option></select></label><label>출제 순서<select name="order"><option value="random">무작위</option><option value="sequential">순서대로</option><option value="wrong">누적 오답이 많은 순서</option></select></label></div><div class="park-toggles"><label><input name="includeIslands" type="checkbox">제주·주요 섬 포함</label><label><input name="shuffleOptions" type="checkbox" checked>선택지 섞기</label><label><input name="excludeCenters" type="checkbox" checked>중심 도시 제외</label></div><p id="center-note" class="small muted"></p><details id="center-settings"><summary>중심 도시 제외 목록 변경</summary><div id="center-choices" class="center-choices"></div></details></details></form>
+    </div><details class="game-advanced"><summary>고급 설정</summary><div class="park-mode-row"><label>난이도<select name="difficulty"><option value="beginner">초급 · 다양한 선택지</option><option value="intermediate">중급 · 비슷한 유형 우선</option><option value="advanced">고급 · 가까운 지역 우선</option></select></label><label>출제 순서<select name="order"><option value="random">무작위</option><option value="sequential">순서대로</option><option value="wrong">누적 오답이 많은 순서</option></select></label></div><div class="park-toggles"><label><input name="includeIslands" type="checkbox">제주·주요 섬 포함</label><label><input name="shuffleOptions" type="checkbox" checked>선택지 섞기</label><label><input name="excludeCenters" type="checkbox" checked>중심 도시 제외</label></div><p id="center-note" class="small muted"></p><details id="center-settings"><summary>중심 도시 제외 목록 변경</summary><div id="center-choices" class="center-choices"></div></details></details><div class="study-start-row"><p id="study-settings-note" class="small muted" role="status"></p><button id="start-game" type="submit" class="primary" disabled>게임 시작</button></div></form>
     <p id="scope-note" class="small muted"></p><p id="field-note" class="small muted"></p>
     <div id="study-scoreboard" class="park-scoreboard"><span>전체 <strong id="study-total">0</strong></span><span>정답 <strong id="study-correct">0</strong></span><span>오답 <strong id="study-wrong">0</strong></span><span>미응답 <strong id="study-unanswered">0</strong></span><span>정답률 <strong id="study-accuracy">0%</strong></span><div class="park-round-actions"><button id="study-restart">같은 설정으로 다시하기</button><button id="study-review" disabled>틀렸던 문제 다시 풀기</button><button id="study-result" disabled>결과 보기</button></div></div>
-    <p id="study-feedback" class="park-feedback" role="status" tabindex="-1"></p>
-    <div class="park-map-card"><div class="park-map-tools"><span>지역·지점 선택 → 목록 선택 → 즉시 판정</span></div><div id="study-map-shell" class="park-canvas" aria-busy="true" tabindex="-1"><div id="game-map" class="park-map-svg" aria-label="학습 지도" aria-busy="true"></div><div class="park-side-tools"></div><div id="answer-card" class="park-choices" role="listbox" hidden><div id="options"></div></div></div><div id="map-legend"></div></div>
+    <p id="study-progress" role="status">정답 0 / 0</p><p id="study-feedback" class="park-feedback" role="status" tabindex="-1"></p>
+    <div class="park-map-card"><div id="study-map-shell" class="park-canvas" aria-busy="true" tabindex="-1"><div id="game-map" class="park-map-svg" aria-label="학습 지도" aria-busy="true"></div><div class="park-side-tools"></div><div id="answer-card" class="park-choices" role="listbox" hidden><div id="options"></div></div></div><div id="map-legend"></div></div>
     <details class="park-sources"><summary>자료 출처·학습 범위</summary><p id="map-source" class="small muted"></p><p><a href="sources.html">전체 출처</a></p></details>
   </div>
     <section id="park-panel" role="tabpanel" aria-labelledby="tab-park" hidden>

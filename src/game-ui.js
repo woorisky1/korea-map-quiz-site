@@ -1,4 +1,4 @@
-import {firstConsonant} from './beach-logic.js?v=f08e517985036f310ee42e7b63bf31b577f096bb';
+import {firstConsonant} from './beach-logic.js?v=3aa925a59f8222addc02ccab9cc061d93b134a2f';
 
 export const asset = path => {const sha=document.querySelector('meta[name=app-build]')?.content;return path+(sha?'?v='+encodeURIComponent(sha):'');};
 let commonPromise;
@@ -24,7 +24,7 @@ export class ContextLayer{
  destroy(){this.resize.disconnect();this.host.remove();}
 }
 export function popupClose(popup,close){if(popup.querySelector('.popup-close'))return;const b=document.createElement('button');b.type='button';b.className='popup-close';b.textContent='×';b.setAttribute('aria-label','답 선택 닫기');b.onclick=()=>close(true);popup.prepend(b);}
-export function positionPopup(popup,canvas,point){const box=canvas.getBoundingClientRect(),width=Math.min(420,box.width-104),height=Math.min(320,box.height-24);popup.style.width=width+'px';popup.style.maxHeight=height+'px';const h=Math.min(popup.scrollHeight,height);popup.style.left=Math.max(8,Math.min(box.width-width-96,point.x-width/2))+'px';popup.style.top=Math.max(8,Math.min(box.height-h-8,point.y+16+h<box.height?point.y+16:point.y-h-16))+'px';}
+export function positionPopup(popup,canvas,point,{maxWidth=420,maxHeight=320}={}){const box=canvas.getBoundingClientRect(),width=Math.min(maxWidth,box.width-104),height=Math.min(maxHeight,box.height-24);popup.style.width=width+'px';popup.style.maxHeight=height+'px';const h=Math.min(popup.scrollHeight,height);popup.style.left=Math.max(8,Math.min(box.width-width-96,point.x-width/2))+'px';popup.style.top=Math.max(8,Math.min(box.height-h-8,point.y+16+h<box.height?point.y+16:point.y-h-16))+'px';}
 export function legend(host){host.className='park-legend';host.innerHTML='<span><i class="unanswered"></i>미응답</span><span><i class="correct"></i>정답 ✓</span><span><i class="wrong"></i>오답 !</span>';}
 // Every game supplies its own answers/storage; the visible help and toggle rules are shared.
 export class HelpPanel{
