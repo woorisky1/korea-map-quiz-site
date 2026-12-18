@@ -1,6 +1,6 @@
-import {clusterProgress,radialLayout} from './cluster-layout.js?v=3be434e445bebad338dae0ab9af5c681e7e9bb7f';
-import {ParkMap} from './park-map.js?v=3be434e445bebad338dae0ab9af5c681e7e9bb7f';
-import {beachClusters,beachIcon} from './beach-logic.js?v=3be434e445bebad338dae0ab9af5c681e7e9bb7f';
+import {clusterProgress,radialLayout} from './cluster-layout.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
+import {ParkMap} from './park-map.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
+import {beachClusters,beachIcon} from './beach-logic.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
 export class BeachMap extends ParkMap{
  constructor(canvas,markup,catalog,onPick,onClose,onGroup){super(canvas,markup,catalog,onPick,onClose);this.surface.minSize=.1;this.onGroup=onGroup;this.clusterPages=new Map();this.groups=document.createElement('div');this.groups.className='beach-clusters';this.overlay.append(this.groups);for(const {node,label} of this.pins.values()){node.classList.add('beach-pin');node.dataset.beachId=node.dataset.parkId;node.innerHTML=beachIcon();node.append(label);}this.fitIds(catalog.parks.map(p=>p.id),true);}
  position(){if(!this.groups)return;const box=this.canvas.getBoundingClientRect();if(!box.width)return;const active=this.round?.activeIds||this.catalog.parks.map(p=>p.id),points=[];this.groups.replaceChildren();this.leaders.replaceChildren();if(this.radialView!==JSON.stringify(this.surface.view)){this.openClusterKey=null;this.closedClusters=new Set();this.radialView=JSON.stringify(this.surface.view);}const occupied=[];
@@ -11,7 +11,7 @@ export class BeachMap extends ParkMap{
    const key=group.map(p=>p.id).sort().join('|'),progress=clusterProgress(group,this.round?.answers),b=document.createElement('button');
    b.type='button';b.className='beach-cluster cluster-progress';b.textContent=progress.correct+'/'+progress.total;b.dataset.ids=group.map(p=>p.id).join(',');b.dataset.progress=progress.state;
    const pageSize=6,pages=Math.ceil(group.length/pageSize),page=Math.min(this.clusterPages.get(key)||0,pages-1),selected=group.slice(page*pageSize,(page+1)*pageSize);
-   const layout=radialLayout(selected,box,{radius:group.length<=4?52:62,paged:pages>1,origin:{x:group.reduce((n,p)=>n+p.x,0)/group.length,y:group.reduce((n,p)=>n+p.y,0)/group.length}});
+   const layout=radialLayout(selected,box,{radius:46,paged:pages>1,origin:{x:group.reduce((n,p)=>n+p.x,0)/group.length,y:group.reduce((n,p)=>n+p.y,0)/group.length}});
    const auto=(!this.openClusterKey||this.openClusterKey===key)&&group.length<=4&&!this.closedClusters?.has(key)&&!occupied.some(p=>Math.hypot(p.x-layout.x,p.y-layout.y)<160);
    const open=this.openClusterKey===key||auto;b.dataset.page=String(page);
    const center=open?layout:{x:group.reduce((n,p)=>n+p.x,0)/group.length,y:group.reduce((n,p)=>n+p.y,0)/group.length};
