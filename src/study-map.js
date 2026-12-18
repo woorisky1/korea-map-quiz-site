@@ -1,4 +1,4 @@
-import {BeachMap} from './beach-map.js?v=0160de68b8bc9747320db261b128a1d0f4057a30';
+import {BeachMap} from './beach-map.js?v=3be434e445bebad338dae0ab9af5c681e7e9bb7f';
 
 // SVG is scenery only. Use the same HTML-button overlay as the park/beach maps.
 export class StudyMap extends BeachMap {
@@ -16,7 +16,7 @@ export class StudyMap extends BeachMap {
   get view(){return this.surface.view;}
   set view(value){this.surface.view=value;}
   drawView(){this.surface.drawView();}
-  position(){super.position();if(this.groups)for(const button of this.groups.querySelectorAll('button')){button.className='study-cluster';button.setAttribute('aria-label',`문제 ${button.textContent}개 묶음 · 눌러 확대`);}}
+  position(){super.position();if(this.groups)for(const button of this.groups.querySelectorAll('button.beach-cluster'))button.classList.add('study-cluster');}
   render(session,selectedId){
     const activeIds=session?.questions.map(q=>q.id)||[];
     const answers=Object.fromEntries(activeIds.map(id=>[id,session.answers[id]===id?{status:'correct'}:session.mistakes?.[id]>0?{status:'wrong'}:undefined]));

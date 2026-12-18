@@ -1,4 +1,4 @@
-import {normalizeParkSettings,newParkRound,validateParkRound} from './park-logic.js?v=0160de68b8bc9747320db261b128a1d0f4057a30';
+import {normalizeParkSettings,newParkRound,validateParkRound} from './park-logic.js?v=3be434e445bebad338dae0ab9af5c681e7e9bb7f';
 export const BEACH_STORAGE_KEY='korea-map-quiz:beaches:v1';
 export const BEACH_SEAS={all:'전체',east:'동해',west:'서해',south:'남해'};
 export const BEACH_AREAS={east:{all:'동해 전체',north:'북부 · 고성~양양',central:'중부 · 강릉~삼척',south:'남부 · 영덕~울주'},west:{all:'서해 전체',north:'인천',central:'충남',south:'전북'},south:{all:'남해 전체',north:'부산',central:'경남',south:'전남광주'}};

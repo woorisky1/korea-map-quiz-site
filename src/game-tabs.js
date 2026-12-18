@@ -1,4 +1,4 @@
-import {TOPICS} from './study-topics.js?v=0160de68b8bc9747320db261b128a1d0f4057a30';
+import {TOPICS} from './study-topics.js?v=3be434e445bebad338dae0ab9af5c681e7e9bb7f';
 const tabs=[...Object.keys(TOPICS).map(key=>[key,'tab-'+key,'study-app']),['park','tab-park','park-panel'],['beach','tab-beach','beach-panel']];
 let studyTopic='study';
 export const getStudyTopic=()=>studyTopic;
