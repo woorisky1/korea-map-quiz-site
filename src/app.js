@@ -1,10 +1,10 @@
-import {TOPICS,topicForField,topicDefaults} from './study-topics.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {activateGame,openMainMenu,getStudyTopic} from './game-tabs.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {playQuizSound} from './quiz-audio.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {normalizeSettings,learningPool,createSession,chooseAnswer,gradeSession,retrySession,recordResult} from './quiz.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {loadState,saveState,resetStorage,emptyState} from './storage.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {StudyMap} from './study-map.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {asset,commonMap,decorateMap,displayOptions,tools,resultMenu,reportTable,reportRows,helpLabel,popupClose,positionPopup,legend,HelpPanel,ContextLayer,scoreboard} from './game-ui.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
+import {TOPICS,topicForField,topicDefaults} from './study-topics.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {activateGame,openMainMenu,getStudyTopic} from './game-tabs.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {playQuizSound} from './quiz-audio.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {normalizeSettings,learningPool,createSession,chooseAnswer,gradeSession,retrySession,recordResult} from './quiz.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {loadState,saveState,resetStorage,emptyState} from './storage.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {StudyMap} from './study-map.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {asset,commonMap,decorateMap,displayOptions,tools,resultMenu,reportTable,reportRows,helpLabel,popupClose,positionPopup,legend,HelpPanel,ContextLayer,scoreboard} from './game-ui.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
 const $=s=>document.querySelector(s),form=$('#settings-form'),canvas=$('#study-map-shell'),popup=$('#answer-card');
 let catalog,common,regions=[],byId,state,storage,map,selectedId=null,help,request=0,loaded=false,context,selectedAnchor=null,starting=false,savingFailed=false;
 const cache=new Map();let display={provinceBorders:true,countyBorders:true,names:true,seats:false,metroDistricts:false};

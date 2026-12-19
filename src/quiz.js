@@ -1,4 +1,4 @@
-import {matchesField,corePool,isMetroDistrict} from './study-topics.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
+import {matchesField,corePool,isMetroDistrict} from './study-topics.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
 export const DEFAULT_SETTINGS = Object.freeze({
   region: 'all', field: 'administration', count: 'all', difficulty: 'beginner',
   order: 'random', shuffleOptions: true, hints: true, timed: false, excludeCenters: true,

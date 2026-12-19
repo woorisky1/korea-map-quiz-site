@@ -1,5 +1,5 @@
-import {TOPICS} from './study-topics.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
+import {TOPICS} from './study-topics.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import { DEFAULT_SETTINGS, normalizeSettings, gradeSession, optionPool } from './quiz.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
 
 export const STORAGE_KEY = 'korea-map-quiz:v1';
 export const emptyState = () => ({ version: 1, settings: { ...DEFAULT_SETTINGS }, session: null, history: [], stats: {} });

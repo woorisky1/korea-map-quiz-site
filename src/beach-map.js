@@ -1,8 +1,16 @@
-import {clusterProgress,radialLayout} from './cluster-layout.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {ParkMap} from './park-map.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {beachClusters,beachIcon} from './beach-logic.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
+import {clusterProgress,radialLayout,orbitHit} from './cluster-layout.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {ParkMap} from './park-map.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {beachClusters,beachIcon} from './beach-logic.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
 export class BeachMap extends ParkMap{
- constructor(canvas,markup,catalog,onPick,onClose,onGroup){super(canvas,markup,catalog,onPick,onClose);this.surface.minSize=.1;this.onGroup=onGroup;this.clusterPages=new Map();this.groups=document.createElement('div');this.groups.className='beach-clusters';this.overlay.append(this.groups);for(const {node,label} of this.pins.values()){node.classList.add('beach-pin');node.dataset.beachId=node.dataset.parkId;node.innerHTML=beachIcon();node.append(label);}this.fitIds(catalog.parks.map(p=>p.id),true);}
+ constructor(canvas,markup,catalog,onPick,onClose,onGroup){super(canvas,markup,catalog,onPick,onClose);this.surface.minSize=.1;this.onGroup=onGroup;this.clusterPages=new Map();this.onPick=onPick;this.overlay.addEventListener('click',e=>{
+ if(e.detail===0)return;
+ const box=this.canvas.getBoundingClientRect(),point={x:e.clientX-box.left,y:e.clientY-box.top};
+ const targets=[...this.pins.values()].filter(p=>!p.node.hidden&&p.node.classList.contains('radial-pin')).map(p=>({...p,x:parseFloat(p.node.style.left),y:parseFloat(p.node.style.top),disabled:p.node.disabled}));
+ if(!targets.length)return;
+ const centers=[...this.groups.querySelectorAll('.cluster-progress')].map(node=>({node,x:parseFloat(node.style.left),y:parseFloat(node.style.top)}));
+ const hit=orbitHit(point,targets,centers);if(!hit)return;
+ e.preventDefault();e.stopImmediatePropagation();if(hit.kind==='center')hit.target.node.click();else if(hit.kind==='point')this.onPick(hit.target.park,hit.target.node);
+ },true);this.groups=document.createElement('div');this.groups.className='beach-clusters';this.overlay.append(this.groups);for(const {node,label} of this.pins.values()){node.classList.add('beach-pin');node.dataset.beachId=node.dataset.parkId;node.innerHTML=beachIcon();node.append(label);}this.fitIds(catalog.parks.map(p=>p.id),true);}
  position(){if(!this.groups)return;const box=this.canvas.getBoundingClientRect();if(!box.width)return;const active=this.round?.activeIds||this.catalog.parks.map(p=>p.id),points=[];this.groups.replaceChildren();this.leaders.replaceChildren();if(this.radialView!==JSON.stringify(this.surface.view)){this.openClusterKey=null;this.closedClusters=new Set();this.radialView=JSON.stringify(this.surface.view);}const occupied=[];
   for(const {node,park} of this.pins.values()){const p=this.project(park.svg);node.dataset.sourceX=String(park.svg[0]);node.dataset.sourceY=String(park.svg[1]);delete node.dataset.connectedInset;delete node.dataset.directionPoint;node.classList.remove('radial-pin');node.removeAttribute('title');node.setAttribute('aria-label',(node.getAttribute('aria-label')||'문제 지점 선택').replace(/ · (?:동쪽|남동쪽|남쪽|남서쪽|서쪽|북서쪽|북쪽|북동쪽|같은 위치|겹친 위치) 선택점$/,''));node.hidden=!p||!active.includes(park.id)||p.x<0||p.y<0||p.x>box.width||p.y>box.height;if(node.hidden)continue;node.style.left=p.x+'px';node.style.top=p.y+'px';points.push({...p,id:park.id});}
   for(const group of beachClusters(points)){
@@ -11,7 +19,7 @@ export class BeachMap extends ParkMap{
    const key=group.map(p=>p.id).sort().join('|'),progress=clusterProgress(group,this.round?.answers),b=document.createElement('button');
    b.type='button';b.className='beach-cluster cluster-progress';b.textContent=progress.correct+'/'+progress.total;b.dataset.ids=group.map(p=>p.id).join(',');b.dataset.progress=progress.state;
    const pageSize=6,pages=Math.ceil(group.length/pageSize),page=Math.min(this.clusterPages.get(key)||0,pages-1),selected=group.slice(page*pageSize,(page+1)*pageSize);
-   const layout=radialLayout(selected,box,{radius:46,paged:pages>1,origin:{x:group.reduce((n,p)=>n+p.x,0)/group.length,y:group.reduce((n,p)=>n+p.y,0)/group.length}});
+   const layout=radialLayout(selected,box,{radius:34,paged:pages>1,origin:{x:group.reduce((n,p)=>n+p.x,0)/group.length,y:group.reduce((n,p)=>n+p.y,0)/group.length}});
    const auto=(!this.openClusterKey||this.openClusterKey===key)&&group.length<=4&&!this.closedClusters?.has(key)&&!occupied.some(p=>Math.hypot(p.x-layout.x,p.y-layout.y)<160);
    const open=this.openClusterKey===key||auto;b.dataset.page=String(page);
    const center=open?layout:{x:group.reduce((n,p)=>n+p.x,0)/group.length,y:group.reduce((n,p)=>n+p.y,0)/group.length};

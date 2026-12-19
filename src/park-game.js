@@ -1,9 +1,9 @@
-import {commonMap,asset as sharedAsset,reproject,decorateMap,displayOptions,tools,resultMenu,reportTable,reportRows,helpLabel,popupClose,positionPopup as placePopup,legend,HelpPanel,scoreboard} from './game-ui.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {recordBeachHelp,beachReviewIds,reviewBeachRound} from './beach-logic.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {activateGame,openMainMenu} from './game-tabs.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {playQuizSound} from './quiz-audio.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {ParkMap} from './park-map.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
-import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=a4b37625b28646be19f0e9b979d05cce5197f3bc';
+import {commonMap,asset as sharedAsset,reproject,decorateMap,displayOptions,tools,resultMenu,reportTable,reportRows,helpLabel,popupClose,positionPopup as placePopup,legend,HelpPanel,scoreboard} from './game-ui.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {recordBeachHelp,beachReviewIds,reviewBeachRound} from './beach-logic.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {activateGame,openMainMenu} from './game-tabs.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {playQuizSound} from './quiz-audio.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {ParkMap} from './park-map.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
+import {PARK_STORAGE_KEY,normalizeParkSettings,newParkRound,loadParkRound,parkOptions,chooseParkAnswer,parkScore,reviewParkErrors,answerLabel,parkReport} from './park-logic.js?v=a7fb665908c9ba5c09cd51c10434360d71f7feff';
 
 const $=s=>document.querySelector(s),panel=$('#park-panel');
 const asset=p=>{const sha=document.querySelector('meta[name=app-build]')?.content;return p+(sha?'?v='+encodeURIComponent(sha):'');};
